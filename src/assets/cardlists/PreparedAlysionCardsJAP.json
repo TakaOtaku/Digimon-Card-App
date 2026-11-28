@@ -113,6 +113,62 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD01-02_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "BD01-02",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] Add 1000 to this [ALYSION]\u00a0trait Digimon's DP deletion effect's maximum.",
+    "dnaDigivolve": "-",
+    "dp": "2000",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "Rookie",
+    "id": "BD01-02_P1",
+    "illustrator": "Kuromori maya",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Gemmon",
+      "japanese": "\u30b8\u30a7\u30e0\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Mythical Beast/ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/BD01-03-J.webp",
     "cardLv": "Lv.4",
     "cardNumber": "BD01-03",
@@ -272,6 +328,62 @@
     "specialDigivolve": "-",
     "type": "Dragon Warrior/ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD01-05_P1-J.webp",
+    "cardLv": "Lv.5",
+    "cardNumber": "BD01-05",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "2",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] [Once Per Turn] When any of your opponent's Digimon are deleted, this Digimon gains \uff1cSecurity A. +1\uff1e for the turn. ",
+    "dnaDigivolve": "-",
+    "dp": "6000",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "Ultimate",
+    "id": "BD01-05_P1",
+    "illustrator": "Kuromori maya",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Reptilimon",
+      "japanese": "\u30ec\u30d7\u30c6\u30a3\u30ea\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "7",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Dragon Warrior/ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -555,6 +667,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD01-10_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BD01-10",
+    "cardType": "Tamer",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] If you have a red Digimon with the [ALYSION]\u00a0trait, gain 1 memory.\n[Your Turn] All of your red Digimon with the [ALYSION]\u00a0trait get +1000 DP.",
+    "form": "-",
+    "id": "BD01-10_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Kanata Hondo",
+      "japanese": "\u672c\u5802\u30ab\u30ca\u30bf",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/BD02-01-J.webp",
     "cardLv": "Lv.2",
     "cardNumber": "BD02-01",
@@ -656,6 +818,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD02-02_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "BD02-02",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "2000",
+    "dualEffect": "-",
+    "effect": "[On Play] Reveal the top 5 cards of your deck. Add 1 blue [ALYSION]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck.",
+    "form": "Rookie",
+    "id": "BD02-02_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Renamon",
+      "japanese": "\u30ec\u30ca\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Beastkin/ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Virus",
     "block": [
       "06"
@@ -717,6 +935,62 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD02-03_P1-J.webp",
+    "cardLv": "Lv.4",
+    "cardNumber": "BD02-03",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "dnaDigivolve": "-",
+    "dp": "5000",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "Champion",
+    "id": "BD02-03_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Tenkomon",
+      "japanese": "\u30c6\u30f3\u30b3\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "5",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Mysterious Beast/ALYSION",
+    "version": "Common (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/BD02-04-J.webp",
     "cardLv": "Lv.5",
     "cardNumber": "BD02-04",
@@ -764,6 +1038,62 @@
     "specialDigivolve": "-",
     "type": "Beastkin/ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD02-04_P1-J.webp",
+    "cardLv": "Lv.5",
+    "cardNumber": "BD02-04",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "2",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] [Once Per Turn] If your opponent has no Digimon with digivolution cards, this Digimon unsuspends.",
+    "dnaDigivolve": "-",
+    "dp": "6000",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "Ultimate",
+    "id": "BD02-04_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Sekkamon",
+      "japanese": "\u30bb\u30c3\u30ab\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "7",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Beastkin/ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -982,6 +1312,56 @@
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BD02-08_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BD02-08",
+    "cardType": "Tamer",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] If you have a blue Digimon with the [ALYSION]\u00a0trait, gain 1 memory.\n[Main] By suspending this Tamer, 1 your blue Digimon with the [ALYSION]\u00a0trait gains \uff1cPiercing\uff1e for the turn. ",
+    "form": "-",
+    "id": "BD02-08_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Valner Dragnogh",
+      "japanese": "\u30f4\u30a1\u30eb\u30ca\u30fc\n\u30fb\u30c9\u30e9\u30b0\u30ce\u30d5",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -2274,6 +2654,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/ED01-01_P1-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "ED01-01",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "13000",
+    "dualEffect": "-",
+    "effect": "[When Digivolving] \uff1cBlitz\uff1e \n[When Attacking] Delete up to 6000 DP total worth of your opponent's Digimon.\n[Your Turn] While you have [Kanata Hondo], this Digimon gains \uff1cPiercing\uff1e and can also attack your opponent's unsuspended Digimon.",
+    "form": "Mega",
+    "id": "ED01-01_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Rubeusdramon",
+      "japanese": "\u30eb\u30d3\u30a6\u30b9\u30c9\u30e9\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "13",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Dragon Warrior/ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Virus",
     "block": [
       "06"
@@ -2330,6 +2766,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/ED01-02_P1-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "ED01-02",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "13000",
+    "dualEffect": "-",
+    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] Trash all digivolution cards of 1 of your opponent's Digimon. Then, 1 of their Digimon can't attack until their turn ends.\n[All Turns] [Once Per Turn] When any of your opponent's Digimon with as many digivolution cards as this Digimon or fewer are deleted, if you have [Valner Dragnogh], trash their top security card.",
+    "form": "Mega",
+    "id": "ED01-02_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Yukinamon",
+      "japanese": "\u30e6\u30ad\u30ca\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "13",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Ice-Snow/ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "-",
     "block": [
       "06"
@@ -2376,6 +2868,56 @@
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/ED01-09_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "ED01-09",
+    "cardType": "Option",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Main] You may play 1 red [Gemmon] or [Kanata Hondo] from your hand without paying the cost. Then, place this card in the battle area.\n[Your Turn] When one of your red [ALYSION]\u00a0trait Digimon attacks, \uff1cDelay\uff1e \n\u30fbThat Digimon gains \uff1cSecurity A. +1\uff1e and +3000 DP for the turn.",
+    "form": "-",
+    "id": "ED01-09_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Bond of Rubies",
+      "japanese": "\u7d05\u7389\u306e\u7d46",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Add this card to the hand.",
+    "specialDigivolve": "-",
+    "type": "ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -2476,6 +3018,56 @@
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/ED01-10_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "ED01-10",
+    "cardType": "Option",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Main] You may play 1 blue [Renamon] or [Valner Dragnogh] from your hand without paying the cost. Then, place this card in the battle area.\n[End of Your Turn] \uff1cDelay\uff1e \n\u30fbChoose 1 of your blue [ALYSION]\u00a0trait Digimon and it attacks 1 of your opponent's Digimon with fewer digivolution cards than it. It can also attack your opponent's unsuspended Digimon with this effect.",
+    "form": "-",
+    "id": "ED01-10_P1",
+    "illustrator": "naru",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Bond of Snowflakes",
+      "japanese": "\u96ea\u7247\u306e\u7d46",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Add this card to the hand.",
+    "specialDigivolve": "-",
+    "type": "ALYSION",
+    "version": "Rare (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -2614,7 +3206,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "-",
-    "rarity": "-",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -2691,6 +3283,62 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD01-02_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "SD01-02",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] This Digimon gets +1000 DP.",
+    "dnaDigivolve": "-",
+    "dp": "1000",
+    "dualEffect": "-",
+    "effect": "[On Play] Reveal the top 5 cards of your deck. Add 1 red [ALYSION]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck.",
+    "form": "Rookie",
+    "id": "SD01-02_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Gemmon",
+      "japanese": "\u30b8\u30a7\u30e0\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Mythical Beast/ALYSION",
+    "version": "Common (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/SD01-03-J.webp",
     "cardLv": "Lv.4",
     "cardNumber": "SD01-03",
@@ -2747,6 +3395,62 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD01-03_P1-J.webp",
+    "cardLv": "Lv.4",
+    "cardNumber": "SD01-03",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] Add 1000 to this [ALYSION]\u00a0trait Digimon's DP deletion effect's maximum.",
+    "dnaDigivolve": "-",
+    "dp": "5000",
+    "dualEffect": "-",
+    "effect": "[When Digivolving] This Digimon gets +2000 DP for the turn.",
+    "form": "Champion",
+    "id": "SD01-03_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Liskmon",
+      "japanese": "\u30ea\u30b9\u30af\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "6",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Bird Dragon/ALYSION",
+    "version": "Common (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/SD01-04-J.webp",
     "cardLv": "Lv.5",
     "cardNumber": "SD01-04",
@@ -2794,6 +3498,62 @@
     "specialDigivolve": "-",
     "type": "Dragon Warrior/ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD01-04_P1-J.webp",
+    "cardLv": "Lv.5",
+    "cardNumber": "SD01-04",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] This Digimon with the [ALYSION]\u00a0trait gains\uff1cSecurity A. +1\uff1e ",
+    "dnaDigivolve": "-",
+    "dp": "7000",
+    "dualEffect": "-",
+    "effect": "[When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less.",
+    "form": "Ultimate",
+    "id": "SD01-04_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Reptilimon",
+      "japanese": "\u30ec\u30d7\u30c6\u30a3\u30ea\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "7",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Dragon Warrior/ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -2928,8 +3688,8 @@
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "Burning Drive",
-      "japanese": "\u30d0\u30fc\u30cb\u30f3\u30b0\u30c9\u30e9\u30a4\u30d6",
+      "english": "Crimson Impale",
+      "japanese": "\u30af\u30ea\u30e0\u30be\u30f3\u30a4\u30f3\u30da\u30a4\u30eb",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -2938,7 +3698,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "1",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -3060,6 +3820,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD02-02_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "SD02-02",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "dnaDigivolve": "-",
+    "dp": "1000",
+    "dualEffect": "-",
+    "effect": "[On Play] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "form": "Rookie",
+    "id": "SD02-02_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Renamon",
+      "japanese": "\u30ec\u30ca\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Beastkin/ALYSION",
+    "version": "Common (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Virus",
     "block": [
       "06"
@@ -3121,6 +3937,62 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD02-03_P1-J.webp",
+    "cardLv": "Lv.4",
+    "cardNumber": "SD02-03",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] This Digimon gets +1000 DP.",
+    "dnaDigivolve": "-",
+    "dp": "5000",
+    "dualEffect": "-",
+    "effect": "[When Digivolving] \uff1cDraw 1\uff1e ",
+    "form": "Champion",
+    "id": "SD02-03_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Tenkomon",
+      "japanese": "\u30c6\u30f3\u30b3\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "6",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Mysterious Beast/ALYSION",
+    "version": "Common (Pre Release Stamp)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/SD02-04-J.webp",
     "cardLv": "Lv.5",
     "cardNumber": "SD02-04",
@@ -3168,6 +4040,62 @@
     "specialDigivolve": "-",
     "type": "Beastkin/ALYSION",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/SD02-04_P1-J.webp",
+    "cardLv": "Lv.5",
+    "cardNumber": "SD02-04",
+    "cardType": "Digimon",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] [Once Per Turn] If this Digimon has the [ALYSION]\u00a0trait, it unsuspends.",
+    "dnaDigivolve": "-",
+    "dp": "6000",
+    "dualEffect": "-",
+    "effect": "[When Digivolving] Trash the bottom 2 digivolution card of 1 of your opponent's Digimon.",
+    "form": "Ultimate",
+    "id": "SD02-04_P1",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Sekkamon",
+      "japanese": "\u30bb\u30c3\u30ab\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "ST-25 & ST-26: Welcome Tamers Pack",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "7",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Beastkin/ALYSION",
+    "version": "Uncommon (Pre Release Stamp)\u00a0"
   },
   {
     "aceEffect": "-",
