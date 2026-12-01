@@ -315,11 +315,8 @@ NoteDictionary = {
 
 }
 replacements = [
-    '(After this card is placed, by trashing it the next turn or later, activate the effect below.)',
-    '(After this card is placed, by trashing it the next turn or later, activate the effect below.)',
     '(This Digimon can attack the turn it was played.)',
     '(At blocker timing, by suspending this Digimon, it becomes the attack target.)',
-    '(Trash this card in your battle area to activate the effect below. You can\'t activate this effect the turn this card enters play.)',
     '(When this Digimon deletes your opponent\'s Digimon in battle while attacking, it checks security before the attack ends.)',
     '(Place the top card of your deck on top of your security stack.)',
     '(Place the top 2 cards of your deck on top of your security stack.)',
@@ -403,7 +400,7 @@ replacements = [
     '(While attacking, your opponent\'s effects don\'t affect this Digimon.)',
     '(In the main phase, by suspending this Digimon, place your deck\'s top card face down as this Digimon\'s bottom digivolution card. This effect can also activate in the breeding area.)',
     '(When an opponent\'s effect would delete any of your other specified Digimon, by deleting this Digimon, 1 of those Digimon isn\'t deleted.)',
-    '(By trashing this card after the placing turn, activate the effect below.)',
+    '(By trashing this card after the placing turn, activate the effect.)',
     'When this would be played, by placing the specified cards from the trash under it, reduce the play cost.',
     '(At the end of your turn, by deleting 1 of your Tokens or other specified Digimon, this Digimon attacks a player without suspending.)',
     '(When this Digimon would leave the battle area other than in battle, you may play 1 specified Digimon card from its digivolution cards without paying the cost.)',
