@@ -1,0 +1,33 @@
+name: Sync Community Decks
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: sync-community-decks
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync-decks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/python/requirements.txt
+      - name: Install dependencies
+        run: python -m pip install -r scripts/python/requirements.txt
+      - name: Sync community decks
+        env:
+          MIGRATION_TOKEN: ${{ secrets.MIGRATION_TOKEN }}
+        run: |
+          python scripts/python/UpdateUserDecks/UpdateUserDecks.py \
+            --api-url https://digimoncardapp.backend.takaotaku.de/api --apply
