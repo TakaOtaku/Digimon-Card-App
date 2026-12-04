@@ -2864,7 +2864,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Normal"
@@ -2914,7 +2914,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Rare (Pre Release Stamp)\u00a0"
@@ -2964,7 +2964,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Rare Pull (Gold Foil)\u00a0"
@@ -3014,7 +3014,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Normal"
@@ -3064,7 +3064,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Rare (Pre Release Stamp)\u00a0"
@@ -3114,7 +3114,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Add this card to the hand.",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
     "specialDigivolve": "-",
     "type": "ALYSION",
     "version": "Rare Pull (Gold Foil)\u00a0"
