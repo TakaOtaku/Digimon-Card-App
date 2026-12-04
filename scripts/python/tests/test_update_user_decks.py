@@ -9,6 +9,27 @@ from UpdateUserDecks import UpdateUserDecks as sync_script
 
 
 class UpdateUserDecksTests(unittest.TestCase):
+    def test_extracts_valid_decks_from_an_account_with_more_than_100(self):
+        cards = [{'id': f'BT27-{number:03}', 'count': 4} for number in range(1, 14)]
+        decks = [{'id': f'deck-{number}', 'title': 'Deck', 'date': '2026-12-04', 'cards': cards}
+                 for number in range(101)]
+
+        result = sync_script.extract_decks([{'uid': 'owner', 'decks': decks}])
+
+        self.assertEqual(len(result.valid_decks), 101)
+        self.assertEqual(result.valid_decks[-1]['userId'], 'owner')
+
+    def test_stops_after_first_forbidden_batch(self):
+        changes = sync_script.DiffResult(to_create=[{'id': str(number)} for number in range(501)])
+        stats = sync_script.SyncStats()
+
+        with patch.object(sync_script, 'http') as http:
+            http.post.return_value.status_code = 403
+            sync_script.sync(changes, stats, 'https://example.test/api', 'test-token')
+            http.post.assert_called_once()
+
+        self.assertEqual(stats.failed, 501)
+
     def test_targeted_backfill_dry_run_and_apply(self):
         api_url = 'https://example.test/api'
         old_cards = [{'id': f'BT26-{number:03}', 'count': 4} for number in range(1, 13)]

@@ -8,6 +8,10 @@ The **Sync Community Decks** GitHub Actions workflow runs daily at 03:17 UTC and
 
 Set the app repository's Actions secret `MIGRATION_TOKEN` to the same value configured on the backend, deploy the backend, then run the workflow manually to verify it. Without the secret the script fails before sending any writes.
 
+Every account is considered regardless of how many decks it has saved. Individual decks still need to pass validation and deduplication.
+
+If the backend returns `403` with `Invalid or missing migration token`, confirm that both systems use the exact same value (no surrounding quotes or whitespace). If the values cannot be verified, set a new matching value in both places, update any other token consumers, and redeploy the backend before starting a new run. The job stops on the first denied batch.
+
 ## Backfill a card
 
 Deploy the backend version that provides `POST /api/migration/decks/sync` before applying a backfill. Run from the app repository with Python and the dependencies in `scripts/python/requirements.txt` installed. Use the same API URL for both the source and destination.

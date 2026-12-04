@@ -288,9 +288,6 @@ def extract_decks(users: List[Dict], card_id: Optional[str] = None) -> Extractio
 
         if not uid:
             continue
-        if len(decks) > 100:
-            logger.warning("Skipping a user with %d decks", len(decks))
-            continue
 
         for deck in decks:
             if card_id and not any(
@@ -444,6 +441,11 @@ def sync(diff_result: DiffResult, stats: SyncStats, api_url: str, token: str) ->
             url = f'{api_url}/migration/decks/sync'
             response = http.post(url, json=batch, headers={'x-migration-token': token},
                                  timeout=120, allow_redirects=False)
+            if response.status_code in (401, 403):
+                stats.failed += len(all_to_push) - i
+                logger.error('Sync denied (HTTP %d). Check that the Actions MIGRATION_TOKEN matches '
+                             'the running backend, then rerun. No further batches sent.', response.status_code)
+                return
             if response.is_redirect:
                 raise requests.HTTPError('Bulk deck endpoint redirected')
             response.raise_for_status()
