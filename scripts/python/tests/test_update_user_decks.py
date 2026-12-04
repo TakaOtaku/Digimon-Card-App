@@ -36,15 +36,18 @@ class UpdateUserDecksTests(unittest.TestCase):
         deck = {'id': 'deck', 'title': 'BT27 deck', 'date': '2026-12-04',
                 'cards': [*old_cards, {'id': 'BT27-018_P1', 'count': 2}]}
         unrelated = {**deck, 'id': 'other', 'cards': [*old_cards, {'id': 'BT27-019', 'count': 2}]}
+        unsupported = {**deck, 'id': 'unsupported', 'format': 'unknown'}
+        missing_id = {**deck, 'id': ' '}
 
         with patch.object(sync_script, 'http') as http:
-            users = {'users': [{'uid': 'owner', 'decks': [deck, unrelated]}]}
+            users = {'users': [{'uid': 'owner', 'decks': [deck, unrelated, unsupported, missing_id]}]}
             http.get.return_value.json.side_effect = [users, {'decks': []}] * 2
             http.post.return_value.is_redirect = False
             http.post.return_value.json.return_value = {'upserted': 1}
 
             dry_run = sync_script.run_pipeline(api_url, card_id='BT27-018')
             self.assertEqual(dry_run.decks_extracted, 1)
+            self.assertEqual(dry_run.decks_invalid, 2)
             http.post.assert_not_called()
 
             applied = sync_script.run_pipeline(api_url, token='test-token', card_id='BT27-018')
@@ -54,4 +57,5 @@ class UpdateUserDecksTests(unittest.TestCase):
             self.assertEqual(options['headers'], {'x-migration-token': 'test-token'})
             self.assertFalse(options['allow_redirects'])
             self.assertEqual(options['json'], [deck])
+            self.assertEqual(deck['format'], 'paper')
             self.assertEqual(deck['tags'], [{'name': 'BT27', 'color': 'Primary'}])

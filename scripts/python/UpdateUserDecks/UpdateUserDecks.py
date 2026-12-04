@@ -286,7 +286,7 @@ def extract_decks(users: List[Dict], card_id: Optional[str] = None) -> Extractio
         name = user.get('displayName', '')
         photo = user.get('photoURL', user.get('photoUrl', ''))
 
-        if not uid:
+        if not isinstance(uid, str) or not uid.strip():
             continue
 
         for deck in decks:
@@ -295,10 +295,14 @@ def extract_decks(users: List[Dict], card_id: Optional[str] = None) -> Extractio
                 for card in (deck.get('cards') or [])
             ):
                 continue
-            if not is_deck_valid(deck):
+            deck_id = deck.get('id')
+            deck_format = deck.get('format')
+            if (not isinstance(deck_id, str) or not deck_id.strip()
+                    or deck_format not in (None, '', 'paper', 'alysion') or not is_deck_valid(deck)):
                 result.invalid_decks.append(deck)
                 continue
 
+            deck['format'] = deck_format or 'paper'
             deck['tags'] = compute_tags(deck)
             deck['userId'] = uid
             deck['user'] = name

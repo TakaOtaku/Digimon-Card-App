@@ -8,7 +8,7 @@ The **Sync Community Decks** GitHub Actions workflow runs daily at 03:17 UTC and
 
 Set the app repository's Actions secret `MIGRATION_TOKEN` to the same value configured on the backend, deploy the backend, then run the workflow manually to verify it. Without the secret the script fails before sending any writes.
 
-Every account is considered regardless of how many decks it has saved. Individual decks still need to pass validation and deduplication.
+Every account is considered regardless of how many decks it has saved. Individual decks still need to pass validation and deduplication. Decks with missing IDs or unsupported formats are counted as invalid before batching; an omitted or empty format is treated as Paper.
 
 If the backend returns `403` with `Invalid or missing migration token`, confirm that both systems use the exact same value (no surrounding quotes or whitespace). If the values cannot be verified, set a new matching value in both places, update any other token consumers, and redeploy the backend before starting a new run. The job stops on the first denied batch.
 
