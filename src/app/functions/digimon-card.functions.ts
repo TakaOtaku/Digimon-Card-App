@@ -561,7 +561,7 @@ const KEYWORD_FAMILIES = [
   /\[Assembly [-\u2212\u2013]\d+\]/g,
   /\[DigiXros [-\u2212\u2013]\d+\]/g,
   /\[(?:Start|End) of (?:Your|Opponent's) (?:Turn|Main Phase|Attack)\]/g,
-  /\[Twice Per Turn\]/g,
+  /[[(]Twice Per Turn[\])]/g,
 ];
 
 // Card colors named in a text ("red or blue Digimon", "Blue Lv.4", "Digimon/Red/6000 DP") become small colored labels, like on the wiki
@@ -574,7 +574,8 @@ const QUOTES = /"[^"\n]*"|“[^”\n]*”/g;
 function keywordKind(text: string): string {
   if (text.startsWith('＜')) return 'kw-angle';
   if (text.startsWith('Overflow')) return 'kw-overflow';
-  if (text === '[Once Per Turn]' || text === '[Twice Per Turn]') return 'kw-once';
+  // written [Once Per Turn] on the wiki, (Once Per Turn) once the card data is switched to round brackets
+  if (/^[[(](?:Once|Twice) Per Turn[\])]$/.test(text)) return 'kw-once';
   if (text.startsWith('[Assembly') || text.startsWith('[DigiXros') || text === '[Link]' || text === '[Arts Digivolve]') return 'kw-assembly';
   if (text === '[Rule]') return 'kw-rule';
   if (text === '{Hand}' || text === '{Trash}' || text === '{Breeding}' || text === '{Security}') return 'kw-hand';

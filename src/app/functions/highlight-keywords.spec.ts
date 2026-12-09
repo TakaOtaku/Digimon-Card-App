@@ -24,6 +24,13 @@ describe('highlightKeywords', () => {
     expect(highlightKeywords('[Once Per Turn] Draw 1.')).toContain('<span class="kw kw-once">[Once Per Turn]</span>');
   });
 
+  it.each(['Once', 'Twice'])('colors %s Per Turn red in square and in round brackets', (times) => {
+    for (const [open, close] of [['[', ']'], ['(', ')']]) {
+      const keyword = `${open}${times} Per Turn${close}`;
+      expect(highlightKeywords(`${keyword} Draw 1.`)).toBe(`<span class="kw kw-once">${keyword}</span> Draw 1.`);
+    }
+  });
+
   it('colors Hand pink like the cards do', () => {
     expect(highlightKeywords('{Hand}')).toBe('<span class="kw kw-hand">{Hand}</span>');
     expect(highlightKeywords('{Trash}')).toBe('<span class="kw kw-hand">{Trash}</span>');
