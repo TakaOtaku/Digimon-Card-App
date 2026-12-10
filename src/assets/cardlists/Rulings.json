@@ -1357,7 +1357,7 @@
   ],
   "BT11-016": [
     {
-      "answer": "A: No, it doesn't. This effect is triggered \"When a card is removed from your opponent's security stack,\" so even when you check multiple cards in your opponent's security stack, it is triggered upon the first check, then you choose whether to activate it or not. Also, this is a [Once Per Turn] effect, so if you activate this effect when a card is removed from their security stack upon the first check, you can't activate the effect again upon the next check.[1]",
+      "answer": "A: No, it doesn't. This effect is triggered \"When a card is removed from your opponent's security stack,\" so even when you check multiple cards in your opponent's security stack, it is triggered upon the first check, then you choose whether to activate it or not. Also, this is a (Once Per Turn) effect, so if you activate this effect when a card is removed from their security stack upon the first check, you can't activate the effect again upon the next check.[1]",
       "question": "Q: Does this card's [My Turn] effect allow this card's [On Deletion] effect to be activated twice when I use one of my Digimon with \uff1cSecurity A. +1\uff1e to check 2 cards in my opponent's security stack?"
     },
     {
@@ -2615,7 +2615,7 @@
   ],
   "BT13-056": [
     {
-      "answer": "A: No, you can't.  This effect is a [Once Per Turn] effect, therefore it can't activate again during the same turn that it activated for [When Digivolving], even if the timings are different.[1]",
+      "answer": "A: No, you can't.  This effect is a (Once Per Turn) effect, therefore it can't activate again during the same turn that it activated for [When Digivolving], even if the timings are different.[1]",
       "question": "Q: Can I activate this card\u2019s [When Digivolving][Main] effect both for a digivolution into this card and for the main phase in the same turn?"
     },
     {
@@ -2997,7 +2997,7 @@
       "question": "Q: Can I use this card's inherited effect to attack using a Digimon with this card in its digivolution cards even when it's suspended?"
     },
     {
-      "answer": "A: No, you can't. Because the turn didn't switch the first time the turn ended, the [Once Per Turn] restriction still applies. In addition, the [Once Per Turn] restriction doesn't reset even for digivolutions. Therefore, you can't use this card's inherited effect to attack twice.[1]",
+      "answer": "A: No, you can't. Because the turn didn't switch the first time the turn ended, the (Once Per Turn) restriction still applies. In addition, the (Once Per Turn) restriction doesn't reset even for digivolutions. Therefore, you can't use this card's inherited effect to attack twice.[1]",
       "question": "Q: At the end of my turn, I used this inherited effect to attack, then an effect changed my memory to 0 or more and my turn continued. After that, if a Digimon with this card in its digivolution cards digivolved and the end of my turn came again while it was unsuspended, can I use this inherited effect to attack again?"
     },
     {
@@ -4183,7 +4183,7 @@
       "question": "Q: After gaining \uff1cSecurity A. +1\uff1e from this card's [All Turns] effect during my opponent's turn, can this Digimon gain \uff1cSecurity A. +1\uff1e again from this card's [All Turns] effect during my next turn?"
     },
     {
-      "answer": "A: No, you can't.  This effect is triggered \"when a card is removed from your opponent's security stack,\" so even when you check multiple cards in your opponent's security stack, it is triggered and activates upon the first check. Also, this is a [Once Per Turn] effect, so this effect activates when a card is removed from their security stack upon the first check, and you can't activate the effect again upon the next check.[1]",
+      "answer": "A: No, you can't.  This effect is triggered \"when a card is removed from your opponent's security stack,\" so even when you check multiple cards in your opponent's security stack, it is triggered and activates upon the first check. Also, this is a (Once Per Turn) effect, so this effect activates when a card is removed from their security stack upon the first check, and you can't activate the effect again upon the next check.[1]",
       "question": "Q: Can I activate this card's [All Turns] effect twice when I use one of my Digimon with \uff1cSecurity A. +1\uff1e to check 2 cards in my opponent's security stack?"
     },
     {
@@ -5287,7 +5287,7 @@
       "question": "Q: Does the \"if deleted by an effect\" effect activate when this Digimon's DP becomes 0 and is deleted due to a DP-reducing effect?"
     },
     {
-      "answer": "A: This effect targets a level 5 or lower card with [Dark Masters] in its text from your trash.  This card's inherited effect has been changed to \"[When Attacking] [Once Per Turn] By placing 1 level 5 or lower card with [Dark Masters] in its text from your trash as this Digimon's bottom digivolution card, this Digimon gets +2000 DP for the turn.\"    Please see the notices regarding changes to the rules/rulings on the official website.[1]",
+      "answer": "A: This effect targets a level 5 or lower card with [Dark Masters] in its text from your trash.  This card's inherited effect has been changed to \"[When Attacking] (Once Per Turn) By placing 1 level 5 or lower card with [Dark Masters] in its text from your trash as this Digimon's bottom digivolution card, this Digimon gets +2000 DP for the turn.\"    Please see the notices regarding changes to the rules/rulings on the official website.[1]",
       "question": "Q: What cards does \"level 5 or lower card with [Dark Masters] in its text\" in this card's inherited effect refer to?"
     }
   ],
@@ -8602,7 +8602,7 @@
   "BT21-085": [
     {
       "answer": "A: No, you can't activate it.Even if a stacked card is trashed, the [X Per Turn] limit has already been reached for the activated effect.[1]",
-      "question": "Q: I activated the [Your Turn] [Once Per Turn] on P-117 [Veemon] when digivolving it and reduced the digivolution cost by 1.If I then activate this card's [Main] effect and trash a card stacked with that Digimon, can I activate P-117 [Veemon]'s [Your Turn] [Once Per Turn] effect again?"
+      "question": "Q: I activated the [Your Turn] (Once Per Turn) on P-117 [Veemon] when digivolving it and reduced the digivolution cost by 1.If I then activate this card's [Main] effect and trash a card stacked with that Digimon, can I activate P-117 [Veemon]'s [Your Turn] (Once Per Turn) effect again?"
     }
   ],
   "BT21-087": [
@@ -9633,7 +9633,7 @@
       "question": "Q: Can I activate this card's [When Attacking] effect if I have no cards left in my security stack?"
     },
     {
-      "answer": "A: No. The effect has [Once Per Turn], so it doesn't activate on any attacks past the first one.[1]",
+      "answer": "A: No. The effect has (Once Per Turn), so it doesn't activate on any attacks past the first one.[1]",
       "question": "Q: I attack with this Digimon, then activate its [When Attacking] effect to unsuspend it and give 1 of my opponent's Digimon -6000 DP. If I attack again on the same turn, can I give 1 of my opponent's Digimon an additional -6000 DP?"
     }
   ],
@@ -10328,7 +10328,7 @@
   "BT5-056": [
     {
       "answer": "A: Yes, you can.",
-      "question": "Q: If I digivolve [BT5-056 Rafflesimon] on top of another [BT5-056 Rafflesimon]. Can I use the [Once Per Turn] effect of the new Rafflesimon if the old Rafflesimon used it before?"
+      "question": "Q: If I digivolve [BT5-056 Rafflesimon] on top of another [BT5-056 Rafflesimon]. Can I use the (Once Per Turn) effect of the new Rafflesimon if the old Rafflesimon used it before?"
     }
   ],
   "BT5-057": [
@@ -11521,8 +11521,8 @@
       "question": "Q: This card has an effect that activates at both [When Digivolving] and [When Attacking] timings. What does this mean, exactly?"
     },
     {
-      "answer": "A: No. No matter which timing the effect is triggered at, it is still the same effect and can only be activated [Once Per Turn]. If the effect has been triggered at [When Digivolving] and activated, it can not be activated again on the same turn, even if it's triggered [When Attacking].[1]",
-      "question": "Q: This card has a [When Digivolving][When Attacking][Once Per Turn] effect, but can I activate it twice in the same turn by both digivolving and attacking?"
+      "answer": "A: No. No matter which timing the effect is triggered at, it is still the same effect and can only be activated (Once Per Turn). If the effect has been triggered at [When Digivolving] and activated, it can not be activated again on the same turn, even if it's triggered [When Attacking].[1]",
+      "question": "Q: This card has a [When Digivolving][When Attacking](Once Per Turn) effect, but can I activate it twice in the same turn by both digivolving and attacking?"
     }
   ],
   "BT7-031": [
@@ -14256,7 +14256,7 @@
     },
     {
       "answer": "A: No, you can't.[1]",
-      "question": "Q: When an opponent\u2019s Digimon becomes unsuspended, can I choose not to activate this card\u2019s [Opponent's Turn] effect to \uff1cDe-Digivolve  nocategory\uff1e (Trash up to nocategory cards from the top. You can't trash past level 3 cards.) that Digimon in order to preserve the effect\u2019s [Once Per Turn] limit?"
+      "question": "Q: When an opponent\u2019s Digimon becomes unsuspended, can I choose not to activate this card\u2019s [Opponent's Turn] effect to \uff1cDe-Digivolve  nocategory\uff1e (Trash up to nocategory cards from the top. You can't trash past level 3 cards.) that Digimon in order to preserve the effect\u2019s (Once Per Turn) limit?"
     },
     {
       "answer": "A: No, you can't.  \uff1cDe-Digivolve  nocategory\uff1e (Trash up to nocategory cards from the top. You can't trash past level 3 cards.) activates even if the opponent's Digimon that becomes unsuspended is level 3 or has no digivolution cards.[1]",
@@ -15041,7 +15041,7 @@
       "question": "Q: Does this card's effect also activate when an opponent's Digimon with the [Blue Flare] or [Twilight]\u00a0trait is played during my turn?"
     },
     {
-      "answer": "A: No, you can't. If Digimon with the [Blue Flare] and [Twilight]\u00a0traits are played by separate effects, this card's effect will separately trigger for each trait. Because of the rule that states that an effect triggered afterward will take precedence for activation, for the situation stated in your question, \"\"return 1 Digimon card with DigiXros requirements from your trash to your hand\"\" will activate by playing the Digimon with the [Twilight]\u00a0trait, but because the effect is a [Once Per Turn] effect, \uff1cDraw 1\uff1e doesn't activate by playing the Digimon with the [Blue Flare]\u00a0trait.[1]",
+      "answer": "A: No, you can't. If Digimon with the [Blue Flare] and [Twilight]\u00a0traits are played by separate effects, this card's effect will separately trigger for each trait. Because of the rule that states that an effect triggered afterward will take precedence for activation, for the situation stated in your question, \"\"return 1 Digimon card with DigiXros requirements from your trash to your hand\"\" will activate by playing the Digimon with the [Twilight]\u00a0trait, but because the effect is a (Once Per Turn) effect, \uff1cDraw 1\uff1e doesn't activate by playing the Digimon with the [Blue Flare]\u00a0trait.[1]",
       "question": "Q: During my turn, a card with the [Blue Flare]\u00a0trait was played and this card's effect was triggered. If a card with the [Twilight]\u00a0trait is played by another effect before this card's effect activates, can I perform both \uff1cDraw 1\uff1e and \"return 1 Digimon card with DigiXros requirements from your trash to your hand\" in this card's effect?"
     },
     {
@@ -15415,7 +15415,7 @@
       "question": "Q: What does \"by placing the top card of this Digimon [...] as this Digimon's bottom digivolution card\" in this card's inherited effect mean, exactly?"
     },
     {
-      "answer": "A: No, it can't.  A record of activation remains for the inherited effect's [Once Per Turn] even if this card stops being a digivolution card, so it can't be activated twice in the same turn.[1]",
+      "answer": "A: No, it can't.  A record of activation remains for the inherited effect's (Once Per Turn) even if this card stops being a digivolution card, so it can't be activated twice in the same turn.[1]",
       "question": "Q: This card's inherited effect placed a stacked card under this Digimon's digivolution cards and increased my memory by 2 when another copy of this card was in this card's digivolution cards.  Can this be repeated to give me infinite memory?"
     }
   ],
@@ -15521,7 +15521,7 @@
   ],
   "EX5-014": [
     {
-      "answer": "A: No, it can't.  This card's [Your Turn] effect triggers \"when a card is removed from your opponent's security stack,\" therefore it will trigger/activate when the 1st security check is performed, even if there are no targets. Because it's a [Once Per Turn] effect, it can't trigger when the 2nd security check is performed.[1]",
+      "answer": "A: No, it can't.  This card's [Your Turn] effect triggers \"when a card is removed from your opponent's security stack,\" therefore it will trigger/activate when the 1st security check is performed, even if there are no targets. Because it's a (Once Per Turn) effect, it can't trigger when the 2nd security check is performed.[1]",
       "question": "Q: In a state where my opponent had no Digimon, I used this Digimon with \uff1cSecurity A. +1\uff1e to attack, [BT3-036 Ankylomon] was flipped over for the 1st security check, and the [Security] effect played it as an opponent's Digimon at the end of the battle. When the 2nd security check is performed, can this card's [Your Turn] effect delete my opponent\u2019s [BT3-036 Ankylomon]?"
     }
   ],
@@ -15545,7 +15545,7 @@
       "question": "Q: What does \"by placing the top card of this Digimon [...] as this Digimon's bottom digivolution card\" in this card's inherited effect mean, exactly?"
     },
     {
-      "answer": "A: No, it can't.  A record of activation remains for the inherited effect's [Once Per Turn] even if this card stops being a digivolution card, so it can't be activated twice in the same turn.[1]",
+      "answer": "A: No, it can't.  A record of activation remains for the inherited effect's (Once Per Turn) even if this card stops being a digivolution card, so it can't be activated twice in the same turn.[1]",
       "question": "Q: This card's inherited effect placed a stacked card under this Digimon's digivolution cards and increased my memory by 2 when another copy of this card was in this card's digivolution cards.  Can this be repeated to give me infinite memory?"
     },
     {
@@ -15673,7 +15673,7 @@
   ],
   "EX5-025": [
     {
-      "answer": "A: No, this effect is a [Once Per Turn] effect, so it can only activate once.[1]",
+      "answer": "A: No, this effect is a (Once Per Turn) effect, so it can only activate once.[1]",
       "question": "Q: If this card's [When Digivolving][When Attacking] effect activates when digivolving, does it activate again in the same turn when attacking?"
     },
     {
@@ -17152,7 +17152,7 @@
     },
     {
       "answer": "A: No, it doesn't count.  The effect can't activate upon the [When Digivolving] timing, therefore it doesn't count as an instance of that effect's [X Per Turn].[1]",
-      "question": "Q: A card digivolved into a card that has a [When Digivolving] [When Attacking] [Once Per Turn] effect while \"can't [...] activate [When Digivolving] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card digivolved?"
+      "question": "Q: A card digivolved into a card that has a [When Digivolving] [When Attacking] (Once Per Turn) effect while \"can't [...] activate [When Digivolving] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card digivolved?"
     }
   ],
   "EX8-024": [
@@ -17226,7 +17226,7 @@
     },
     {
       "answer": "A: No, it doesn't count.  The effect can't activate upon the [On Play] timing, therefore it doesn't count as an instance of that effect's [X Per Turn].[1]",
-      "question": "Q: A card digivolved into a card that has an [On Play] [When Attacking] [Once Per Turn] effect while \"none of your opponent's Digimon can activate [On Play] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card is played?"
+      "question": "Q: A card digivolved into a card that has an [On Play] [When Attacking] (Once Per Turn) effect while \"none of your opponent's Digimon can activate [On Play] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card is played?"
     },
     {
       "answer": "A: This effect prevents Digimon from being affected by effects.  For example, your Digmon won't suspend if it's chosen for a \"suspend 1 of your opponent's Digimon\" effect, and its DP won't be reduced if it's chosen for a \"1 of your opponent's Digimon gets -3000 DP\" effect.[1]",
@@ -17294,7 +17294,7 @@
     },
     {
       "answer": "A: No, it doesn't count.  The effect can't activate upon the [When Digivolving] timing, therefore it doesn't count as an instance of that effect's [X Per Turn].[1]",
-      "question": "Q: A card digivolved into a card that has a [When Digivolving] [When Attacking] [Once Per Turn] effect while \"can't [...] activate [When Digivolving] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card digivolved?"
+      "question": "Q: A card digivolved into a card that has a [When Digivolving] [When Attacking] (Once Per Turn) effect while \"can't [...] activate [When Digivolving] effects\" was activated.  Does that count as an instance of that effect's [X Per Turn] even if that effect can't be activated upon the timing when that card digivolved?"
     }
   ],
   "EX8-037": [
@@ -18721,7 +18721,7 @@
       "question": "Q: If this Digimon is targeted by an effect such as \"1 of your opponent's Digimon gains \uff1cSecurity A. -1\uff1e,\" then this Digimon is moved to the breeding area, what happens to the effect?"
     },
     {
-      "answer": "A: No, you can't.  Even if a card is moved, once a [Once Per Turn] effect has activated, it can't be activated again.[2]",
+      "answer": "A: No, you can't.  Even if a card is moved, once a (Once Per Turn) effect has activated, it can't be activated again.[2]",
       "question": "Q: After I activated this Digimon's [End of Your Turn] effect, I used an effect such as [BT1-089 Mimi Tachikawa]'s effect to move this Digimon back to the battle area. Can I activate that Digimon's [End of Your Turn] effect again?"
     },
     {
@@ -18953,7 +18953,7 @@
       "question": "Q: I used this card's [When Digivolving] effect to place a Digimon card with an inherited effect that increases DP in this card\u2019s digivolution cards. In such cases, can I use \"delete 1 of your opponent's Digimon with DP less than or equal to this Digimon's DP\" to delete 1 of my opponent's Digimon with DP less than or equal to the DP after it was increased?"
     },
     {
-      "answer": "A: Yes, you can. This card's [Your Turn] effect reads \"\"you may unsuspend.\"\" Therefore, if you don't unsuspend this Digimon, it means you haven't yet used this [Once Per Turn] effect, and you can activate it when you delete an opponent's Digimon upon a different timing.[1]",
+      "answer": "A: Yes, you can. This card's [Your Turn] effect reads \"\"you may unsuspend.\"\" Therefore, if you don't unsuspend this Digimon, it means you haven't yet used this (Once Per Turn) effect, and you can activate it when you delete an opponent's Digimon upon a different timing.[1]",
       "question": "Q: I used this card's [When Digivolving] effect to delete 1 of my opponent's Digimon. At this time, can I choose to not unsuspend this Digimon for the [Your Turn] effect, and then when I later delete another opponent's Digimon in battle, etc., can I activate the effect and unsuspend this Digimon?"
     }
   ],
