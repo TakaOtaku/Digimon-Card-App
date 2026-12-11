@@ -294,7 +294,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Your Turn] [Once Per Turn] When any of your opponent's Digimon are deleted, this Digimon gains \uff1cSecurity A. +1\uff1e for the turn. ",
+    "digivolveEffect": "[Your Turn] (Once Per Turn) When any of your opponent's Digimon are deleted, this Digimon gains \uff1cSecurity A. +1\uff1e for the turn. ",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -350,7 +350,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Your Turn] [Once Per Turn] When any of your opponent's Digimon are deleted, this Digimon gains \uff1cSecurity A. +1\uff1e for the turn. ",
+    "digivolveEffect": "[Your Turn] (Once Per Turn) When any of your opponent's Digimon are deleted, this Digimon gains \uff1cSecurity A. +1\uff1e for the turn. ",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -724,7 +724,7 @@
     "color": "Blue",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "[All Turns] [Once Per Turn] When digivolution cards are trashed by effects, if this Digimon has the [ALYSION]\u00a0trait, \uff1cDraw 1\uff1e ",
+    "digivolveEffect": "[All Turns] (Once Per Turn) When digivolution cards are trashed by effects, if this Digimon has the [ALYSION]\u00a0trait, \uff1cDraw 1\uff1e ",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
@@ -892,7 +892,7 @@
         "level": "3"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the bottom digivolution card of 1 of your opponent's Digimon.",
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
@@ -948,7 +948,7 @@
         "level": "3"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the bottom digivolution card of 1 of your opponent's Digimon.",
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
@@ -1004,7 +1004,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] If your opponent has no Digimon with digivolution cards, this Digimon unsuspends.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If your opponent has no Digimon with digivolution cards, this Digimon unsuspends.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -1060,7 +1060,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] If your opponent has no Digimon with digivolution cards, this Digimon unsuspends.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If your opponent has no Digimon with digivolution cards, this Digimon unsuspends.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -1172,7 +1172,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[All Turns] [Once Per Turn] This Digimon gets +1000 DP.",
+    "digivolveEffect": "[All Turns] (Once Per Turn) This Digimon gets +1000 DP.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -1539,7 +1539,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[End of Your Turn] [Once Per Turn] If this Digimon has [Greymon]\u00a0in its name, delete 1 of your opponent's Digimon with 3000 DP or less.",
+    "digivolveEffect": "[End of Your Turn] (Once Per Turn) If this Digimon has [Greymon]\u00a0in its name, delete 1 of your opponent's Digimon with 3000 DP or less.",
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
@@ -1768,7 +1768,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Opponent's Turn] [Once Per Turn] This Digimon with [Garurumon]\u00a0in its name gains \uff1cBlocker\uff1e ",
+    "digivolveEffect": "[Opponent's Turn] (Once Per Turn) This Digimon with [Garurumon]\u00a0in its name gains \uff1cBlocker\uff1e ",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -1828,7 +1828,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[All Turns] [Once Per Turn] When this Digimon suspends, reveal the top 2 cards of your deck. You may play 1 black level 4 or lower Digimon with \uff1cBlocker\uff1e without paying the cost. Return the rest to the bottom of your deck.",
+    "effect": "\uff1cBlocker\uff1e \n[All Turns] (Once Per Turn) When this Digimon suspends, reveal the top 2 cards of your deck. You may play 1 black level 4 or lower Digimon with \uff1cBlocker\uff1e without paying the cost. Return the rest to the bottom of your deck.",
     "form": "Mega",
     "id": "BD03-07",
     "illustrator": "-",
@@ -2360,7 +2360,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] Return 1 purple Option card with a use cost of 6 from your trash to the hand.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Return 1 purple Option card with a use cost of 6 from your trash to the hand.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -2732,7 +2732,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] Trash all digivolution cards of 1 of your opponent's Digimon. Then, 1 of their Digimon can't attack until their turn ends.\n[All Turns] [Once Per Turn] When any of your opponent's Digimon with as many digivolution cards as this Digimon or fewer are deleted, if you have [Valner Dragnogh], trash their top security card.",
+    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] Trash all digivolution cards of 1 of your opponent's Digimon. Then, 1 of their Digimon can't attack until their turn ends.\n[All Turns] (Once Per Turn) When any of your opponent's Digimon with as many digivolution cards as this Digimon or fewer are deleted, if you have [Valner Dragnogh], trash their top security card.",
     "form": "Mega",
     "id": "ED01-02",
     "illustrator": "No Illustrator",
@@ -2788,7 +2788,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] Trash all digivolution cards of 1 of your opponent's Digimon. Then, 1 of their Digimon can't attack until their turn ends.\n[All Turns] [Once Per Turn] When any of your opponent's Digimon with as many digivolution cards as this Digimon or fewer are deleted, if you have [Valner Dragnogh], trash their top security card.",
+    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] Trash all digivolution cards of 1 of your opponent's Digimon. Then, 1 of their Digimon can't attack until their turn ends.\n[All Turns] (Once Per Turn) When any of your opponent's Digimon with as many digivolution cards as this Digimon or fewer are deleted, if you have [Valner Dragnogh], trash their top security card.",
     "form": "Mega",
     "id": "ED01-02_P1",
     "illustrator": "No Illustrator",
@@ -3464,7 +3464,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Your Turn] This Digimon with the [ALYSION]\u00a0trait gains\uff1cSecurity A. +1\uff1e ",
+    "digivolveEffect": "[Your Turn] This Digimon with the [ALYSION]\u00a0trait gains \uff1cSecurity A. +1\uff1e ",
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
@@ -3520,7 +3520,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Your Turn] This Digimon with the [ALYSION]\u00a0trait gains\uff1cSecurity A. +1\uff1e ",
+    "digivolveEffect": "[Your Turn] This Digimon with the [ALYSION]\u00a0trait gains \uff1cSecurity A. +1\uff1e ",
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
@@ -3726,7 +3726,7 @@
     "color": "Blue",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] If this Digimon has the [ALYSION]\u00a0trait, Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If this Digimon has the [ALYSION]\u00a0trait, Trash the bottom digivolution card of 1 of your opponent's Digimon.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
@@ -3782,7 +3782,7 @@
         "level": "2"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the bottom digivolution card of 1 of your opponent's Digimon.",
     "dnaDigivolve": "-",
     "dp": "1000",
     "dualEffect": "-",
@@ -3838,7 +3838,7 @@
         "level": "2"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] Trash the bottom digivolution card of 1 of your opponent's Digimon.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the bottom digivolution card of 1 of your opponent's Digimon.",
     "dnaDigivolve": "-",
     "dp": "1000",
     "dualEffect": "-",
@@ -4006,7 +4006,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] If this Digimon has the [ALYSION]\u00a0trait, it unsuspends.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If this Digimon has the [ALYSION]\u00a0trait, it unsuspends.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -4062,7 +4062,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[When Attacking] [Once Per Turn] If this Digimon has the [ALYSION]\u00a0trait, it unsuspends.",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If this Digimon has the [ALYSION]\u00a0trait, it unsuspends.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
