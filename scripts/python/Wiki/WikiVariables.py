@@ -78,6 +78,8 @@ wikiPageLinks = [
       'url': 'https://digimoncardgame.fandom.com/wiki/BT-26:_BOOSTER_TIMELESS_BONDS'},
       {'name': '▹BOOSTER IGNITION OF X [BT-27]',
       'url': 'https://digimoncardgame.fandom.com/wiki/BT-27:_BOOSTER_IGNITION_OF_X'},
+      {'name': '▹BOOSTER ABYSS OF X [BT-28]',
+      'url': 'https://digimoncardgame.fandom.com/wiki/BT-28:_ABYSS_OF_X'},
   
     {'name': '▹THEME BOOSTER CLASSIC COLLECTION [EX-01]',
         'url': 'https://digimoncardgame.fandom.com/wiki/EX-01:_Theme_Booster_Classic_Collection'},
@@ -257,7 +259,8 @@ NoteDictionary = {
     'BT-25: BOOSTER DUAL REVOLUTION': '▹BOOSTER DUAL REVOLUTION [BT-25]',
     'BT-26: BOOSTER TIMELESS BONDS': '▹BOOSTER TIMELESS BONDS [BT-26]',
     'BT-27: BOOSTER IGNITION OF X': '▹BOOSTER IGNITION OF X [BT-27]',
-  
+    'BT-28: BOOSTER ABYSS OF X': '▹BOOSTER ABYSS OF X [BT-28]',
+
     'EX-01: Theme Booster Classic Collection': '▹THEME BOOSTER CLASSIC COLLECTION [EX-01]',
     'EX-02: Theme Booster Digital Hazard': '▹THEME BOOSTER DIGITAL HAZARD [EX-02]',
     'EX-03: Theme Booster Draconic Roar': '▹THEME BOOSTER DRAGONIC ROAR [EX-03]',
