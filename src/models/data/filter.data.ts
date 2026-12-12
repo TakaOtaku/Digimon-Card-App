@@ -338,7 +338,7 @@ export const Types: string[] = [
   'Rock',
   'Rock Dragon',
   'Rocket (App Name)',
-  'Role-playing game (App Name)',
+  'Role-playing (App Name)',
   'Roulette (App Name)',
   'Royal Base',
   'Royal Knight',
