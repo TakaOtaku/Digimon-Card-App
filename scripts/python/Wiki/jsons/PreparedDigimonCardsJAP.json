@@ -170106,6 +170106,167 @@
     "assembly": "-",
     "attribute": "-",
     "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT28-001-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BT28-001",
+    "cardType": "",
+    "color": "[[]]",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "-",
+    "id": "BT28-001",
+    "illustrator": "To be completed",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "[[:Category:|]]",
+      "japanese": "",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "\u25b9BOOSTER ABYSS OF X [BT-28]",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "-",
+    "rarity": "-",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "-",
+    "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Vaccine",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT28-039-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "BT28-039",
+    "cardType": "Digimon/Option",
+    "color": "Yellow/Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Yellow",
+        "cost": "4",
+        "level": "5"
+      },
+      {
+        "color": "Blue",
+        "cost": "4",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "12000",
+    "dualEffect": "[Arts Digivolve] ",
+    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cBlocker\uff1e \n\uff1cArmor Purge\uff1e \n[When Digivolving] [When Attacking] (Once Per Turn) By trashing 1 [X Antibody] or card with [Magnamon]\u00a0in its name or the [Armor Form]\u00a0trait from this Digimon's digivolution cards, you may activate 1 [Main] effect on this card's Option side.",
+    "form": "Mega",
+    "id": "BT28-039",
+    "illustrator": "Spareribs",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Magnamon (X Antibody)/Shining Gold Solar Storm",
+      "japanese": "\u30de\u30b0\u30ca\u30e2\u30f3X\u6297\u4f53/\u30b7\u30e3\u30a4\u30cb\u30f3\u30b0\u30b4\u30fc\u30eb\u30c9\u30bd\u30fc\u30e9\u30fc\u30b9\u30c8\u30fc\u30e0",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "\u25b9BOOSTER ABYSS OF X [BT-28]",
+    "optionCardColourRequirement": "Yellow/Blue",
+    "optionCardEffect": "\uff1cUse Req. ([Armor Form] trait)\uff1e \n[Main] For each of your opponent's Digimon, activate the effect below:\n\u30fb Until your opponent's turn ends, 1 of your Digimon gets +3000 DP and 1 of their Digimon gets -6000 DP.",
+    "playCost": "5",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "[Rule] Trait: Has [Armor Form] Form and [Free] Attribute.",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] [Magnamon]\u00a0in name: Cost 4\n[Digivolve] 10000 DP or higher w/[Armor Form]\u00a0trait: Cost 4 ",
+    "type": "Holy Warrior/Royal Knight",
+    "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT28-101-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BT28-101",
+    "cardType": "Option",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "{Security} [Opponent's Turn] When one of your opponent's Digimon attacks, by flipping this card face down, you may change the attack target to 1 of your Digimon with [Ogudomon]\u00a0in its name or the [Seven Great Demon Lords]\u00a0trait.\n[Main] Add your bottom security card to the hand and place this card face up as the bottom security card.",
+    "form": "-",
+    "id": "BT28-101",
+    "illustrator": "Itohiro",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Invitation to the Underworld",
+      "japanese": "\u51a5\u5e9c\u3078\u306e\u8a98\u3044",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "\u25b9BOOSTER ABYSS OF X [BT-28]",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "2",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] By suspending 1 of your [Gate of Deadly Sins] on the field, you may play 1 level 6 or lower Digimon card with the [Seven Great Demon Lords]\u00a0trait from under that card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "Seven Great Demon Lords",
+    "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
       "00"
     ],
     "burstDigivolve": "-",
