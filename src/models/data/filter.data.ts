@@ -146,6 +146,7 @@ export const Types: string[] = [
   'Bird',
   'Bird Dragon',
   'Birdkin',
+  'Bio',
   'Blue Flare',
   'Boss',
   'Brain Training (App Name)',
@@ -232,12 +233,14 @@ export const Types: string[] = [
   'Ghost',
   'Giant Bird',
   'Global (App Name)',
+  'Gluttony',
   'God Beast',
   'Gossip (App Name)',
   'Gossip Review (App Name)',
   'Gourmet (App Name)',
   'GPS (App Name)',
   'Grappling Agent',
+  'Greed',
   'Ground Combat Agent',
   'Hacking (App Name)',
   'Hero',
@@ -257,6 +260,7 @@ export const Types: string[] = [
   'Invincible (App Name)',
   'Jamming (App Name)',
   'Larva',
+  'Kurata\'s Army',
   'LCD',
   'Legend-Arms',
   'Lesser',
@@ -416,6 +420,7 @@ export const Types: string[] = [
   'Wicked God',
   'Witchelny',
   'Wizard',
+  'Wrath',
   'X Antibody',
   'X Program',
   'Xros Heart',
@@ -441,6 +446,10 @@ export const Types: string[] = [
   'Titan',
   'Transmutation (App Name)',
   'Unzip (App Name)',
+  'Lust',
+  'Envy',
+  'Sloth',
+  'Pride',  
 ].sort();
 
 export const Illustrators: string[] = [
@@ -528,13 +537,12 @@ export const Illustrators: string[] = [
 ].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 
 export const SpecialRequirements: string[] = [
-  'Digivolve',
-  'DNA Digivolution',
-  'DigiXros',
-  'Burst Digivolve',
-  'ACE',
   'App Fusion',
   'Assembly',
+  'Burst Digivolve',
+  'Digivolve',
+  'DigiXros',
+  'DNA Digivolution',
 ];
 
 export const Restrictions: string[] = ['Banned', 'Restricted to 1'];
