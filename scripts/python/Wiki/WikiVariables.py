@@ -79,7 +79,7 @@ wikiPageLinks = [
       {'name': '▹BOOSTER IGNITION OF X [BT-27]',
       'url': 'https://digimoncardgame.fandom.com/wiki/BT-27:_BOOSTER_IGNITION_OF_X'},
       {'name': '▹BOOSTER ABYSS OF X [BT-28]',
-      'url': 'https://digimoncardgame.fandom.com/wiki/BT-28:_ABYSS_OF_X'},
+      'url': 'https://digimoncardgame.fandom.com/wiki/BT-28:_BOOSTER_ABYSS_OF_X'},
   
     {'name': '▹THEME BOOSTER CLASSIC COLLECTION [EX-01]',
         'url': 'https://digimoncardgame.fandom.com/wiki/EX-01:_Theme_Booster_Classic_Collection'},
