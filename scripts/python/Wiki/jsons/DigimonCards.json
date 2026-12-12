@@ -141278,6 +141278,58 @@
     "version": "Normal"
   },
   {
+    "AAs": [],
+    "JAAs": [],
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT28-001.webp",
+    "cardLv": "-",
+    "cardNumber": "BT28-001",
+    "cardType": "",
+    "color": "[[]]",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "-",
+    "id": "BT28-001",
+    "illustrator": "To be completed",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "[[:Category:|]]",
+      "japanese": "",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "\u25b9BOOSTER ABYSS OF X [BT-28]",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "-",
+    "rarity": "-",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "-",
+    "version": "Normal"
+  },
+  {
     "AAs": [
       {
         "id": "BT28-039_P1",
@@ -141344,7 +141396,7 @@
     "rule": "[Rule] Trait: Has [Armor Form] Form and [Free] Attribute.",
     "securityEffect": "-",
     "specialDigivolve": "[Digivolve] [Magnamon]\u00a0in name: Cost 4\n[Digivolve] 10000 DP or higher w/[Armor Form]\u00a0trait: Cost 4 ",
-    "type": "Holy Warrior/Royal Knight",
+    "type": "Holy Warrior/X Antibody/Royal Knight",
     "version": "Normal"
   },
   {
