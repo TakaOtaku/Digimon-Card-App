@@ -711,12 +711,12 @@
       "question": "Q: I have 2 blue Tamers in play. During my turn, does this card's inherited effect grant +2000 DP?"
     },
     {
-      "answer": "A: No, you cannot because it was already used. [Once Per Turn] effects are per card.[2]",
-      "question": "Q: After unsuspending itself with its [When Attacking] [Once Per Turn] effect, I digivolve into a new Digimon and attack with it. The security check reveals a card that \uff1cDe-Digivolve  1\uff1e it back into [BT1-115 Veedramon]. Can I use the [Once Per Turn] effect of Veedramon again?"
+      "answer": "A: No, you cannot because it was already used. (Once Per Turn) effects are per card.[2]",
+      "question": "Q: After unsuspending itself with its [When Attacking] (Once Per Turn) effect, I digivolve into a new Digimon and attack with it. The security check reveals a card that \uff1cDe-Digivolve  1\uff1e it back into [BT1-115 Veedramon]. Can I use the (Once Per Turn) effect of Veedramon again?"
     },
     {
-      "answer": "A: Yes, you can use the [Once Per Turn] effect of the new [BT1-115 Veedramon] again. [Once Per Turn] effects are per card.[2]",
-      "question": "Q: After unsuspending itself with its [When Attacking] [Once Per Turn] effect, it got \uff1cDe-Digivolve  1\uff1e into a level 3. I evolve it back into [BT1-115 Veedramon]. Can I use its effect?"
+      "answer": "A: Yes, you can use the (Once Per Turn) effect of the new [BT1-115 Veedramon] again. (Once Per Turn) effects are per card.[2]",
+      "question": "Q: After unsuspending itself with its [When Attacking] (Once Per Turn) effect, it got \uff1cDe-Digivolve  1\uff1e into a level 3. I evolve it back into [BT1-115 Veedramon]. Can I use its effect?"
     }
   ],
   "BT10-001": [
@@ -12905,7 +12905,7 @@
       "question": "Q: If my opponent has multiple Tamers but only 1 Digimon in play, do I gain 1 memory for each of my opponent's Tamers even though only 1 Digimon will be suspended?"
     },
     {
-      "answer": "A: Yes. The effect reads, \u201cYou may delete that Digimon,\u201d so you can choose not to.  If you choose not to, the effect\u2019s [Once Per Turn] requirement won\u2019t be used up, either.[1]",
+      "answer": "A: Yes. The effect reads, \u201cYou may delete that Digimon,\u201d so you can choose not to.  If you choose not to, the effect\u2019s (Once Per Turn) requirement won\u2019t be used up, either.[1]",
       "question": "Q: If my opponent\u2019s Digimon with 6000 DP or less becomes suspended, can I choose NOT to delete it with this card\u2019s [All Turns] effect?"
     },
     {
