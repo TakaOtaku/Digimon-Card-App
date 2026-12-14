@@ -306,6 +306,7 @@ export const Types: string[] = [
   'Mythical Dragon',
   'Navi (App Name)',
   'News (App Name)',
+  'NEXT',
   'Night Claw',
   'NO DATA',
   'NSo',
