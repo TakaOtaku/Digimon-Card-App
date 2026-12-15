@@ -222587,9 +222587,9 @@
     "AAs": [
       {
         "id": "EX14-005_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Moyasi",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
@@ -222601,26 +222601,26 @@
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-005.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.2",
     "cardNumber": "EX14-005",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digi-Egg",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveEffect": "[On Deletion] If your opponent has 10 or more cards in their trash, you may play 1 play cost 4 or lower [Evil] card from your trash without paying the cost.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
     "effect": "-",
-    "form": "-",
+    "form": "In-Training",
     "id": "EX14-005",
-    "illustrator": "To be completed",
+    "illustrator": "Moyasi",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Pagumon",
+      "japanese": "\u30d1\u30b0\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -222629,7 +222629,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "-",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -222639,7 +222639,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Lesser/Wrath",
     "version": "Normal"
   },
   {
@@ -222705,9 +222705,9 @@
     "AAs": [
       {
         "id": "EX14-007_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Kazumasa Yasukuni",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
@@ -222719,26 +222719,26 @@
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-007.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.2",
     "cardNumber": "EX14-007",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digi-Egg",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveEffect": "[All Turns] (Once Per Turn) When effects play any of your opponent's Digimon, \uff1cDraw 1\uff1e and trash 1 card in your hand.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
     "effect": "-",
-    "form": "-",
+    "form": "In-Training",
     "id": "EX14-007",
-    "illustrator": "To be completed",
+    "illustrator": "Kazumasa Yasukuni",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Bukamon",
+      "japanese": "\u30d7\u30ab\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -222747,7 +222747,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "-",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -222757,16 +222757,16 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Lesser/Envy",
     "version": "Normal"
   },
   {
     "AAs": [
       {
         "id": "EX14-008_P1",
-        "illustrator": "To be completed",
+        "illustrator": "tyuga",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
@@ -222778,26 +222778,26 @@
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-008.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.2",
     "cardNumber": "EX14-008",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digi-Egg",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the top card of your deck. Then, this Digimon gets +1000 DP for the turn for every 5 cards in your trash.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
     "effect": "-",
-    "form": "-",
+    "form": "In-Training",
     "id": "EX14-008",
-    "illustrator": "To be completed",
+    "illustrator": "tyuga",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Yaamon",
+      "japanese": "\u30e4\u30fc\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -222806,7 +222806,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "-",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -222816,7 +222816,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Lesser/Gluttony",
     "version": "Normal"
   },
   {
@@ -223135,40 +223135,51 @@
     "AAs": [
       {
         "id": "EX14-014_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Kazumasa Yasukuni",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-014.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.3",
     "cardNumber": "EX14-014",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue/Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "1",
+        "level": "2"
+      },
+      {
+        "color": "Purple",
+        "cost": "1",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When effects play any of your opponent's Digimon, gain 1 memory.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "1000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Moving] [On Play] Reveal the top 3 cards of your deck. Add 1 card with [Leviamon]\u00a0in its text or the [Mollusk] among them to the hand. Return the rest to the bottom of the deck. Then, trash 1 card in your hand.",
+    "form": "Rookie",
     "id": "EX14-014",
-    "illustrator": "To be completed",
+    "illustrator": "Kazumasa Yasukuni",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Gizamon",
+      "japanese": "\u30ae\u30b6\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223176,8 +223187,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223186,8 +223197,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] [Bukamon]: Cost 0 ",
+    "type": "Sea Animal/Envy",
     "version": "Normal"
   },
   {
@@ -223253,40 +223264,51 @@
     "AAs": [
       {
         "id": "EX14-016_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Kazumasa Yasukuni",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-016.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.4",
     "cardNumber": "EX14-016",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue/Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "3",
+        "level": "3"
+      },
+      {
+        "color": "Purple",
+        "cost": "3",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When effects play any of your opponent's Digimon, gain 1 memory.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "4000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[Security] At the end of the battle, play this card without paying the cost.\n[On Play] [When Digivolving] For each of your opponent's Digimon, trash any 1 digivolution card from their Digimon. Then, 1 of their Digimon with no digivolution cards can't suspend until their turn ends.",
+    "form": "Champion",
     "id": "EX14-016",
-    "illustrator": "To be completed",
+    "illustrator": "Kazumasa Yasukuni",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Gesomon",
+      "japanese": "\u30b2\u30bd\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223294,8 +223316,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "4",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223304,8 +223326,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.3 w/[Sea Animal]/[Crustacean]\u00a0trait: Cost 2 ",
+    "type": "Mollusk/Envy",
     "version": "Normal"
   },
   {
@@ -223368,43 +223390,47 @@
     "version": "Normal"
   },
   {
-    "AAs": [
-      {
-        "id": "EX14-018_P1",
-        "illustrator": "To be completed",
-        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
-      }
-    ],
+    "AAs": [],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-018.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.5",
     "cardNumber": "EX14-018",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue/Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "4",
+        "level": "4"
+      },
+      {
+        "color": "Purple",
+        "cost": "4",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] This Digimon with [Leviamon]\u00a0in its name or the [Envy]\u00a0trait gains \uff1cExecute\uff1e ",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "7000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Digivolving] [When Attacking] (Once Per Turn) You may play 1 level 4 or lower Digimon card from your opponent's Digimon's digivolution cards or trash without paying the cost. This play doesn't activate [On Play] effects.\n[All Turns] (Once Per Turn) When effects play any of your opponent's Digimon, if they have as many total Digimon and Tamers as you or more, this Digimon may digivolve into a Digimon card with [Leviamon]\u00a0in its name in the trash without paying the cost.",
+    "form": "Ultimate",
     "id": "EX14-018",
-    "illustrator": "To be completed",
+    "illustrator": "Kazumasa Yasukuni",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "WaruSeadramon",
+      "japanese": "\u30ef\u30eb\u30b7\u30fc\u30c9\u30e9\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223412,8 +223438,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "7",
+    "rarity": "R",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223422,8 +223448,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.4 w/[Mollusk]/[Envy]\u00a0trait: Cost 3 ",
+    "type": "Aquatic/Envy",
     "version": "Normal"
   },
   {
@@ -224489,43 +224515,42 @@
     "version": "Normal"
   },
   {
-    "AAs": [
-      {
-        "id": "EX14-037_P1",
-        "illustrator": "To be completed",
-        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
-      }
-    ],
+    "AAs": [],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-037.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.3",
     "cardNumber": "EX14-037",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the top 2 cards of your deck.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "1000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Moving] [On Play] Reveal the top 3 cards of your deck. Add 1 card with [Beelzemon]\u00a0in its text or the [Evil], [Wizard] or [Gluttony]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, trash 1 card in your hand.",
+    "form": "Rookie",
     "id": "EX14-037",
-    "illustrator": "To be completed",
+    "illustrator": "tyuga",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Impmon",
+      "japanese": "\u30a4\u30f3\u30d7\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -224533,8 +224558,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "R",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -224544,7 +224569,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Evil/Gluttony",
     "version": "Normal"
   },
   {
@@ -224669,40 +224694,46 @@
     "AAs": [
       {
         "id": "EX14-040_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Moyasi",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-040.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.3",
     "cardNumber": "EX14-040",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the top card of both players' decks.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "1000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Moving] [On Play] Reveal the top 3 cards of your deck. Add 1 card with [Creepymon]\u00a0in its text or the [Evil], [Fallen Angel] or [Wrath]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, trash 1 card in your hand.",
+    "form": "Rookie",
     "id": "EX14-040",
-    "illustrator": "To be completed",
+    "illustrator": "Moyasi",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "DemiDevimon",
+      "japanese": "\u30d4\u30b3\u30c7\u30d3\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -224710,8 +224741,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -224721,7 +224752,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Evil/Wrath",
     "version": "Normal"
   },
   {
@@ -224787,40 +224818,46 @@
     "AAs": [
       {
         "id": "EX14-042_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Moyasi",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-042.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.4",
     "cardNumber": "EX14-042",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the top card of both players' decks.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "4000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Moving] [On Play] [When Digivolving] If your opponent's trash has 10 or fewer cards, trash the top 2 cards of both players' decks.\n[All Turns] While your opponent's trash has 10 or more cards, this Digimon gains \uff1cGuard\uff1e ",
+    "form": "Champion",
     "id": "EX14-042",
-    "illustrator": "To be completed",
+    "illustrator": "Moyasi",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Vilemon",
+      "japanese": "\u30a4\u30d3\u30eb\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -224828,8 +224865,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "4",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -224839,47 +224876,53 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Evil/Wrath",
     "version": "Normal"
   },
   {
     "AAs": [
       {
         "id": "EX14-043_P1",
-        "illustrator": "To be completed",
+        "illustrator": "tyuga",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-043.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.4",
     "cardNumber": "EX14-043",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) Trash the top 2 cards of your deck.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "5000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "\uff1cBlocker\uff1e \n[When Moving] [When Digivolving] Trash the top 2 cards of your deck. Then, you may return 1 purple card with [Beelzemon]\u00a0in its text or the [Evil], [Wizard] or [Gluttony]\u00a0trait from your trash to the hand.",
+    "form": "Champion",
     "id": "EX14-043",
-    "illustrator": "To be completed",
+    "illustrator": "tyuga",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Wizardmon",
+      "japanese": "\u30a6\u30a3\u30b6\u30fc\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -224887,8 +224930,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "5",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -224898,7 +224941,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Wizard/Gluttony",
     "version": "Normal"
   },
   {
@@ -225082,40 +225125,46 @@
     "AAs": [
       {
         "id": "EX14-047_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Moyasi",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-047.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.5",
     "cardNumber": "EX14-047",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When your opponent's deck is trashed from, this Digimon with [Creepymon] in its name may unsuspend.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "7000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Digivolving] [When Attacking] (Once Per Turn) Delete 1 of your opponent's level 4 or lower Digimon. If this effect didn't delete, trash the top 2 cards of both players' decks.\n[All Turns] (Once Per Turn) When your opponent's deck is trashed from, you may play 1 play cost 4 or lower [Evil] or [Wrath]\u00a0trait Digimon card from your trash without paying the cost.",
+    "form": "Ultimate",
     "id": "EX14-047",
-    "illustrator": "To be completed",
+    "illustrator": "Moyasi",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "SkullSatamon",
+      "japanese": "\u30b9\u30ab\u30eb\u30b5\u30bf\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225123,58 +225172,64 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "7",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
       "japanese": "Not released",
       "korean": "Not released"
     },
-    "rule": "-",
+    "rule": "[Rule] Trait: Has [Fallen Angel] Type.",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Undead/Wrath",
     "version": "Normal"
   },
   {
     "AAs": [
       {
         "id": "EX14-048_P1",
-        "illustrator": "To be completed",
+        "illustrator": "tyuga",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Free",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-048.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.5",
     "cardNumber": "EX14-048",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When this Digimon with [Beelzemon]\u00a0in its name would leave the battle area, by returning 3 cards from your trash to the bottom of the deck, it doesn't leave.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "7000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] [When Digivolving] Trash the top 3 cards of your deck. Then, delete 1 of your opponent's level 4 or lower Digimon. For every 10 cards in your trash, add 1 to this effect's level maximum.\n[Your Turn] When your deck is trashed from, this Digimon may digivolve into a Digimon card with [Baalmon] or [Beelzemon]\u00a0in its name in the trash with the cost reduced by 1.",
+    "form": "Ultimate",
     "id": "EX14-048",
-    "illustrator": "To be completed",
+    "illustrator": "tyuga",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Baalmon",
+      "japanese": "\u30d0\u30a2\u30eb\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225182,8 +225237,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "7",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -225193,7 +225248,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Wizard/Gluttony",
     "version": "Normal"
   },
   {
@@ -225455,38 +225510,55 @@
         "id": "EX14-053_P1",
         "illustrator": "To be completed",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Alternative Art "
+      },
+      {
+        "id": "EX14-053_P2",
+        "illustrator": "To be completed",
+        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
+        "type": "Rare Pull (Gold Foil)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "-",
-    "attribute": "-",
+    "assembly": "[Assembly\u00a0-5] 3 [Wrath]\u00a0trait cards w/different levels",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-053.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.6",
     "cardNumber": "EX14-053",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple/Red",
     "digiXros": "-",
-    "digivolveCondition": [],
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "4",
+        "level": "5"
+      },
+      {
+        "color": "Red",
+        "cost": "4",
+        "level": "5"
+      }
+    ],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "12000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "\uff1cRaid\uff1e \n\uff1cPiercing\uff1e \n\uff1cEngage\uff1e \n[On Play] [When Digivolving] [When Attacking] Delete all of your opponent's lowest DP Digimon. If this effect didn't delete, trash their deck's top 2 cards.\n[Your Turn] While your opponent's trash has 10 or more cards, this Digimon gains \uff1cSecurity A. +1\uff1e and +5000 DP.",
+    "form": "Mega",
     "id": "EX14-053",
-    "illustrator": "To be completed",
+    "illustrator": "Moyasi",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Creepymon",
+      "japanese": "\u30c7\u30fc\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225494,18 +225566,18 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "12",
+    "rarity": "SR",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
       "japanese": "Not released",
       "korean": "Not released"
     },
-    "rule": "-",
+    "rule": "[Rule] Trait: Has [Fallen Angel] Type.",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.5 w/[Fallen Angel]/[Wrath]\u00a0trait: Cost 3 ",
+    "type": "Demon Lord/Wrath/Seven Great Demon Lords",
     "version": "Normal"
   },
   {
@@ -225784,38 +225856,55 @@
         "id": "EX14-058_P1",
         "illustrator": "To be completed",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Alternative Art "
+      },
+      {
+        "id": "EX14-058_P2",
+        "illustrator": "To be completed",
+        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
+        "type": "Rare Pull (Gold Foil)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "-",
-    "attribute": "-",
+    "assembly": "[Assembly\u00a0-5] 3 [Envy]\u00a0trait cards w/different levels",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-058.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.6",
     "cardNumber": "EX14-058",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple/Blue",
     "digiXros": "-",
-    "digivolveCondition": [],
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "5",
+        "level": "5"
+      },
+      {
+        "color": "Blue",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "13000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cDecode (Lv.5 or lower w/[Envy]\u00a0trait)\uff1e \n[On Play] [When Digivolving] If your opponent has as many total Digimon and Tamers as you or more, delete all of their Digimon with the fewest digivolution cards. Then, delete 1 of their Digimon with the most digivolution cards.\n[All Turns] (Once Per Turn) When any of your opponent's Digimon are deleted, this Digimon gains \uff1cRush\uff1e , \uff1cPiercing\uff1e and +3000 DP until your turn ends.",
+    "form": "Mega",
     "id": "EX14-058",
-    "illustrator": "To be completed",
+    "illustrator": "Kazumasa Yasukuni",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Leviamon",
+      "japanese": "\u30ea\u30f4\u30a1\u30a4\u30a2\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225823,8 +225912,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "13",
+    "rarity": "SR",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -225833,8 +225922,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.5 w/[Aquabeast]/[Aquatic]\u00a0trait: Cost 4 ",
+    "type": "Demon Lord/Envy/Seven Great Demon Lords",
     "version": "Normal"
   },
   {
@@ -226487,14 +226576,7 @@
     "version": "Normal"
   },
   {
-    "AAs": [
-      {
-        "id": "EX14-070_P1",
-        "illustrator": "To be completed",
-        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
-      }
-    ],
+    "AAs": [],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -226506,24 +226588,24 @@
     "cardImage": "assets/images/cards/EX14-070.webp",
     "cardLv": "-",
     "cardNumber": "EX14-070",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Tamer",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "-",
+    "effect": "When this card is trashed from the deck, you may play it from your trash without paying the cost.\n[Start of Your Turn] If you have 2 or less memory, set it to 3.\n[End of Opponent's Turn] If your trash has 10 or more cards and you don't have a Digimon, by returning this Tamer to the bottom of the deck, you may play 1 [Impmon] from your trash without paying the cost.",
     "form": "-",
     "id": "EX14-070",
-    "illustrator": "To be completed",
+    "illustrator": "No Illustrator",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Ai & Mako",
+      "japanese": "\u30a2\u30a4\uff06\u30de\u30b3\u30c8",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -226531,7 +226613,7 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
+    "playCost": "4",
     "rarity": "-",
     "restrictions": {
       "chinese": "Not released",
@@ -226540,9 +226622,9 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Gluttony",
     "version": "Normal"
   },
   {
@@ -226922,33 +227004,39 @@
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "-",
-    "attribute": "-",
+    "assembly": "[Assembly\u00a0-7] 7 [Pride]/[Envy]/[Wrath]/[Sloth]/[Greed]/[Gluttony]/[Lust]/[Seven Great Demon Lords]\u00a0trait cards w/different names",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-077.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.6",
     "cardNumber": "EX14-077",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "16000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] [When Digivolving] [When Attacking] (Once Per Turn) If there's black in your opponent's trash or this Digimon's digivolution cards, \uff1cDe-Digivolve 4\uff1e 1 of their Digimon. If blue, trash all cards under 1 of their Digimon or Tamers. If yellow, 1 of their Digimon gets -12000 DP until their turn ends. If red, trash their top security card. If green, this Digimon may battle 1 of their Digimon. Then, you may delete 1 Digimon.\n[On Deletion] You may play or use 1 [Seven Great Demon Lords]\u00a0trait card from your trash without paying the cost.",
+    "form": "Mega",
     "id": "EX14-077",
-    "illustrator": "To be completed",
+    "illustrator": "IWAO",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Ogudomon",
+      "japanese": "\u30aa\u30b0\u30c9\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -226956,7 +227044,7 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
+    "playCost": "16",
     "rarity": "SEC",
     "restrictions": {
       "chinese": "Not released",
@@ -226966,8 +227054,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.5 or higher w/[Seven Great Demon Lords]\u00a0trait: Cost 5 ",
+    "type": "Avatar/Pride/Envy/Wrath/Sloth/Greed/Gluttony/Lust",
     "version": "Normal"
   },
   {
