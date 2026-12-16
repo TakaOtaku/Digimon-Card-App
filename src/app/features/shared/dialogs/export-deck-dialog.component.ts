@@ -135,7 +135,12 @@ export class ExportDeckDialogComponent implements OnInit {
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = () => resolve(img);
-      img.onerror = () => reject(new Error(`load ${url} fail`));
+      // A card without art (new Alysion cards) draws the placeholder: a rejected image would stop the counts from being drawn
+      const placeholder = 'assets/images/card_placeholder.png';
+      img.onerror = () =>
+        url === placeholder
+          ? reject(new Error(`load ${url} fail`))
+          : ExportDeckDialogComponent.loadCanvasImage(placeholder).then(resolve, reject);
       img.src = url.startsWith(environment.cardImageBaseUrl) ? '/card-images/' + url.slice(environment.cardImageBaseUrl.length) : url;
     });
   }

@@ -46,6 +46,6 @@ describe('SetFilterComponent', () => {
     TestBed.inject(DigimonCardStore).updateFormat('alysion');
     expect(shown()).toEqual(expect.arrayContaining(['BT1', 'ST6', 'BD01', 'SD02']));
     expect(shown()).not.toContain('BT5');
-    expect(titles()).toEqual(['Standard', 'Starter Decks', 'Alysion']);
+    expect(titles()).toEqual(['Standard', 'Starter Decks', 'Bonus', 'Alysion']);
   });
 });

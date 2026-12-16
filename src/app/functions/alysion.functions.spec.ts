@@ -16,6 +16,10 @@ describe('alysion functions', () => {
     c('ST7-01'),
     c('BT2-047'),
     c('BT1-084', 'Banned'),
+    c('P-001'),
+    c('P-001_P1'),
+    c('P-027'),
+    c('P-028'),
   ];
 
   it('keeps Alysion prints and base prints of reused sets', () => {
@@ -28,6 +32,8 @@ describe('alysion functions', () => {
       'ST6-01',
       'BT2-047',
       'BT1-084',
+      'P-001',
+      'P-027',
     ]);
   });
 
@@ -48,8 +54,8 @@ describe('alysion functions', () => {
   });
 
   it('knows the sets of the pool', () => {
-    expect(['BD01', 'ED02', 'SD01', 'BT1', 'ST6'].every(isAlysionSet)).toBe(true);
-    expect(['BT5', 'ST7', 'EX1', 'P'].some(isAlysionSet)).toBe(false);
+    expect(['BD01', 'ED02', 'SD01', 'BT1', 'ST6', 'P'].every(isAlysionSet)).toBe(true);
+    expect(['BT5', 'ST7', 'EX1'].some(isAlysionSet)).toBe(false);
   });
 
   it('treats a deck without a format as paper', () => {

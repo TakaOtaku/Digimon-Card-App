@@ -17,14 +17,20 @@ export function onlyModeChanged(before: ISettings | null, after: ISettings): boo
   return rest(before) === rest(after);
 }
 
+// Only the first promos P-001 to P-027 are reused in Alysion
+const ALYSION_PROMO = /^P-0(0[1-9]|1\d|2[0-7])$/;
+
 export function isAlysionSet(set: string): boolean {
-  return ALYSION_ONLY_SET.test(set) || ALYSION_REUSED_SETS.includes(set);
+  return ALYSION_ONLY_SET.test(set) || ALYSION_REUSED_SETS.includes(set) || set === 'P';
 }
 
 // Alysion's own cards with every print; reused paper cards only as their base print
 export function isInAlysionPool(card: Pick<DigimonCard, 'id' | 'cardNumber'>): boolean {
   const set = setOf(card.cardNumber);
-  return ALYSION_ONLY_SET.test(set) || (ALYSION_REUSED_SETS.includes(set) && card.id === card.cardNumber);
+  return (
+    ALYSION_ONLY_SET.test(set) ||
+    ((ALYSION_REUSED_SETS.includes(set) || ALYSION_PROMO.test(card.cardNumber)) && card.id === card.cardNumber)
+  );
 }
 
 /** Alysion lists only decks whose cards are all released there, whatever the backend returns. */
