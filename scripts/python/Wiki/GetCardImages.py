@@ -104,9 +104,9 @@ def remove_suffix_and_extension(input_string):
   return without_suffix
 
 def illustrator_suffix(image_id):
-  """'BT24-034_P2', 'BT24-034_P2-Sample' or '_P2' -> '_P2'; '...-Errata' -> '-Errata'; the base card -> None."""
-  match = re.search(r'(_P\d+|-Errata)(?:-(?:Sample|J))*$', image_id)
-  return match.group(1) if match else None
+  """'BT24-034_P2', 'BT24-034_P2-Sample' or '_P2' -> '_P2'; '..._P1-Errata' -> '_P1'; '...-Errata' -> '-Errata'; the base card -> None."""
+  match = re.search(r'(_P\d+)(?:-Errata)?(?:-(?:Sample|J))*$|(-Errata)(?:-(?:Sample|J))*$', image_id)
+  return (match.group(1) or match.group(2)) if match else None
 
 def pick_illustrator_row(rows, image_id, note, used, bindings=None):
   """Match the gallery release first; table-position suffixes are only hints within that release."""
@@ -127,7 +127,9 @@ def pick_illustrator_row(rows, image_id, note, used, bindings=None):
         selected = index
         break
   if selected is None:
-    unused = [index for index in matches if index not in used]
+    # A pre-errata base image is not an alternative art: it may only take an errata row
+    unused = [index for index in matches if index not in used
+              and (suffix != '-Errata' or illustrator_suffix(rows[index]['id']) in ('-Errata', None))]
     selected = (unused or [None])[0]
   if bindings is not None and selected is not None and 'Sample' not in image_id:
     bindings[identity] = selected
@@ -199,6 +201,7 @@ def getCardImages(retries=2):
       used_jaas = set()
       english_bindings = {}
       japanese_bindings = {}
+      unmatched_scans = []
 
       # Download images and update notes for the English gallery
       div = soup.find("div", id="gallery-0")
@@ -262,6 +265,20 @@ def getCardImages(retries=2):
                 used_aas.add(aa_index)
             else:
               card.notes = combined_notes
+          elif ('_P' in id_with_p or '-Errata' in id_with_p) and 'Sample' not in id_with_p and img is not None:
+            unmatched_scans.append(id_with_p)
+
+      # The wiki's gallery caption sometimes names another release than the table (a typo or a wrong
+      # wave). A real scan then still belongs to the unused table row with its own number
+      # A pre-errata base image comes last: it only gets a row that no numbered print claimed
+      for id_with_p in sorted(unmatched_scans, key=lambda scan: '_P' not in scan):
+        suffix = illustrator_suffix(id_with_p)
+        index = next((i for i, aa in enumerate(backup_aas)
+                      if i not in used_aas and (suffix == '-Errata' or illustrator_suffix(aa['id']) == suffix)), None)
+        if index is not None:
+          aa = backup_aas[index]
+          card.AAs.append({'id': id_with_p, 'illustrator': aa['illustrator'], 'note': aa['note'], 'type': aa['type']})
+          used_aas.add(index)
 
       known_ids = {aa['id'] for aa in card.AAs}
       for missing in missing_special_prints(card.id, backup_aas, used_aas):

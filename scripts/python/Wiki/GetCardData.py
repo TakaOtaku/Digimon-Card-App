@@ -5,6 +5,7 @@ This module contains functions to parse HTML content from the Digimon Card Game 
 and extract card information into structured data objects.
 """
 from typing import List, Optional, Dict, Any
+import re
 import time
 from bs4 import BeautifulSoup, Tag
 
@@ -267,7 +268,7 @@ def getEnglishIllustrator(rows: List[Tag], digimoncard: DigimonCard) -> None:
             cell_note = cells[1].text
 
             # Pre-Release and Revision Packs don't count as AAs
-            if 'Pre Release' in cell_type or 'Pre Release' in cell_note:
+            if re.search(r'Pre[ -]Release', cell_type + ' ' + cell_note):
                 aa_id = '_P0'
             elif 'Errata' in cell_type or 'Errata' in cell_note:
                 aa_id = '-Errata'
