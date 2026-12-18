@@ -45879,7 +45879,7 @@
     "color": "Black",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "[All Turns] While this Digimon has [Numemon] or [Monzaemon]\u00a0in its name or the [DigiPolice]\u00a0trait, this Digimon gains \uff1cJamming\uff1e and \uff1cReboot\uff1e\n[End of All Turns] You may play 1 [Satsuki Tamahime] from this Digimon's digivolution cards without paying the cost.",
+    "digivolveEffect": "[All Turns] While this Digimon has [Numemon] or [Monzaemon]\u00a0in its name or the [DigiPolice]\u00a0trait, this Digimon gains \uff1cJamming\uff1e and \uff1cReboot\uff1e \n[End of All Turns] You may play 1 [Satsuki Tamahime] from this Digimon's digivolution cards without paying the cost.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
@@ -45951,7 +45951,7 @@
     "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "[All Turns] While this Digimon has the [Dark Animal] or [SoC]\u00a0trait, this Digimon gains \uff1cAlliance\uff1e and \uff1cBlocker\uff1e\n[End of All Turns] You may play 1 [Eiji Nagasumi] from this Digimon's digivolution cards without paying the cost.",
+    "digivolveEffect": "[All Turns] While this Digimon has the [Dark Animal] or [SoC]\u00a0trait, this Digimon gains \uff1cAlliance\uff1e and \uff1cBlocker\uff1e \n[End of All Turns] You may play 1 [Eiji Nagasumi] from this Digimon's digivolution cards without paying the cost.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
@@ -46686,7 +46686,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "When one of your effects trashes this card in your hand, \uff1cDraw 1\uff1e\n[Main] Delete 1 of your opponent's level 4 or lower Digimon.",
+    "effect": "When one of your effects trashes this card in your hand, \uff1cDraw 1\uff1e \n[Main] Delete 1 of your opponent's level 4 or lower Digimon.",
     "form": "-",
     "id": "BT14-100",
     "illustrator": "KISUKE",
@@ -47596,7 +47596,7 @@
     "dnaDigivolve": "-",
     "dp": "4000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Play] Reveal the top 4 cards of your deck. Add 1 Digimon card with the [SoC]\u00a0trait and 1 such Tamer card among them to the hand. Return the rest to the bottom of the deck. If you added cards, trash 1 card in your hand.",
+    "effect": "\uff1cBlocker\uff1e \n[On Play] Reveal the top 4 cards of your deck. Add 1 Digimon card with the [SoC]\u00a0trait and 1 such Tamer card among them to the hand. Return the rest to the bottom of the deck. If you added cards, trash 1 card in your hand.",
     "form": "Champion",
     "id": "BT15-011",
     "illustrator": "Tonamikanji",
@@ -47666,7 +47666,7 @@
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
-    "effect": "\uff1cMaterial Save 2\uff1e\n[Start of Your Turn] By deleting this Digimon, gain 1 memory.\n[On Play] Suspend 1 of your opponent's Digimon. If DigiXrosing with 2 cards, that Digimon can't unsuspend during your opponent's next unsuspend phase.",
+    "effect": "\uff1cMaterial Save 2\uff1e \n[Start of Your Turn] By deleting this Digimon, gain 1 memory.\n[On Play] Suspend 1 of your opponent's Digimon. If DigiXrosing with 2 cards, that Digimon can't unsuspend during your opponent's next unsuspend phase.",
     "form": "Champion",
     "id": "BT15-012",
     "illustrator": "poroze",
@@ -47815,7 +47815,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] You may play 1 play cost 4 or lower red Tamer card from your hand without paying the cost.\n[All Turns] (Once Per Turn) When one of your Tamers is played, delete 1 of your opponent's Digimon with \uff1cBlocker\uff1e",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] You may play 1 play cost 4 or lower red Tamer card from your hand without paying the cost.\n[All Turns] (Once Per Turn) When one of your Tamers is played, delete 1 of your opponent's Digimon with \uff1cBlocker\uff1e",
     "form": "Ultimate",
     "id": "BT15-014",
     "illustrator": "Spareribs",
@@ -48479,7 +48479,7 @@
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] If you have a Tamer with [Matt Ishida]\u00a0in its name, \uff1cDraw 1\uff1e If you don't have a Tamer with [Matt Ishida]\u00a0in its name, you may play 1 Tamer card with [Matt Ishida]\u00a0in its name from your hand with the play cost reduced by 3.",
+    "effect": "[When Digivolving] If you have a Tamer with [Matt Ishida]\u00a0in its name, \uff1cDraw 1\uff1e\n If you don't have a Tamer with [Matt Ishida]\u00a0in its name, you may play 1 Tamer card with [Matt Ishida]\u00a0in its name from your hand with the play cost reduced by 3.",
     "form": "Champion",
     "id": "BT15-024",
     "illustrator": "Kenji Watanabe",
@@ -48640,7 +48640,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] \uff1cDraw 1\uff1e Then, if you have 5 or more cards in your hand, trash 1 card in your hand.\n[All Turns] (Once Per Turn) When one of your Digimon's effects adds cards to your hand, 1 of your opponent's Digimon or Tamers can't suspend until the end of their turn.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] \uff1cDraw 1\uff1e Then, if you have 5 or more cards in your hand, trash 1 card in your hand.\n[All Turns] (Once Per Turn) When one of your Digimon's effects adds cards to your hand, 1 of your opponent's Digimon or Tamers can't suspend until the end of their turn.",
     "form": "Ultimate",
     "id": "BT15-026",
     "illustrator": "Kenji Watanabe",
@@ -48886,7 +48886,7 @@
     "dnaDigivolve": "-",
     "dp": "10000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Play] [On Deletion] Trash the top 2 digivolution cards of all of your opponent's Digimon. Then, return 1 of your opponent's Digimon with no digivolution cards to the bottom of the deck.",
+    "effect": "\uff1cBlocker\uff1e \n[On Play] [On Deletion] Trash the top 2 digivolution cards of all of your opponent's Digimon. Then, return 1 of your opponent's Digimon with no digivolution cards to the bottom of the deck.",
     "form": "Mega",
     "id": "BT15-030",
     "illustrator": "Ishibashi Yosuke",
@@ -49265,7 +49265,7 @@
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Play] [On Deletion] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -6000 DP until the end of their turn.",
+    "effect": "\uff1cBlocker\uff1e \n[On Play] [On Deletion] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -6000 DP until the end of their turn.",
     "form": "Champion",
     "id": "BT15-036",
     "illustrator": "Kazumasa Yasukuni",
@@ -49337,7 +49337,7 @@
     "dnaDigivolve": "-",
     "dp": "4000",
     "dualEffect": "-",
-    "effect": "When an effect trashes this card from the security stack, you may play it without paying the cost.\n\uff1cBarrier\uff1e\n[All Turns] (Once Per Turn) When a card is removed from your security stack, gain 1 memory.",
+    "effect": "When an effect trashes this card from the security stack, you may play it without paying the cost.\n\uff1cBarrier\uff1e \n[All Turns] (Once Per Turn) When a card is removed from your security stack, gain 1 memory.",
     "form": "Champion",
     "id": "BT15-037",
     "illustrator": "tyuga",
@@ -49433,7 +49433,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -6000 DP until the end of their turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if you have 3 or fewer security cards, \uff1cRecovery +1 (Deck)\uff1e ",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -6000 DP until the end of their turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if you have 3 or fewer security cards, \uff1cRecovery +1 (Deck)\uff1e ",
     "form": "Ultimate",
     "id": "BT15-038",
     "illustrator": "tyuga",
@@ -50153,7 +50153,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] 1 of your Digimon gets +3000 DP until the end of your opponent's turn. Then, if one of their Digimon is attacking, you may switch the target of attack to this Digimon.\n[All Turns] While this Digimon is suspended, it isn't affected by the effects of your opponent's Digimon.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] 1 of your Digimon gets +3000 DP until the end of your opponent's turn. Then, if one of their Digimon is attacking, you may switch the target of attack to this Digimon.\n[All Turns] While this Digimon is suspended, it isn't affected by the effects of your opponent's Digimon.",
     "form": "Ultimate",
     "id": "BT15-049",
     "illustrator": "TANIMESO",
@@ -50417,7 +50417,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "[Start of Your Main Phase] [When Digivolving] Suspend 1 of your opponent's Digimon. 1 of your Digimon gains \uff1cPiercing\uff1e for the turn.\n[All Turns] While this Digimon is suspended, it isn't affected by the effects of your opponent's Digimon.",
+    "effect": "[Start of Your Main Phase] [When Digivolving] Suspend 1 of your opponent's Digimon. 1 of your Digimon gains \uff1cPiercing\uff1e for the turn. \n[All Turns] While this Digimon is suspended, it isn't affected by the effects of your opponent's Digimon.",
     "form": "Mega",
     "id": "BT15-053",
     "illustrator": "TANIMESO",
@@ -53862,6 +53862,12 @@
         "illustrator": "p!k@ru",
         "note": "Pre-Release Pack Beginning Observer",
         "type": "Uncommon (Pre Release Stamp)\u00a0"
+      },
+      {
+        "id": "BT16-003_P1",
+        "illustrator": "p!k@ru",
+        "note": "Box Promotion Pack: Beginning Observer",
+        "type": "Box Topper (Foil)\u00a0"
       }
     ],
     "JAAs": [],
@@ -58969,7 +58975,7 @@
   {
     "AAs": [
       {
-        "id": "BT16-077-Errata",
+        "id": "BT16-077_P1-Errata",
         "illustrator": "Tonamikanji",
         "note": "BT-16: Booster Beginning Observer",
         "type": "Alternative Art "
@@ -63221,7 +63227,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "BT17-036_P0",
+        "illustrator": "Nakano Haito",
+        "note": "Pre-Release Pack Secret Crisis",
+        "type": "Uncommon (Pre Release Stamp)\u00a0"
+      }
+    ],
     "JAAs": [
       {
         "id": "BT17-036_P1-J",
@@ -66736,6 +66749,12 @@
         "illustrator": "No Illustrator",
         "note": "AD-01: ADVANCED BOOSTER DIGIMON GENERATION",
         "type": "Rare (Foil)\u00a0"
+      },
+      {
+        "id": "BT17-087_P1",
+        "illustrator": "No Illustrator",
+        "note": "BT-17: Booster Secret Crisis",
+        "type": "Alternative Art "
       }
     ],
     "JAAs": [],
@@ -75415,7 +75434,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "BT19-014_P1",
+        "illustrator": "Tonamikanji",
+        "note": "BT19-20: Special Booster Ver.2.5",
+        "type": "Alternative Art"
+      }
+    ],
     "JAAs": [
       {
         "id": "BT19-014_P1-J",
@@ -92380,6 +92406,12 @@
         "illustrator": "Shoyama Seihou",
         "note": "PB-22: Digimon Liberator Debuggers Set",
         "type": "Alternative Art"
+      },
+      {
+        "id": "BT20-055_P1",
+        "illustrator": "Tonamikanji",
+        "note": "BT19-20: Special Booster Ver.2.5",
+        "type": "Alternative Art "
       }
     ],
     "JAAs": [
@@ -93056,7 +93088,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "BT20-064_P1",
+        "illustrator": "YAMURETSU",
+        "note": "Regionals 25-26 Season 2 Finalist Set",
+        "type": "Top 32 Prize (Participation Stamp)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -93438,7 +93477,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "BT20-070_P1",
+        "illustrator": "To be completed",
+        "note": "Regionals 25-26 Season 2 Champion Set",
+        "type": "Top 2 Prize (Participation Stamp)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -93921,13 +93967,13 @@
   {
     "AAs": [
       {
-        "id": "BT20-077-Errata",
+        "id": "BT20-077_P1-Errata",
         "illustrator": "Takeuchi Moto",
         "note": "BT19-20: Special Booster Ver.2.5",
         "type": "Alternative Art "
       },
       {
-        "id": "BT20-077_P1-Errata",
+        "id": "BT20-077_P2-Errata",
         "illustrator": "itohiro",
         "note": "BT19-20: Special Booster Ver.2.5",
         "type": "Special Rare "
@@ -110354,7 +110400,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "BT23-024_P1",
+        "illustrator": "Tonamikanji",
+        "note": "EX-10: EXTRA BOOSTER SINISTER ORDER",
+        "type": "Alternative Art"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -119781,7 +119834,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] By trashing 1 card in your hand, until your opponent's turn ends, 1 of your Digimon with the [Demon], [Shaman] or [Titan]\u00a0trait gains \uff1cBlocker\uff1e and \uff1cRetaliation\uff1e\n[On Deletion] You may play 1 level 4 or lower [Demon] or [Titan]\u00a0trait Digimon card from your trash without paying the cost.",
+    "effect": "[On Play] [When Digivolving] By trashing 1 card in your hand, until your opponent's turn ends, 1 of your Digimon with the [Demon], [Shaman] or [Titan]\u00a0trait gains \uff1cBlocker\uff1e and \uff1cRetaliation\uff1e \n[On Deletion] You may play 1 level 4 or lower [Demon] or [Titan]\u00a0trait Digimon card from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "BT24-072",
     "illustrator": "Kazumasa Yasukuni",
@@ -119839,7 +119892,7 @@
     "dnaDigivolve": "-",
     "dp": "8000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[When Digivolving] [On Deletion] If your opponent has 10 or fewer cards in their trash, trash the top 3 cards of both players' decks. Then, if your opponent has 10 or more cards in their trash, you may play 1 level 4 or lower [Evil] or [Fallen Angel] Digimon card from your trash without paying the cost.",
+    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] [On Deletion] If your opponent has 10 or fewer cards in their trash, trash the top 3 cards of both players' decks. Then, if your opponent has 10 or more cards in their trash, you may play 1 level 4 or lower [Evil] or [Fallen Angel] Digimon card from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "BT24-073",
     "illustrator": "Kakiken",
@@ -120093,7 +120146,7 @@
     "dnaDigivolve": "-",
     "dp": "9000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[When Digivolving] [On Deletion] You may link 1 level 4 or lower Digimon card from your trash or this Digimon's digivolution cards to 1 of your Digimon without paying the cost.\n[On Deletion] You may play 1 level 4 or lower [Appmon]\u00a0trait Digimon card from your trash without paying the cost.",
+    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] [On Deletion] You may link 1 level 4 or lower Digimon card from your trash or this Digimon's digivolution cards to 1 of your Digimon without paying the cost.\n[On Deletion] You may play 1 level 4 or lower [Appmon]\u00a0trait Digimon card from your trash without paying the cost.",
     "form": "Ult./Appmon",
     "id": "BT24-077",
     "illustrator": "sasasi",
@@ -120242,7 +120295,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cOverclock ([Appmon] Trait)\uff1e \uff1cLink +1\uff1e\n[When Digivolving] You may play 1 level 4 or lower [System] or [Life]\u00a0trait Digimon card from your trash without paying the cost. Then, you may link 1 [Appmon]\u00a0trait Digimon card from your hand or this Digimon's digivolution cards to 1 of your Digimon without paying the cost.\n[All Turns] (Once Per Turn) When other Digimon are deleted, you may activate 1 of this Digimon's [When Digivolving] effects.",
+    "effect": "\uff1cOverclock ([Appmon] Trait)\uff1e \n\uff1cLink +1\uff1e \n[When Digivolving] You may play 1 level 4 or lower [System] or [Life]\u00a0trait Digimon card from your trash without paying the cost. Then, you may link 1 [Appmon]\u00a0trait Digimon card from your hand or this Digimon's digivolution cards to 1 of your Digimon without paying the cost.\n[All Turns] (Once Per Turn) When other Digimon are deleted, you may activate 1 of this Digimon's [When Digivolving] effects.",
     "form": "God/Appmon",
     "id": "BT24-079",
     "illustrator": "sasasi",
@@ -120300,7 +120353,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "{Trash} [End of Your Turn] If you have 4 or fewer cards in your hand, 1 of your [Dark Dragon] or [Evil Dragon] Digimon may digivolve into this card without paying the cost.\n\uff1cBlocker\uff1e\n[On Play] [When Digivolving] [On Deletion] Delete all of your opponent's lowest level Digimon.",
+    "effect": "{Trash} [End of Your Turn] If you have 4 or fewer cards in your hand, 1 of your [Dark Dragon] or [Evil Dragon] Digimon may digivolve into this card without paying the cost.\n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] [On Deletion] Delete all of your opponent's lowest level Digimon.",
     "form": "Mega",
     "id": "BT24-080",
     "illustrator": "tessy",
@@ -120377,7 +120430,7 @@
     "dnaDigivolve": "-",
     "dp": "14000",
     "dualEffect": "-",
-    "effect": "\uff1cRush\uff1e \uff1cPiercing\uff1e \uff1cExecute\uff1e\n[On Play] [When Digivolving] [When Attacking] By trashing 1 card in your hand, delete all of your opponent's Digimon with the lowest level.\n[On Deletion] You may play 1 [Titamon] or 1 level 5 or lower Digimon card with the [Titan]\u00a0trait from your trash without paying the cost.",
+    "effect": "\uff1cRush\uff1e \n\uff1cPiercing\uff1e \n\uff1cExecute\uff1e \n[On Play] [When Digivolving] [When Attacking] By trashing 1 card in your hand, delete all of your opponent's Digimon with the lowest level.\n[On Deletion] You may play 1 [Titamon] or 1 level 5 or lower Digimon card with the [Titan]\u00a0trait from your trash without paying the cost.",
     "form": "Mega",
     "id": "BT24-081",
     "illustrator": "Nakano Haito",
@@ -120717,7 +120770,7 @@
     "color": "Black",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "[All Turns] This [X Antibody], [DigiPolice] or [SEEKERS]\u00a0trait Digimon gains \uff1cAlliance\uff1e and \uff1cReboot\uff1e\n[End of All Turns] You may play 1 [Shuu Yulin] from this Digimon's digivolution cards without paying the cost.",
+    "digivolveEffect": "[All Turns] This [X Antibody], [DigiPolice] or [SEEKERS]\u00a0trait Digimon gains \uff1cAlliance\uff1e and \uff1cReboot\uff1e \n[End of All Turns] You may play 1 [Shuu Yulin] from this Digimon's digivolution cards without paying the cost.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
@@ -120950,7 +121003,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have no face-up security cards, you can ignore this card's color requirements.\n{Security} [All Turns] All of your blue or yellow [TS]\u00a0trait Digimon gain \uff1cBlocker\uff1e While you have [Neptunemon] or [Venusmon], all of your blue or yellow [TS]\u00a0trait Digimon gain \uff1cAlliance\uff1e\n[Main] Add your bottom security card to the hand and place this card face up as the bottom security card. Then, you may play 1 blue or yellow [TS]\u00a0trait Digimon card from your hand with the play cost reduced by 3.",
+    "effect": "While you have no face-up security cards, you can ignore this card's color requirements.\n{Security} [All Turns] All of your blue or yellow [TS]\u00a0trait Digimon gain \uff1cBlocker\uff1e While you have [Neptunemon] or [Venusmon], all of your blue or yellow [TS]\u00a0trait Digimon gain \uff1cAlliance\uff1e \n[Main] Add your bottom security card to the hand and place this card face up as the bottom security card. Then, you may play 1 blue or yellow [TS]\u00a0trait Digimon card from your hand with the play cost reduced by 3.",
     "form": "-",
     "id": "BT24-090",
     "illustrator": "Itohiro",
@@ -121582,7 +121635,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] Trash your top security card and 1 of your opponent's Digimon gets -13000 DP until their turn ends. Then, if you have 1 or fewer security cards, \uff1cRecovery +2 (Deck)\uff1e\n[All Turns] (Once Per Turn) When your security stack is removed from, trash your opponent's top security card.\n[All Turns] (Once Per Turn) When any of your [TS]\u00a0trait Digimon or Tamers would leave the battle area, by trashing your top security card, they don't leave.",
+    "effect": "[On Play] [When Digivolving] Trash your top security card and 1 of your opponent's Digimon gets -13000 DP until their turn ends. Then, if you have 1 or fewer security cards, \uff1cRecovery +2 (Deck)\uff1e \n[All Turns] (Once Per Turn) When your security stack is removed from, trash your opponent's top security card.\n[All Turns] (Once Per Turn) When any of your [TS]\u00a0trait Digimon or Tamers would leave the battle area, by trashing your top security card, they don't leave.",
     "form": "Mega",
     "id": "BT24-101",
     "illustrator": "Tonamikanji",
@@ -121609,7 +121662,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] Lv.5 w/[TS]\u00a0trait: Cost 3[Digivolve] Lv.5 w/[Aegiochusmon]\u00a0in name: Cost 1 for each of your security cards ",
+    "specialDigivolve": "[Digivolve] Lv.5 w/[TS]\u00a0trait: Cost 3\n[Digivolve] Lv.5 w/[Aegiochusmon]\u00a0in name: Cost 1 for each of your security cards ",
     "type": "Shaman/Olympos XII/Iliad/TS",
     "version": "Normal"
   },
@@ -122809,7 +122862,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cReboot\uff1e \uff1cBlocker\uff1e\n[On Play] [When Digivolving] Delete 1 of your opponent's highest DP Digimon.\n[End of Your Turn] (Once Per Turn) If your opponent has 5 or more memory, their Digimon effects don't affect this Digimon until their turn ends. Then, if they have 5 or less, their Option effects don't affect this Digimon until their turn ends.",
+    "effect": "\uff1cReboot\uff1e \n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] Delete 1 of your opponent's highest DP Digimon.\n[End of Your Turn] (Once Per Turn) If your opponent has 5 or more memory, their Digimon effects don't affect this Digimon until their turn ends. Then, if they have 5 or less, their Option effects don't affect this Digimon until their turn ends.",
     "form": "Mega",
     "id": "BT25-019",
     "illustrator": "Moyasi",
@@ -123128,7 +123181,7 @@
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] \uff1cDraw 1\uff1e\n[Your Turn] When your Digimon are played or digivolve, if any of them are red, this Digimon may digivolve into [Crescemon] in the hand with the cost reduced by 1.",
+    "effect": "[On Play] [When Digivolving] \uff1cDraw 1\uff1e \n[Your Turn] When your Digimon are played or digivolve, if any of them are red, this Digimon may digivolve into [Crescemon] in the hand with the cost reduced by 1.",
     "form": "Champion",
     "id": "BT25-024",
     "illustrator": "poroze",
@@ -124215,7 +124268,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cAlliance\uff1e\n[When Digivolving] [When Attacking] (Once Per Turn) If it's your turn, by adding your top security card to the hand or trashing the bottom face-down card under any of your Tamers, you may play or use 1 card with the [Glowing Dawn]\u00a0trait from your hand with the cost reduced by 3.",
+    "effect": "\uff1cAlliance\uff1e \n[When Digivolving] [When Attacking] (Once Per Turn) If it's your turn, by adding your top security card to the hand or trashing the bottom face-down card under any of your Tamers, you may play or use 1 card with the [Glowing Dawn]\u00a0trait from your hand with the cost reduced by 3.",
     "form": "Ultimate",
     "id": "BT25-041",
     "illustrator": "SENNSU",
@@ -124378,7 +124431,7 @@
     },
     "notes": "\u25b9BOOSTER DUAL REVOLUTION [BT-25]",
     "optionCardColourRequirement": "Yellow",
-    "optionCardEffect": "\uff1cUse Req. ([Glowing Dawn] trait)\uff1e\n[Main] 1 of your opponent's Digimon gets -8000 DP for the turn. Then, by trashing your top security card, all of your opponent's Digimon get -5000 DP for the turn.",
+    "optionCardEffect": "\uff1cUse Req. ([Glowing Dawn] trait)\uff1e \n[Main] 1 of your opponent's Digimon gets -8000 DP for the turn. Then, by trashing your top security card, all of your opponent's Digimon get -5000 DP for the turn.",
     "playCost": "6",
     "rarity": "UR",
     "restrictions": {
@@ -125065,7 +125118,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Play] [When Digivolving] Give 1 of your opponent's Digimon \"[Start of Your Main Phase] This Digimon attacks.\" until their turn ends.\n[All Turns] When this Digimon wins a battle, it may digivolve into [Callismon] or [Marsmon] in the hand without paying the cost.",
+    "effect": "\uff1cBlocker\uff1e \n[On Play] [When Digivolving] Give 1 of your opponent's Digimon \"[Start of Your Main Phase] This Digimon attacks.\" until their turn ends.\n[All Turns] When this Digimon wins a battle, it may digivolve into [Callismon] or [Marsmon] in the hand without paying the cost.",
     "form": "Ultimate",
     "id": "BT25-054",
     "illustrator": "tessy",
@@ -125343,7 +125396,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cReboot\uff1e \uff1cBlocker\uff1e \uff1cFortitude\uff1e\n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) You may suspend 1 of your opponent's Digimon or Tamers. Then, 1 of their Digimon or Tamers can't unsuspend until their turn ends.\n[All Turns] (Once Per Turn) When effects play or digivolve any Digimon, \uff1cDe-Digivolve 1\uff1e 1 of your opponent's Digimon. Then, this Digimon may battle 1 of your opponent's Digimon.",
+    "effect": "\uff1cReboot\uff1e \n\uff1cBlocker\uff1e \n\uff1cFortitude\uff1e \n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) You may suspend 1 of your opponent's Digimon or Tamers. Then, 1 of their Digimon or Tamers can't unsuspend until their turn ends.\n[All Turns] (Once Per Turn) When effects play or digivolve any Digimon, \uff1cDe-Digivolve 1\uff1e 1 of your opponent's Digimon. Then, this Digimon may battle 1 of your opponent's Digimon.",
     "form": "Mega",
     "id": "BT25-058",
     "illustrator": "tessy",
@@ -143019,6 +143072,12 @@
         "illustrator": "As'Maria",
         "note": "25th Special Memorial Pack",
         "type": "Alternative Art (Foil)\u00a0"
+      },
+      {
+        "id": "BT3-024_P1",
+        "illustrator": "Nakano Haito",
+        "note": "BT01-03: Release Special Booster Ver.1.5",
+        "type": "Box Topper (Variant Art)\u00a0"
       }
     ],
     "JAAs": [
@@ -168946,6 +169005,12 @@
         "illustrator": "Tonamikanji",
         "note": "Digimon Card Game Deck Box Set Beelzemon",
         "type": "Rare (Full Art)\u00a0"
+      },
+      {
+        "id": "BT6-065_P0",
+        "illustrator": "Tonamikanji",
+        "note": "Double Diamond Pre-Release Pack",
+        "type": "Pre-Release (Stamped)\u00a0"
       }
     ],
     "JAAs": [
@@ -189848,6 +189913,12 @@
         "illustrator": "Nakano Haito",
         "note": "X Record Pre-Release Pack",
         "type": "Rare (Pre Release Stamp)\u00a0"
+      },
+      {
+        "id": "BT9-028_P2",
+        "illustrator": "E X tiger",
+        "note": "2024 Evolution Cup August 2024 Wave 2",
+        "type": "Participation (Participation Stamp)\u00a0"
       }
     ],
     "JAAs": [],
@@ -199683,7 +199754,7 @@
     "dnaDigivolve": "-",
     "dp": "8000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e\n[End of Attack] Delete this Digimon.\n[On Deletion] You may play 1 [Agumon] from your trash suspended without paying its memory cost.",
+    "effect": "\uff1cSecurity A. +1\uff1e \n[End of Attack] Delete this Digimon.\n[On Deletion] You may play 1 [Agumon] from your trash suspended without paying its memory cost.",
     "form": "Ultimate",
     "id": "EX1-062",
     "illustrator": "No Illustrator",
@@ -200375,7 +200446,7 @@
   {
     "AAs": [
       {
-        "id": "EX1-073-Errata",
+        "id": "EX1-073_P1-Errata",
         "illustrator": "sasasi",
         "note": "EX-01: Theme Booster Classic Collection",
         "type": "Alternative Art (Textured)\u00a0"
@@ -200385,6 +200456,12 @@
         "illustrator": "sasasi",
         "note": "BT-11: Booster Dimensional Phase",
         "type": "Rare Pull (Gold Background)\u00a0"
+      },
+      {
+        "id": "EX1-073-Errata",
+        "illustrator": "No Illustrator",
+        "note": "Revision Pack 2023",
+        "type": "Secret Rare (Errata Text)\u00a0"
       },
       {
         "id": "EX1-073_P3",
@@ -205654,7 +205731,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \uff1cLink +1\uff1e\n[When Digivolving] [End of Opponent's Turn] You may link 1 Digimon card from your hand to this Digimon without paying the cost. Then, you may link 1 Digimon card from this Digimon's digivolution cards to this Digimon without paying the cost.\n[All Turns] (Once Per Turn) When effects trash any of this Digimon's link cards, delete 1 of your opponent\u2019s Digimon with the lowest play cost.",
+    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cLink +1\uff1e \n[When Digivolving] [End of Opponent's Turn] You may link 1 Digimon card from your hand to this Digimon without paying the cost. Then, you may link 1 Digimon card from this Digimon's digivolution cards to this Digimon without paying the cost.\n[All Turns] (Once Per Turn) When effects trash any of this Digimon's link cards, delete 1 of your opponent\u2019s Digimon with the lowest play cost.",
     "form": "God/Appmon",
     "id": "EX10-073",
     "illustrator": "sasasi",
@@ -207043,7 +207120,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cEvade\uff1e \uff1cDecode (Lv.5 or lower w/[Aqua]/[Sea Animal]\u00a0in any trait)\uff1e\n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) By placing 1 Digimon card with [Aqua] or [Sea Animal]\u00a0in any of its traits from your hand as this Digimon's bottom digivolution card, 1 of your Digimon unsuspends.\n[All Turns] (Once Per Turn) When effects add to this Digimon's digivolution cards, return 1 of your opponent's Digimon with as many or fewer digivolution cards as this Digimon to the bottom of the deck.",
+    "effect": "\uff1cEvade\uff1e \n\uff1cDecode (Lv.5 or lower w/[Aqua]/[Sea Animal]\u00a0in any trait)\uff1e \n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) By placing 1 Digimon card with [Aqua] or [Sea Animal]\u00a0in any of its traits from your hand as this Digimon's bottom digivolution card, 1 of your Digimon unsuspends.\n[All Turns] (Once Per Turn) When effects add to this Digimon's digivolution cards, return 1 of your opponent's Digimon with as many or fewer digivolution cards as this Digimon to the bottom of the deck.",
     "form": "Mega",
     "id": "EX11-018",
     "illustrator": "Iori Sunakura",
@@ -211020,7 +211097,7 @@
     "dnaDigivolve": "-",
     "dp": "14000",
     "dualEffect": "-",
-    "effect": "\uff1cPiercing\uff1e \uff1cVortex\uff1e \uff1cBlocker\uff1e\n[When Digivolving] [When Attacking] You may suspend 1 Digimon. If this effect suspended your Digimon, until your opponent's turn ends, their Digimon's effects don't affect this Digimon and it gets +6000 DP.\n[All Turns] (Once Per Turn) When any Digimon suspend, this Digimon may unsuspend. Then, this Digimon may battle 1 of your opponent's Digimon.",
+    "effect": "\uff1cPiercing\uff1e \n\uff1cVortex\uff1e \n\uff1cBlocker\uff1e \n[When Digivolving] [When Attacking] You may suspend 1 Digimon. If this effect suspended your Digimon, until your opponent's turn ends, their Digimon's effects don't affect this Digimon and it gets +6000 DP.\n[All Turns] (Once Per Turn) When any Digimon suspend, this Digimon may unsuspend. Then, this Digimon may battle 1 of your opponent's Digimon.",
     "form": "Mega",
     "id": "EX11-074",
     "illustrator": "sasasi",
@@ -211388,7 +211465,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "EX12-006_P1",
+        "illustrator": "Iori Sunakura",
+        "note": "Box Promotion Pack: DIGITAL WORLD SHAMBALA",
+        "type": "Box Topper"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -217825,10 +217909,10 @@
       }
     ],
     "digivolveEffect": "-",
-    "dnaDigivolve": "[Digivolve] Lv.6 w/[CS]\u00a0trait: Cost 5[DNA Digivolve] Lv.6 w/[Greymon]\u00a0in name + Lv.6 w/[Garurumon]\u00a0in name: Cost 0",
+    "dnaDigivolve": "[Digivolve] Lv.6 w/[CS]\u00a0trait: Cost 5\n[DNA Digivolve] Lv.6 w/[Greymon]\u00a0in name + Lv.6 w/[Garurumon]\u00a0in name: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "\uff1cRaid\uff1e \uff1cBlocker\uff1e\n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) 2 of your opponent's Digimon or Tamers can't suspend until their turn ends.\n[On Play] [When Digivolving] [Counter] (Once Per Turn) You may delete 1 of your opponent's Digimon with as many digivolution cards as this Digimon or fewer.\n[All Turns] When this Digimon would leave the battle area, by trashing 2 same-level cards from its digivolution cards, it doesn't leave.",
+    "effect": "\uff1cRaid\uff1e \n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] [When Attacking] (Once Per Turn) 2 of your opponent's Digimon or Tamers can't suspend until their turn ends.\n[On Play] [When Digivolving] [Counter] (Once Per Turn) You may delete 1 of your opponent's Digimon with as many digivolution cards as this Digimon or fewer.\n[All Turns] When this Digimon would leave the battle area, by trashing 2 same-level cards from its digivolution cards, it doesn't leave.",
     "form": "Mega",
     "id": "EX13-016",
     "illustrator": "toriyufu",
@@ -223073,43 +223157,42 @@
     "version": "Normal"
   },
   {
-    "AAs": [
-      {
-        "id": "EX14-013_P1",
-        "illustrator": "To be completed",
-        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
-      }
-    ],
+    "AAs": [],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-013.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.3",
     "cardNumber": "EX14-013",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If your hand has 7 or fewer cards, \uff1cDraw 1\uff1e ",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "2000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] Reveal the top 3 cards of your deck. Add 1 card with the [TWIN]\u00a0trait and 1 card with the [TERMINAL]\u00a0trait among them to the hand. Return the rest to the bottom of the deck.",
+    "form": "Rookie",
     "id": "EX14-013",
-    "illustrator": "To be completed",
+    "illustrator": "NAOKI AKAMINE",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Gaomon",
+      "japanese": "\u30ac\u30aa\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223117,8 +223200,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "R",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223127,8 +223210,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.2 w/[TERMINAL]\u00a0trait: Cost 0 ",
+    "type": "Beast/TWIN/TERMINAL",
     "version": "Normal"
   },
   {
@@ -223205,40 +223288,46 @@
     "AAs": [
       {
         "id": "EX14-015_P1",
-        "illustrator": "To be completed",
+        "illustrator": "NAOKI AKAMINE",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-015.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.4",
     "cardNumber": "EX14-015",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "\uff1cJamming\uff1e ",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "5000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "\uff1cJamming\uff1e \n[When Attacking] (Once Per Turn) You may play 1 card with the [TERMINAL]\u00a0trait from your hand with the cost reduced by 2.",
+    "form": "Champion",
     "id": "EX14-015",
-    "illustrator": "To be completed",
+    "illustrator": "NAOKI AKAMINE",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Gaogamon",
+      "japanese": "\u30ac\u30aa\u30ac\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223246,8 +223335,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "5",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223256,8 +223345,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.3 w/[TERMINAL]\u00a0trait: Cost 2 ",
+    "type": "Beast/TWIN/TERMINAL",
     "version": "Normal"
   },
   {
@@ -223334,40 +223423,46 @@
     "AAs": [
       {
         "id": "EX14-017_P1",
-        "illustrator": "To be completed",
+        "illustrator": "NAOKI AKAMINE",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "-",
-    "attribute": "-",
+    "assembly": "[Assembly\u00a0-2] Lv.4 or lower card w/[Gaomon]/[Gaogamon]\u00a0in name or w/[TERMINAL]\u00a0trait",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-017.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.5",
     "cardNumber": "EX14-017",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Blue",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[All Turns] This [TERMINAL]\u00a0trait Digimon gains \uff1cGuard\uff1e ",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "7000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] [When Digivolving] [When Attacking] Trash any 2 digivolution cards of 1 of your opponent's Digimon. Then, by trashing the bottom face-down card from under any of your Tamers, 1 of their Digimon with as many digivolution cards as this Digimon or fewer can't suspend until their turn ends.\n[All Turns] (Once Per Turn) When this Digimon would leave the battle area, by trashing the bottom face-down card from under any of your Tamers, it doesn't leave.",
+    "form": "Ultimate",
     "id": "EX14-017",
-    "illustrator": "To be completed",
+    "illustrator": "NAOKI AKAMINE",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "MachGaogamon",
+      "japanese": "\u30de\u30c3\u30cf\u30ac\u30aa\u30ac\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -223375,8 +223470,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "7",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -223385,8 +223480,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.4 w/[TERMINAL]\u00a0trait: Cost 3 ",
+    "type": "Cyborg/TWIN/TERMINAL",
     "version": "Normal"
   },
   {
@@ -223458,57 +223553,63 @@
         "id": "EX14-019_P1",
         "illustrator": "To be completed",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Alternative Art"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-019.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.6",
     "cardNumber": "EX14-019",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon/Option",
+    "color": "Blue",
     "digiXros": "-",
-    "digivolveCondition": [],
+    "digivolveCondition": [
+      {
+        "color": "Blue",
+        "cost": "3",
+        "level": "5"
+      }
+    ],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
-    "dp": "-",
-    "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "dp": "12000",
+    "dualEffect": "[Arts Digivolve] ",
+    "effect": "\uff1cAlliance\uff1e \n\uff1cBlocker\uff1e \n[When Digivolving] [When Attacking] (Once Per Turn) 1 of your Digimon may unsuspend. Then, by trashing the bottom face-down card from under any of your Tamers, 1 of your opponent's Digimon or Tamers can't suspend until their turn ends.\n[Security] [On Deletion] You may use this card without paying the cost.",
+    "form": "Mega",
     "id": "EX14-019",
-    "illustrator": "To be completed",
+    "illustrator": "NAOKI AKAMINE",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "ZeedGarurumon/Zeed Cannon",
+      "japanese": "\u30ba\u30a3\u30fc\u30c9\u30ac\u30eb\u30eb\u30e2\u30f3/\u30ba\u30a3\u30fc\u30c9\u7832",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
     },
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
-    "optionCardColourRequirement": "-",
-    "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "optionCardColourRequirement": "Blue",
+    "optionCardEffect": "\uff1cUse Req. ([TERMINAL] trait)\uff1e \n[Main] Trash all digivolution cards of 1 of your opponent's Digimon. Then, return 1 of their Digimon with the fewest digivolution cards to the bottom of the deck.",
+    "playCost": "7",
+    "rarity": "UR",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
       "japanese": "Not released",
       "korean": "Not released"
     },
-    "rule": "-",
+    "rule": "[Rule] Name: Treated as including [Gaogamon].",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.5 w/[TERMINAL]\u00a0trait: Cost 3 ",
+    "type": "Cyborg/TWIN/TERMINAL",
     "version": "Normal"
   },
   {
@@ -226707,9 +226808,9 @@
     "AAs": [
       {
         "id": "EX14-072_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Takeshi Okano",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Alternative Art"
       }
     ],
     "JAAs": [],
@@ -226723,24 +226824,24 @@
     "cardImage": "assets/images/cards/EX14-072.webp",
     "cardLv": "-",
     "cardNumber": "EX14-072",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Tamer",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "-",
+    "effect": "[Start of Your Main Phase] You may place the top card of your deck face down under any of your [TERMINAL]\u00a0trait Tamers. Then, if your opponent has a Digimon, gain 1 memory.\n[All Turns] When your opponent's hand is trashed from or effects trash cards from under this Tamer, by suspending this Tamer, you may return 1 card with [Ravemon]\u00a0in its text or the [Mysterious Bird] or [TERMINAL]\u00a0trait from your trash to the hand.",
     "form": "-",
     "id": "EX14-072",
-    "illustrator": "To be completed",
+    "illustrator": "Takeshi Okano",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Sho Kahara",
+      "japanese": "\u83ef\u539f\u30b7\u30e7\u30a6",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -226748,8 +226849,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "R",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -226757,9 +226858,9 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "TERMINAL/NEXT",
     "version": "Normal"
   },
   {
@@ -227028,7 +227129,7 @@
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-077.webp",
-    "cardLv": "Lv.6",
+    "cardLv": "Lv.7",
     "cardNumber": "EX14-077",
     "cardType": "Digimon",
     "color": "Purple",
@@ -227037,7 +227138,7 @@
       {
         "color": "Purple",
         "cost": "5",
-        "level": "5"
+        "level": "6"
       }
     ],
     "digivolveEffect": "-",
@@ -232533,6 +232634,18 @@
         "illustrator": "TANIMESO",
         "note": "EX-03: Theme Booster Draconic Roar",
         "type": "Box Topper (Foil)\u00a0"
+      },
+      {
+        "id": "EX3-010_P2",
+        "illustrator": "BADLUCK",
+        "note": "2024 Evolution Cup August 2024 Wave 2",
+        "type": "Participation (Participation Stamp)\u00a0"
+      },
+      {
+        "id": "EX3-010_P3",
+        "illustrator": "BADLUCK",
+        "note": "2024 Evolution Cup August 2024 Wave 2",
+        "type": "Top 4 Prize (Stamped)\u00a0"
       }
     ],
     "JAAs": [
@@ -280391,6 +280504,12 @@
         "illustrator": "No Illustrator",
         "note": "AD-01: ADVANCED BOOSTER DIGIMON GENERATION",
         "type": "Promo (Foil)\u00a0"
+      },
+      {
+        "id": "P-117_P1",
+        "illustrator": "No Illustrator",
+        "note": "Tamer Party Pack: The Beginning Ver. 2.0",
+        "type": "Alternative Art (Foil)\u00a0"
       }
     ],
     "JAAs": [
@@ -280909,6 +281028,12 @@
         "illustrator": "No Illustrator",
         "note": "Beginning Observer Pre-Release Promotion",
         "type": "1st Place Prize"
+      },
+      {
+        "id": "P-123_P1",
+        "illustrator": "No Illustrator",
+        "note": "Tamer Party Pack: The Beginning Ver. 2.0",
+        "type": "Promo (Foil)\u00a0"
       }
     ],
     "JAAs": [
@@ -280993,6 +281118,12 @@
         "illustrator": "No Illustrator",
         "note": "PB-17: Digimon Adventure 02: The Beginning Set",
         "type": "Alternative Art (Foil)\u00a0"
+      },
+      {
+        "id": "P-124_P1",
+        "illustrator": "No Illustrator",
+        "note": "Tamer Party Pack: The Beginning Ver. 2.0",
+        "type": "Promo (Foil)\u00a0"
       }
     ],
     "JAAs": [
@@ -281395,6 +281526,12 @@
         "illustrator": "No Illustrator",
         "note": "PB-17: Digimon Adventure 02: The Beginning Set",
         "type": "Alternative Art (Foil)\u00a0"
+      },
+      {
+        "id": "P-130_P1",
+        "illustrator": "No Illustrator",
+        "note": "Tamer Party Pack: The Beginning Ver. 2.0",
+        "type": "Promo (Foil)\u00a0"
       }
     ],
     "JAAs": [
@@ -289494,7 +289631,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-245_P1",
+        "illustrator": "naru",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -289546,7 +289690,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-246_P1",
+        "illustrator": "Iori Sunakura",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -289598,7 +289749,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-247_P1",
+        "illustrator": "k.Dra",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -289650,7 +289808,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-248_P1",
+        "illustrator": "poroze",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -289713,7 +289878,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-249_P1",
+        "illustrator": "GOSSAN",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -289776,7 +289948,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-250_P1",
+        "illustrator": "GOSSAN",
+        "note": "Official Store Tournament 2026 Vol.4",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290557,7 +290736,20 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "RB1-006_P1",
+        "illustrator": "Minato Sashima",
+        "note": "2024 Evolution Cup August 2024 Wave 2",
+        "type": "Participation (Participation Stamp)\u00a0"
+      },
+      {
+        "id": "RB1-006_P2",
+        "illustrator": "Minato Sashima",
+        "note": "2024 Evolution Cup August 2024 Wave 2",
+        "type": "Top 4 Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -292262,6 +292454,12 @@
         "illustrator": "No Illustrator",
         "note": "LM-06: LIMITED CARD PACK BILLION BULLET",
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      },
+      {
+        "id": "RB1-032_P4",
+        "illustrator": "No Illustrator",
+        "note": "AD-01: ADVANCED BOOSTER DIGIMON GENERATION",
+        "type": "Rare (Foil)\u00a0"
       }
     ],
     "JAAs": [
@@ -296298,7 +296496,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "ST13-08_P1",
+        "illustrator": "Takase",
+        "note": "AD-01: ADVANCED BOOSTER DIGIMON GENERATION",
+        "type": "Common (Foil)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
