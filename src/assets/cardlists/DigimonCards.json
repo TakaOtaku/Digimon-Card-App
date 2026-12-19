@@ -89598,7 +89598,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "BT20-013_P1-J",
+        "illustrator": "GOSSAN",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Data",
@@ -98699,7 +98706,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "BT21-046_P1-J",
+        "illustrator": "toriyufu",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Data",
@@ -102670,7 +102684,14 @@
         "type": "Alternative Art"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "BT22-005_P1-J",
+        "illustrator": "koki",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -109718,6 +109739,12 @@
         "illustrator": "Spareribs",
         "note": "BT-23: BOOSTER HACKERS' SLUMBER",
         "type": "Alternative Art "
+      },
+      {
+        "id": "BT23-013_P2-J",
+        "illustrator": "Moyasi",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art"
       }
     ],
     "aceEffect": "-",
@@ -114710,7 +114737,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "BT23-092_P1-J",
+        "illustrator": "poroze",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -115081,7 +115115,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "BT23-099_P1-J",
+        "illustrator": "Tsunemi Aosa",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -116386,6 +116427,12 @@
         "illustrator": "Spareribs",
         "note": "BT-24: BOOSTER TIME STRANGER",
         "type": "Alternative Art "
+      },
+      {
+        "id": "BT24-018_P2-J",
+        "illustrator": "Spareribs",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
     "aceEffect": "-",
@@ -120702,6 +120749,12 @@
         "illustrator": "Tonamikanji",
         "note": "BT-24: BOOSTER TIME STRANGER",
         "type": "Special Rare "
+      },
+      {
+        "id": "BT24-085_P3-J",
+        "illustrator": "Tonamikanji",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
     "aceEffect": "-",
@@ -171509,7 +171562,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion]\" Lose 2 memory\" until the end of their next turn.",
+    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion] Lose 2 memory\" until the end of their next turn.",
     "form": "-",
     "id": "BT6-102",
     "illustrator": "Ryuda",
@@ -208468,7 +208521,7 @@
       }
     ],
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 green cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Green cards w/[Maquinamon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "05"
@@ -209143,7 +209196,7 @@
       }
     ],
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 black cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Black cards w/[Maquinamon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -217884,7 +217937,7 @@
       }
     ],
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -227057,7 +227110,7 @@
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon]",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -245739,7 +245792,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "EX5-058_P1-J",
+        "illustrator": "GOSSAN",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Virus",
@@ -246074,6 +246134,12 @@
         "illustrator": "Nakano Haito",
         "note": "PB-21: Tamer's Evolution Box - Rise of Digimon",
         "type": "Alternative Art (Textured)\u00a0"
+      },
+      {
+        "id": "EX5-063_P3-J",
+        "illustrator": "Hisashi Fujiwara",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art"
       }
     ],
     "aceEffect": "-",
@@ -255320,7 +255386,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "EX7-051_P1-J",
+        "illustrator": "Takase",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Data",
@@ -256883,6 +256956,12 @@
         "illustrator": "Tonamikanji",
         "note": "EX-07: Extra Booster Digimon Liberator",
         "type": "Rare Pull (Gold Foil)\u00a0"
+      },
+      {
+        "id": "EX7-073_P3-J",
+        "illustrator": "k.Dra",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art"
       }
     ],
     "aceEffect": "-",
@@ -271297,14 +271376,14 @@
     "cardLv": "-",
     "cardNumber": "LM-056",
     "cardType": "Option",
-    "color": "Blue/Purple",
+    "color": "Blue/Blue",
     "digiXros": "-",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a blue or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a purple or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-056",
     "illustrator": "itohiro",
@@ -271330,7 +271409,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -271668,7 +271747,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Red or Purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a red or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-063",
     "illustrator": "itohiro",
@@ -271694,7 +271773,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -271720,7 +271799,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Yellow or Blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a yellow or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-064",
     "illustrator": "itohiro",
@@ -271746,7 +271825,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -288636,7 +288715,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-229_P1-J",
+        "illustrator": "Tonamikanji",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -288799,7 +288885,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-232_P1-J",
+        "illustrator": "Tonamikanji",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -288864,7 +288957,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-233_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -288929,7 +289029,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-234_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -288994,7 +289101,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-235_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289059,7 +289173,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-236_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289124,7 +289245,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-237_P2-J",
+        "illustrator": "Tonamikanji",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289189,7 +289317,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-238_P2-J",
+        "illustrator": "poroze",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289254,7 +289389,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-239_P2-J",
+        "illustrator": "Kuromori maya",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Virus",
@@ -289325,7 +289467,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-240_P2-J",
+        "illustrator": "Moyasi",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
     "attribute": "Virus",
@@ -289401,7 +289550,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-241_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289466,7 +289622,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-242_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289531,7 +289694,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-243_P2-J",
+        "illustrator": "No Illustrator",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -289596,7 +289766,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "P-244_P2-J",
+        "illustrator": "Tonamikanji",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
@@ -306478,7 +306655,14 @@
         "type": "Alternative Art (Coloured Foil Border)\u00a0"
       }
     ],
-    "JAAs": [],
+    "JAAs": [
+      {
+        "id": "ST22-13_P1-J",
+        "illustrator": "E X tiger",
+        "note": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+        "type": "Alternative Art (Coloured Foil Border)\u00a0"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Data",

@@ -109756,6 +109756,62 @@
       "04"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT20-013_P1-J.webp",
+    "cardLv": "Lv.4",
+    "cardNumber": "BT20-013",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[Your Turn] All of your Diigmon get +1000 DP.",
+    "dnaDigivolve": "-",
+    "dp": "5000",
+    "dualEffect": "-",
+    "effect": "[Main] (Once Per Turn) You may play 1 Digimon with [Sistermon] or [Gankoomon]\u00a0in its name from your hand with the play cost reduced by 2.",
+    "form": "Champion",
+    "id": "BT20-013_P1",
+    "illustrator": "GOSSAN",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "BaoHuckmon",
+      "japanese": "\u30d0\u30aa\u30cf\u30c3\u30af\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "5",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Dinosaur",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "04"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/BT20-014-J.webp",
     "cardLv": "Lv.5",
     "cardNumber": "BT20-014",
@@ -120304,6 +120360,67 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT21-046_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "BT21-046",
+    "cardType": "Digimon",
+    "color": "Green/Blue",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Green",
+        "cost": "1",
+        "level": "2"
+      },
+      {
+        "color": "Blue",
+        "cost": "1",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[End of Your Turn] This Digimon and any of your other Digimon may DNA digivolve into a Digimon card in the hand.",
+    "dnaDigivolve": "-",
+    "dp": "3000",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] [When Digivolving] This Digimon may digivolve into [Coredramon] in the hand without paying the cost.",
+    "form": "Rookie",
+    "id": "BT21-046_P1",
+    "illustrator": "toriyufu",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Dracomon (X Antibody)",
+      "japanese": "\u30c9\u30e9\u30b3\u30e2\u30f3X\u6297\u4f53",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "4",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] [Dracomon]: Cost 0 ",
+    "type": "Dragon/X Antibody",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Navi",
     "block": [
       "05"
@@ -124998,6 +125115,56 @@
     "specialDigivolve": "-",
     "type": "Unidentified/CS",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT22-005_P1-J.webp",
+    "cardLv": "Lv.2",
+    "cardNumber": "BT22-005",
+    "cardType": "Digi-Egg",
+    "color": "Black",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "[Your Turn] (Once Per Turn) When any of your Digimon with the [Unidentified] or [CS]\u00a0trait are played, \uff1cDraw 1\uff1e ",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "-",
+    "form": "In-Training",
+    "id": "BT22-005_P1",
+    "illustrator": "koki",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Tsumemon",
+      "japanese": "\u30c4\u30e1\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "-",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Unidentified/CS",
+    "version": "Alternative Art"
   },
   {
     "aceEffect": "-",
@@ -133082,6 +133249,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT23-013_P2-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "BT23-013",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "4",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "12000",
+    "dualEffect": "-",
+    "effect": "\uff1cRush\uff1e \n\uff1cAlliance\uff1e \n[When Digivolving] [When Attacking] You may play 1 [Atho, Ren\u00e9 & Por] Token (Digimon/White/6000 DP/\uff1cReboot\uff1e \uff1cBlocker\uff1e \uff1cDecoy (Red)/(Black)\uff1e) or, from your hand or trash, 1 Digimon card with [Sistermon]\u00a0in its name without paying the cost. This effect can't play cards with the same names as any of your Digimon.\n[Your Turn] (Once Per Turn) When any of your other Digimon are played, this Digimon may attack.",
+    "form": "Mega",
+    "id": "BT23-013_P2",
+    "illustrator": "Moyasi",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Jesmon",
+      "japanese": "\u30b8\u30a8\u30b9\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "12",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] [SaviorHuckmon]/Lv.5 w/[CS]\u00a0trait: Cost 3\n[Digivolve] While opponent has a 10000 DP or higher Digimon, [Huckmon]: Cost 5 ",
+    "type": "Holy Warrior/Royal Knight/CS",
+    "version": "Alternative Art"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Virus",
     "block": [
       "05"
@@ -138922,6 +139145,56 @@
       "05"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT23-092_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BT23-092",
+    "cardType": "Option",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "While you have a Digimon or Tamer with the [CS]\u00a0trait on the field, you can ignore this card's color requirements.\n[Main] Until your opponent's turn ends, 1 of their Digimon and 1 of their Tamers can't suspend. Then, place this card in the battle area.\n[Your Turn] When one of your [CS]\u00a0trait Digimon attacks, \uff1cDelay\uff1e \n\u30fbUntil your opponent's turn ends, 1 of their Digimon and 1 of their Tamers can't suspend.",
+    "form": "-",
+    "id": "BT23-092_P1",
+    "illustrator": "poroze",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Ice Archery",
+      "japanese": "\u30a2\u30a4\u30b9\u30a2\u30fc\u30c1\u30a7\u30ea\u30fc",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "5",
+    "rarity": "C",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Until your opponent's turn ends, 1 of their Digimon and 1 of their Tamers can't suspend. Then, place this card in the battle area.",
+    "specialDigivolve": "-",
+    "type": "CS",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/BT23-093-J.webp",
     "cardLv": "-",
     "cardNumber": "BT23-093",
@@ -139263,6 +139536,56 @@
     "specialDigivolve": "-",
     "type": "CS",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT23-099_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BT23-099",
+    "cardType": "Option",
+    "color": "White",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "While you have a Digimon with [Huckmon]\u00a0in its name the field, you can ignore this card's color requirements.\n[Main] \uff1cDraw 1\uff1e Then, place this card in the battle area.\n[Your Turn] When any of your Digimon digivolve into a Digimon with [Huckmon] or [Jesmon]\u00a0in its name, \uff1cDelay\uff1e \n\u30fbYou may play 1 card with [Sistermon]\u00a0in its name from your hand or trash without paying the cost.",
+    "form": "-",
+    "id": "BT23-099_P1",
+    "illustrator": "Tsunemi Aosa",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "The Sistermon Sisters Training Gym",
+      "japanese": "\u30b7\u30b9\u30bf\u30e2\u30f3\u59c9\u59b9\u306e\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u30b8\u30e0",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "2",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] You may play 1 card with [Sistermon]\u00a0in its name from your hand or trash without paying the cost. Then, place this card in the battle area.",
+    "specialDigivolve": "-",
+    "type": "CS",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -140843,6 +141166,62 @@
     "specialDigivolve": "[Digivolve] While you have [Owen Dreadnought], [Lamiamon]: Cost 6 ",
     "type": "Dragonkin/LIBERATOR",
     "version": "Alternative Art "
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT24-018_P2-J.webp",
+    "cardLv": "Lv.7",
+    "cardNumber": "BT24-018",
+    "cardType": "Digimon",
+    "color": "Red",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Red",
+        "cost": "4",
+        "level": "6"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "14000",
+    "dualEffect": "-",
+    "effect": "\uff1cProgress\uff1e \n\uff1cPiercing\uff1e \n\uff1cBlocker\uff1e \n\uff1cArmor Purge\uff1e \n[When Digivolving] You may trash any 1 of your opponent's security cards. Then, this Digimon may unsuspend.\n[All Turns] (Once Per Turn) When your opponent's security stack is removed from, you may delete 1 of their Digimon.\n[All Turns] (Once Per Turn) When any of your [Reptile] or [Dragonkin]\u00a0trait Digimon would leave the battle area, by deleting 1 of your opponent's lowest DP Digimon, they don't leave.",
+    "form": "Mega",
+    "id": "BT24-018_P2",
+    "illustrator": "Spareribs",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Styracomon",
+      "japanese": "\u30b9\u30c6\u30a3\u30e9\u30b3\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "14",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] While you have [Owen Dreadnought], [Lamiamon]: Cost 6 ",
+    "type": "Dragonkin/LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -145895,6 +146274,56 @@
     "specialDigivolve": "-",
     "type": "ADAMAS/TS",
     "version": "Special Rare "
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/BT24-085_P3-J.webp",
+    "cardLv": "-",
+    "cardNumber": "BT24-085",
+    "cardType": "Tamer",
+    "color": "Green/Red",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] If you have 4 or less memory, gain 1 memory.\n[End of Your Turn] By suspending this Tamer, you may use 1 [TS]\u00a0trait Option card with as high or lower a use cost as your opponent's memory from your hand without paying the cost. Then, 1 of your Digimon with the [TS]\u00a0trait may attack.",
+    "form": "-",
+    "id": "BT24-085_P3",
+    "illustrator": "Tonamikanji",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Dan Yuki & Kanan Yuki",
+      "japanese": "\u7d50\u57ce\u30c0\u30f3\uff06\u7d50\u57ce\u30ab\u30ca\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "4",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "ADAMAS/TS",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -207138,7 +207567,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion]\" Lose 2 memory\" until the end of their next turn.",
+    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion] Lose 2 memory\" until the end of their next turn.",
     "form": "-",
     "id": "BT6-102",
     "illustrator": "Ryuda",
@@ -255185,7 +255614,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 green cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Green cards w/[Maquinamon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "05"
@@ -255241,7 +255670,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 green cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Green cards w/[Maquinamon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "05"
@@ -256279,7 +256708,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 black cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Black cards w/[Maquinamon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -256335,7 +256764,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 black cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Black cards w/[Maquinamon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -269741,7 +270170,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -269802,7 +270231,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -269863,7 +270292,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -269924,7 +270353,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -281193,7 +281622,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon]",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -304619,6 +305048,62 @@
       "03"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/EX5-058_P1-J.webp",
+    "cardLv": "Lv.4",
+    "cardNumber": "EX5-058",
+    "cardType": "Digimon",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "2",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When an effect plays an opponent's Digimon, gain 1 memory.",
+    "dnaDigivolve": "-",
+    "dp": "5000",
+    "dualEffect": "-",
+    "effect": "[On Play] [When Digivolving] If there are 4 or more total Digimon, play 1 [Fujitsumon] Token suspended to your battle area. (Digimon/Purple/3000 DP/[All Turns] This Digimon doesn't unsuspend. [On Deletion] Trash 1 card in your hand.) If there are 3 or fewer, play it suspended to your opponent's battle area.",
+    "form": "Champion",
+    "id": "EX5-058_P1",
+    "illustrator": "GOSSAN",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Octomon",
+      "japanese": "\u30aa\u30af\u30bf\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "5",
+    "rarity": "U",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Mollusk",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "03"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX5-059-J.webp",
     "cardLv": "Lv.4",
     "cardNumber": "EX5-059",
@@ -305058,6 +305543,62 @@
     "specialDigivolve": "-",
     "type": "Demon Lord/Seven Great Demon Lords",
     "version": "Alternative Art (Textured)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "03"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/EX5-063_P3-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "EX5-063",
+    "cardType": "Digimon",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "13000",
+    "dualEffect": "-",
+    "effect": "\uff1cSecurity A. +1\uff1e \n[On Play] [When Digivolving] If your opponent has as many or more total Digimon and Tamers as you, delete 1 of your opponent's highest level Digimon. Then, delete 1 of your opponent's lowest level Digimon.\n[All Turns] When an opponent's Digimon is deleted, gain 1 memory for each Digimon deleted.",
+    "form": "Mega",
+    "id": "EX5-063_P3",
+    "illustrator": "Hisashi Fujiwara",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Leviamon",
+      "japanese": "\u30ea\u30f4\u30a1\u30a4\u30a2\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "13",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Demon Lord/Seven Great Demon Lords",
+    "version": "Alternative Art"
   },
   {
     "aceEffect": "-",
@@ -317818,6 +318359,62 @@
   {
     "aceEffect": "-",
     "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "04"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/EX7-051_P1-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "EX7-051",
+    "cardType": "Digimon",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "\uff1cRetaliation\uff1e ",
+    "dnaDigivolve": "-",
+    "dp": "1000",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] By placing 1 Option card with the [Three Musketeers]\u00a0trait from your hand or trash as 1 of your Digimon's bottom digivolution card, \uff1cDraw 1\uff1e ",
+    "form": "Rookie",
+    "id": "EX7-051_P1",
+    "illustrator": "Takase",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Sparrowmon",
+      "japanese": "\u30b9\u30d1\u30ed\u30a6\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "R",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] Lv.2 w/[Three Musketeers]\u00a0in text: Cost 0 ",
+    "type": "Avian",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
     "attribute": "Virus",
     "block": [
       "04"
@@ -320201,6 +320798,62 @@
     "specialDigivolve": "[Digivolve] Lv.6 w/[Three Musketeers]\u00a0trait w/o [X Antibody]\u00a0trait: Cost 1 ",
     "type": "Wizard/X Antibody/Three Musketeers",
     "version": "Rare Pull (Gold Foil)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "04"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/EX7-073_P3-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "EX7-073",
+    "cardType": "Digimon",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "4",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "12000",
+    "dualEffect": "-",
+    "effect": "[When Digivolving] You may use 1 Option card with [Three Musketeers]\u00a0in its text from your hand without paying the cost.\n[When Digivolving] [When Attacking] By trashing 2 cards with the [Three Musketeers]\u00a0trait in this Digimon's digivolution cards, delete 1 of your opponent's Digimon with the highest level and trash the top card of your opponent's security stack.",
+    "form": "Mega",
+    "id": "EX7-073_P3",
+    "illustrator": "k.Dra",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "BeelStarmon (X Antibody)",
+      "japanese": "\u30d9\u30eb\u30b9\u30bf\u30fc\u30e2\u30f3X\u6297\u4f53",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "12",
+    "rarity": "SEC",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "[Digivolve] Lv.6 w/[Three Musketeers]\u00a0trait w/o [X Antibody]\u00a0trait: Cost 1 ",
+    "type": "Wizard/X Antibody/Three Musketeers",
+    "version": "Alternative Art"
   },
   {
     "aceEffect": "-",
@@ -340713,14 +341366,14 @@
     "cardLv": "-",
     "cardNumber": "LM-056",
     "cardType": "Option",
-    "color": "Blue/Purple",
+    "color": "Blue/Blue",
     "digiXros": "-",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a blue or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a purple or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-056",
     "illustrator": "itohiro",
@@ -340746,7 +341399,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -341070,7 +341723,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Red or Purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a red or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-063",
     "illustrator": "itohiro",
@@ -341096,7 +341749,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -341120,7 +341773,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Yellow or Blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a yellow or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-064",
     "illustrator": "itohiro",
@@ -341146,7 +341799,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -365199,6 +365852,56 @@
       "05"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-229_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-229",
+    "cardType": "Option",
+    "color": "Yellow",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Main] Reveal the top 3 cards of your deck. Add 1 [Puppet]\u00a0trait Digimon card and 1 [LIBERATOR]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Your Turn] When any of your [Mirai Kinosaki]s are played, \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a level 6 or lower [LIBERATOR]\u00a0trait card in the hand with the digivolution cost reduced by 3.",
+    "form": "-",
+    "id": "P-229_P1",
+    "illustrator": "Tonamikanji",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Unique Emblem: Narrative Ronde",
+      "japanese": "\u30e6\u30cb\u30fc\u30af\u30a8\u30f3\u30d6\u30ec\u30e0\uff1a\u5fa1\u4f3d\u306e\u8f2a\u821e",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "2",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
+    "specialDigivolve": "-",
+    "type": "LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-230-J.webp",
     "cardLv": "-",
     "cardNumber": "P-230",
@@ -365346,6 +366049,56 @@
     "assembly": "-",
     "attribute": "-",
     "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-232_P1-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-232",
+    "cardType": "Option",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Main] Reveal the top 3 cards of your deck. Add 1 [Evil], [Dark Dragon] or [Evil Dragon]\u00a0trait Digimon card and 1 [LIBERATOR]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Your Turn] When any of your [Yuuki]s are played, \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a level 6 or lower [LIBERATOR]\u00a0trait card in the hand or trash with the digivolution cost reduced by 3.",
+    "form": "-",
+    "id": "P-232_P1",
+    "illustrator": "Tonamikanji",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Unique Emblem: Melting Recital",
+      "japanese": "\u30e6\u30cb\u30fc\u30af\u30a8\u30f3\u30d6\u30ec\u30e0\uff1a\u878d\u5fc3\u306e\u72ec\u594f",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "2",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
+    "specialDigivolve": "-",
+    "type": "LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
       "06"
     ],
     "burstDigivolve": "-",
@@ -365390,6 +366143,56 @@
     "specialDigivolve": "-",
     "type": "App Driver/Appmon",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-233_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-233",
+    "cardType": "Tamer",
+    "color": "Blue",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[On Play] Reveal the top 3 cards of your deck. Add 1 [Game]\u00a0trait card and 1 [Invincible], [Life] or [Entertainment]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck.\n[Your Turn] When any of your Digimon get linked to a [Game], [Life] or [Entertainment]\u00a0trait card, by suspending this Tamer, gain 1 memory.",
+    "form": "-",
+    "id": "P-233_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Eri Karan",
+      "japanese": "\u82b1\u5d50\u30a8\u30ea",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "App Driver/Appmon",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -365449,6 +366252,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-234_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-234",
+    "cardType": "Tamer",
+    "color": "Black",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[On Play] Reveal the top 4 cards of your deck. Add 1 [System], [Navi], [Tool] or [Leviathan]\u00a0trait card among them to the hand. Return the rest to the bottom of the deck.\n[Your Turn] When effects trash any of your Digimon's link cards, by suspending this Tamer, you may link 1 [System], [Navi], [Tool] or [Leviathan]\u00a0trait card from your hand with the cost reduced by 2.",
+    "form": "-",
+    "id": "P-234_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Yujin Ozora",
+      "japanese": "\u5927\u7a7a\u52c7\u4ec1",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "App Driver/Appmon/Leviathan",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-235-J.webp",
     "cardLv": "-",
     "cardNumber": "P-235",
@@ -365490,6 +366343,56 @@
     "specialDigivolve": "-",
     "type": "DATA SQUAD",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-235_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-235",
+    "cardType": "Option",
+    "color": "Yellow",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "\uff1cUse Req. ([DATA SQUAD] trait)\uff1e \n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [DATA SQUAD]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
+    "form": "-",
+    "id": "P-235_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Digital Accident Tactics Squad",
+      "japanese": "Digital Accident Tactics Squad",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Place this card in the battle area.",
+    "specialDigivolve": "-",
+    "type": "DATA SQUAD",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -365549,6 +366452,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-236_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-236",
+    "cardType": "Option",
+    "color": "Green",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "\uff1cUse Req. ([Glowing Dawn] trait)\uff1e \n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [Glowing Dawn]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
+    "form": "-",
+    "id": "P-236_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Glowing Dawn",
+      "japanese": "Glowing Dawn",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Place this card in the battle area.",
+    "specialDigivolve": "-",
+    "type": "Glowing Dawn/BEATBREAK",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-237-J.webp",
     "cardLv": "-",
     "cardNumber": "P-237",
@@ -365599,6 +366552,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-237_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-237",
+    "cardType": "Option",
+    "color": "Green/Black",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "\uff1cUse Req. ([Maquinamon] in text)\uff1e \n[Main] You may play 1 [Maquinamon] or [Unchained] from your hand or trash without paying the cost. Then, place this card in the battle area.\n[All Turns] When any of your [Unchained] are played, \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a level 6 or lower Digimon card with [Maquinamon]\u00a0in its text in the hand without paying the cost.",
+    "form": "-",
+    "id": "P-237_P2",
+    "illustrator": "Tonamikanji",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Unique Emblem: Machina's Ascension",
+      "japanese": "\u30e6\u30cb\u30fc\u30af\u30a8\u30f3\u30d6\u30ec\u30e0\uff1a\u507d\u795e\u306e\u5929\u6607",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
+    "specialDigivolve": "-",
+    "type": "LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-238-J.webp",
     "cardLv": "-",
     "cardNumber": "P-238",
@@ -365640,6 +366643,56 @@
     "specialDigivolve": "-",
     "type": "CS",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-238_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-238",
+    "cardType": "Option",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "\uff1cUse Req. ([CS] trait)\uff1e \n[Main] Delete 1 of your opponent\u2019s level 6 or lower Digimon. Then, place this card in the battle area.\n[Your Turn] When one of your [CS]\u00a0trait Digimon attacks, \uff1cDelay\uff1e \n\u30fbDelete 1 of your opponent\u2019s level 6 or lower Digimon.",
+    "form": "-",
+    "id": "P-238_P2",
+    "illustrator": "poroze",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Destruction Cannon",
+      "japanese": "\u30c7\u30b9\u30c8\u30ed\u30a4\u30ad\u30e3\u30ce\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "5",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Delete 1 of your opponent\u2019s level 6 or lower Digimon. Then, place this card in the battle area.",
+    "specialDigivolve": "-",
+    "type": "CS",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -365696,6 +366749,62 @@
     "specialDigivolve": "-",
     "type": "Evil",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-239_P2-J.webp",
+    "cardLv": "Lv.3",
+    "cardNumber": "P-239",
+    "cardType": "Digimon",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[On Deletion] By trashing 1 card in your hand, delete 1 of your opponent's level 4 or lower Digimon.",
+    "dnaDigivolve": "-",
+    "dp": "3000",
+    "dualEffect": "-",
+    "effect": "\uff1cBlocker\uff1e \n[On Deletion] By placing this Digimon card as the bottom digivolution card of 1 of your Digimon with [Myotismon]\u00a0in its text, that Digimon may digivolve into a Digimon card with [Myotismon]\u00a0in its name in your hand without paying the cost.",
+    "form": "Rookie",
+    "id": "P-239_P2",
+    "illustrator": "Kuromori maya",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "DemiDevimon",
+      "japanese": "\u30d4\u30b3\u30c7\u30d3\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "4",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Evil",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -365760,6 +366869,67 @@
   },
   {
     "aceEffect": "-",
+    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
+    "attribute": "Virus",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-240_P2-J.webp",
+    "cardLv": "Lv.6",
+    "cardNumber": "P-240",
+    "cardType": "Digimon",
+    "color": "Purple/Black",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "5",
+        "level": "5"
+      },
+      {
+        "color": "Black",
+        "cost": "5",
+        "level": "5"
+      }
+    ],
+    "digivolveEffect": "[Opponent's Turn] (Once Per Turn) When one of your opponent's Digimon attacks, you may change the attack target to this Digimon.",
+    "dnaDigivolve": "-",
+    "dp": "13000",
+    "dualEffect": "-",
+    "effect": "\uff1cCollision\uff1e \n\uff1cPiercing\uff1e \n\uff1cReboot\uff1e \n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] \uff1cDe-Digivolve 3\uff1e 1 of your opponent's Digimon. Then, by placing 2 cards with [Gammamon]\u00a0in its text or the [VB]\u00a0trait from your trash as this Digimon's bottom digivolution cards, give 1 of your opponent's Digimon \"[Start of Your Main Phase] This Digimon attacks.\" until their turn ends.\n[On Deletion] You may play 1 [Proximamon] from your hand or trash without paying the cost.",
+    "form": "Mega",
+    "id": "P-240_P2",
+    "illustrator": "Moyasi",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Arcturusmon",
+      "japanese": "\u30a2\u30eb\u30af\u30c8\u30a5\u30eb\u30b9\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "13",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Dragonkin/VB",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
     "assembly": "-",
     "attribute": "-",
     "block": [
@@ -365807,6 +366977,56 @@
     "specialDigivolve": "-",
     "type": "App Driver/Appmon",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-241_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-241",
+    "cardType": "Tamer",
+    "color": "Green",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Start of Your Turn] If you have 2 or less memory, set it to 3.\n[Your Turn] When any of your Digimon get linked, by suspending this Tamer, 1 of your Digimon with the [Appmon]\u00a0trait gains \uff1cVortex\uff1e and +3000 DP for the turn. Then, 1 of your Digimon may app fuse into a Digimon card in the hand.",
+    "form": "-",
+    "id": "P-241_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Yujin Ozora",
+      "japanese": "\u5927\u7a7a\u52c7\u4ec1",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "4",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "[Rule] Trait: Has [Leviathan].",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "App Driver/Appmon",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -365866,6 +367086,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-242_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-242",
+    "cardType": "Tamer",
+    "color": "Purple",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Start of Your Main Phase] By trashing 1 [System], [Life (App Name)] or [Transmutation (App Name)]\u00a0trait card from your hand, \uff1cDraw 1\uff1e and gain 1 memory.\n[Main] By suspending this Tamer, you may link 1 [System], [Life (App Name)] or [Transmutation (App Name)]\u00a0trait card from your trash to 1 of your Digimon with the cost reduced by 1.",
+    "form": "-",
+    "id": "P-242_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Rei Katsura",
+      "japanese": "\u6842\u30ec\u30a4",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "4",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Play this card without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "App Driver/Appmon",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-243-J.webp",
     "cardLv": "-",
     "cardNumber": "P-243",
@@ -365916,6 +367186,56 @@
       "06"
     ],
     "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-243_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-243",
+    "cardType": "Option",
+    "color": "Black",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "\uff1cUse Req. ([DM] trait)\uff1e \n[Main] By trashing 1 card in your hand, \uff1cDraw 2\uff1e Then, place this card in the battle area.\n[Start of Your Turn] If your opponent has a Digimon, \uff1cDelay\uff1e \n\u30fbBy returning 1 [DM]\u00a0trait Digimon card from trash to the top of your deck, you may play 1 play cost of 3 or lower [DM]\u00a0trait card from your trash without paying the cost.",
+    "form": "-",
+    "id": "P-243_P2",
+    "illustrator": "No Illustrator",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Digiseabass",
+      "japanese": "\u30c7\u30b8\u30ab\u30eb",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] You may play 1 play cost of 3 or lower [DM]\u00a0trait card from your hand or trash without paying the cost.",
+    "specialDigivolve": "-",
+    "type": "DM",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
     "cardImage": "assets/images/cards/P-244-J.webp",
     "cardLv": "-",
     "cardNumber": "P-244",
@@ -365957,6 +367277,56 @@
     "specialDigivolve": "-",
     "type": "LIBERATOR",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "-",
+    "block": [
+      "06"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/P-244_P2-J.webp",
+    "cardLv": "-",
+    "cardNumber": "P-244",
+    "cardType": "Option",
+    "color": "Black",
+    "digiXros": "-",
+    "digivolveCondition": [],
+    "digivolveEffect": "-",
+    "dnaDigivolve": "-",
+    "dp": "-",
+    "dualEffect": "-",
+    "effect": "[Main] You may play 1 [Vemmon] or [Zenith] from your hand or trash without paying the cost. Then, place this card in the battle area.\n[All Turns] When effects place [Vemmon] as any of your Digimon's digivolution cards, \uff1cDelay\uff1e \n\u30fb1 of your Digimon with [Vemmon]\u00a0in its text may digivolve into a Digimon card with [Vemmon]\u00a0in its text in the hand or trash with the cost reduced by 3.",
+    "form": "-",
+    "id": "P-244_P2",
+    "illustrator": "Tonamikanji",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "Unique Emblem: Ragnarok Attainer",
+      "japanese": "\u30e6\u30cb\u30fc\u30af\u30a8\u30f3\u30d6\u30ec\u30e0\uff1a\u7d42\u7109\u306e\u5230\u9054\u8005",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "3",
+    "rarity": "P",
+    "restrictions": {
+      "chinese": "Not released",
+      "english": "Not released",
+      "japanese": "Not released",
+      "korean": "Not released"
+    },
+    "rule": "-",
+    "securityEffect": "[Security] Activate this card's [Main] effects.",
+    "specialDigivolve": "-",
+    "type": "LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",
@@ -385176,6 +386546,62 @@
     "specialDigivolve": "-",
     "type": "Bird Dragon/Vortex Warriors/LIBERATOR",
     "version": "Normal"
+  },
+  {
+    "aceEffect": "-",
+    "assembly": "-",
+    "attribute": "Data",
+    "block": [
+      "05"
+    ],
+    "burstDigivolve": "-",
+    "cardImage": "assets/images/cards/ST22-13_P1-J.webp",
+    "cardLv": "Lv.5",
+    "cardNumber": "ST22-13",
+    "cardType": "Digimon",
+    "color": "Green",
+    "digiXros": "-",
+    "digivolveCondition": [
+      {
+        "color": "Green",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[When Attacking] (Once Per Turn) If your opponent has no unsuspended Digimon, this Digimon with the [Vortex Warriors]\u00a0trait may unsuspend.",
+    "dnaDigivolve": "-",
+    "dp": "7000",
+    "dualEffect": "-",
+    "effect": "\uff1cFortitude\uff1e \n\uff1cVortex\uff1e \n[On Play] [When Digivolving] [When Attacking] You may suspend 1 Digimon. Then, this Digimon gains +3000 DP for the turn.",
+    "form": "Ultimate",
+    "id": "ST22-13_P1",
+    "illustrator": "E X tiger",
+    "linkDP": "-",
+    "linkEffect": "-",
+    "linkRequirement": "-",
+    "name": {
+      "english": "GrandGalemon",
+      "japanese": "\u30b0\u30e9\u30f3\u30b2\u30a4\u30eb\u30e2\u30f3",
+      "korean": "-",
+      "simplifiedChinese": "-",
+      "traditionalChinese": "-"
+    },
+    "notes": "LM-09: LIMITED CARD PACK DISTANCIA CERO",
+    "optionCardColourRequirement": "-",
+    "optionCardEffect": "-",
+    "playCost": "7",
+    "rarity": "SR",
+    "restrictions": {
+      "chinese": "Unrestricted",
+      "english": "Unrestricted",
+      "japanese": "Unrestricted",
+      "korean": "Unrestricted"
+    },
+    "rule": "-",
+    "securityEffect": "-",
+    "specialDigivolve": "-",
+    "type": "Bird Dragon/Vortex Warriors/LIBERATOR",
+    "version": "Alternative Art (Coloured Foil Border)\u00a0"
   },
   {
     "aceEffect": "-",

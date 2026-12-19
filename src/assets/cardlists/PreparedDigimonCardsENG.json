@@ -269629,7 +269629,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion]\" Lose 2 memory\" until the end of their next turn.",
+    "effect": "[Main] 1 of your opponent's Digimon gains \"[On Deletion] Lose 2 memory\" until the end of their next turn.",
     "form": "-",
     "id": "BT6-102",
     "illustrator": "Ryuda",
@@ -334207,7 +334207,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 green cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Green cards w/[Maquinamon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "05"
@@ -334263,7 +334263,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 green cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Green cards w/[Maquinamon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "05"
@@ -335301,7 +335301,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 black cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Black cards w/[Maquinamon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -335357,7 +335357,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] 5 black cards w/[Maquinamon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] 5 Black cards w/[Maquinamon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -348880,7 +348880,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -348941,7 +348941,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -349002,7 +349002,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -349063,7 +349063,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon]",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -364248,7 +364248,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon]",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -364314,7 +364314,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon]",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -364380,7 +364380,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon]",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -432928,14 +432928,14 @@
     "cardLv": "-",
     "cardNumber": "LM-056",
     "cardType": "Option",
-    "color": "Blue/Purple",
+    "color": "Blue/Blue",
     "digiXros": "-",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a blue or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Image Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a purple or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-056",
     "illustrator": "itohiro",
@@ -432961,7 +432961,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 blue or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 purple or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -433285,7 +433285,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Red or Purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Endurance Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a red or purple Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-063",
     "illustrator": "itohiro",
@@ -433311,7 +433311,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Red or Purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 red or purple card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -433335,7 +433335,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a Yellow or Blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
+    "effect": "While you have don't have [Bobbing Training] in the battle area, you can ignore this card's color requirements.\n[Main] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a yellow or blue Digimon card in your hand for its digivolution cost. When it would digivolve by this effect, reduce the cost by 2.",
     "form": "-",
     "id": "LM-064",
     "illustrator": "itohiro",
@@ -433361,7 +433361,7 @@
       "korean": "Not released"
     },
     "rule": "-",
-    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 Yellow or Blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
+    "securityEffect": "[Security] Reveal the top 2 cards of your deck. Add 1 yellow or blue card among them to the hand. Return the rest to the bottom of deck. Then, place this card in the battle area.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -467581,7 +467581,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-251-Sample.webp",
+    "cardImage": "assets/images/cards/P-251.webp",
     "cardLv": "Lv.5",
     "cardNumber": "P-251",
     "cardType": "Digimon/Option",
@@ -467642,7 +467642,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-252-Sample.webp",
+    "cardImage": "assets/images/cards/P-252.webp",
     "cardLv": "Lv.3",
     "cardNumber": "P-252",
     "cardType": "Digimon",
@@ -467698,7 +467698,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-253-Sample.webp",
+    "cardImage": "assets/images/cards/P-253.webp",
     "cardLv": "Lv.5",
     "cardNumber": "P-253",
     "cardType": "Digimon/Option",
@@ -467759,7 +467759,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-254-Sample.webp",
+    "cardImage": "assets/images/cards/P-254.webp",
     "cardLv": "-",
     "cardNumber": "P-254",
     "cardType": "Option",
@@ -467809,7 +467809,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-255-Sample.webp",
+    "cardImage": "assets/images/cards/P-255.webp",
     "cardLv": "-",
     "cardNumber": "P-255",
     "cardType": "Option",
@@ -467859,7 +467859,7 @@
       "06"
     ],
     "burstDigivolve": "-",
-    "cardImage": "assets/images/cards/P-256-Sample.webp",
+    "cardImage": "assets/images/cards/P-256.webp",
     "cardLv": "-",
     "cardNumber": "P-256",
     "cardType": "Option",
