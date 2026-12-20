@@ -225216,40 +225216,51 @@
     "AAs": [
       {
         "id": "EX14-044_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Takase",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Data",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-044.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.4",
     "cardNumber": "EX14-044",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple/Green",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "3",
+        "level": "3"
+      },
+      {
+        "color": "Green",
+        "cost": "3",
+        "level": "3"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When this Digimon with [Lilithmon]\u00a0in its name or the [Fallen Angel] would leave the battle area other than by your effects, by deleting 1 of your other Digimon, it doesn't leave.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "5000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "\uff1cRetaliation\uff1e \n[On Play] [On Deletion] Suspend 1 of your opponent's Digimon. Then, by trashing 1 card in your hand, 1 of their Digimon can't unsuspend in their next unsuspend phase.",
+    "form": "Champion",
     "id": "EX14-044",
-    "illustrator": "To be completed",
+    "illustrator": "Takase",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Witchmon",
+      "japanese": "\u30a6\u30a3\u30c3\u30c1\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225257,8 +225268,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "5",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -225267,8 +225278,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.3 w/[Mammal]/[Lust]\u00a0trait: Cost 2 ",
+    "type": "Wizard/Lust",
     "version": "Normal"
   },
   {
@@ -225729,40 +225740,46 @@
     "AAs": [
       {
         "id": "EX14-052_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Takase",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-052.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.5",
     "cardNumber": "EX14-052",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "3",
+        "level": "4"
+      }
+    ],
+    "digivolveEffect": "[Opponent's Turn] (Once Per Turn) When other Digimon are deleted, you may play 1 level 4 or lower Digimon card with [Lilithmon] in its text or the [Lust] from your trash without paying the cost.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "7000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[When Digivolving] [When Attacking] (Once Per Turn) By trashing 1 card in your hand, you may play 1 play cost 4 or lower [Mammal] or [Lust]\u00a0trait card from your trash without paying the cost.\n[All Turns] (Once Per Turn) When any of your Digimon or Tamers are played, you may delete 1 of your opponent's level 4 or lower Digimon.",
+    "form": "Ultimate",
     "id": "EX14-052",
-    "illustrator": "To be completed",
+    "illustrator": "Takase",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "LadyDevimon",
+      "japanese": "\u30ec\u30c7\u30a3\u30fc\u30c7\u30d3\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -225770,8 +225787,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "7",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -225781,7 +225798,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Fallen Angel/Lust",
     "version": "Normal"
   },
   {
@@ -226212,38 +226229,55 @@
         "id": "EX14-059_P1",
         "illustrator": "To be completed",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Alternative Art "
+      },
+      {
+        "id": "EX14-059_P2",
+        "illustrator": "To be completed",
+        "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
+        "type": "Rare Pull (Gold Foil)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
-    "assembly": "-",
-    "attribute": "-",
+    "assembly": "[Assembly\u00a0-5] 3 [Lust]\u00a0trait cards w/different levels",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-059.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.6",
     "cardNumber": "EX14-059",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple/Green",
     "digiXros": "-",
-    "digivolveCondition": [],
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "4",
+        "level": "5"
+      },
+      {
+        "color": "Green",
+        "cost": "4",
+        "level": "5"
+      }
+    ],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "12000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] [When Digivolving] [When Attacking] [Counter] (Once Per Turn) You may play 1 play cost 5 or lower [Mammal], [Wizard], [Dark Animal] or [Lust]\u00a0trait card from your hand or trash without paying the cost.\n[All Turns] (Once Per Turn) When effects play any Digimon or Tamers, you may have 2 Digimon battle.\n[All Turns] (Once Per Turn) When other Digimon are deleted, trash your opponent's top security card.",
+    "form": "Mega",
     "id": "EX14-059",
-    "illustrator": "To be completed",
+    "illustrator": "Takase",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Lilithmon",
+      "japanese": "\u30ea\u30ea\u30b9\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -226251,8 +226285,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "12",
+    "rarity": "SR",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -226261,8 +226295,8 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "-",
-    "type": "-",
+    "specialDigivolve": "[Digivolve] Lv.5 w/[Beastkin]/[Fallen Angel]\u00a0trait: Cost 3 ",
+    "type": "Demon Lord/Lust/Seven Great Demon Lords",
     "version": "Normal"
   },
   {
@@ -287202,7 +287236,7 @@
     "dnaDigivolve": "-",
     "dp": "4000",
     "dualEffect": "-",
-    "effect": "\uff1cTraining\uff1e\n[Your Turn] (Once Per Turn) When any of your suspended Digimon would digivolve into a Digimon card with [Tyrannomon]\u00a0in its name or the [Dinosaur] or [Ver.1]\u00a0trait, reduce the digivolution cost by 1.",
+    "effect": "\uff1cTraining\uff1e \n[Your Turn] (Once Per Turn) When any of your suspended Digimon would digivolve into a Digimon card with [Tyrannomon]\u00a0in its name or the [Dinosaur] or [Ver.1]\u00a0trait, reduce the digivolution cost by 1.",
     "form": "Champion",
     "id": "P-202",
     "illustrator": "Souichirou Gunjima",
@@ -287280,7 +287314,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] [When Attacking] (Once Per Turn)\n\uff1cDe-Digivolve 1\uff1e 1 of your opponent's Digimon. Then, by trashing 1 Option card in the battle area, this Digimon gains \uff1cPiercing\uff1e and \uff1cSecurity A. +1\uff1e for the turn.\n[All Turns] (Once Per Turn) When Option cards in the battle area are trashed, 1 of your opponent's Digimon can't digivolve or attack players until their turn ends.",
+    "effect": "[On Play] [When Digivolving] [When Attacking] (Once Per Turn)\n\uff1cDe-Digivolve 1\uff1e 1 of your opponent's Digimon. Then, by trashing 1 Option card in the battle area, this Digimon gains \uff1cPiercing\uff1e and \uff1cSecurity A. +1\uff1e for the turn. \n[All Turns] (Once Per Turn) When Option cards in the battle area are trashed, 1 of your opponent's Digimon can't digivolve or attack players until their turn ends.",
     "form": "Mega",
     "id": "P-203",
     "illustrator": "Murakami Hisashi",
@@ -287307,7 +287341,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [Justimon: Blitz Arm]/[Justimon: Critical Arm]: Cost 1[Digivolve] Lv.5 w/[Cyberdramon]\u00a0in name: Cost 3 ",
+    "specialDigivolve": "[Digivolve] [Justimon: Blitz Arm]/[Justimon: Critical Arm]: Cost 1\n[Digivolve] Lv.5 w/[Cyberdramon]\u00a0in name: Cost 3 ",
     "type": "Cyborg",
     "version": "Normal"
   },
@@ -287571,7 +287605,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cAlliance\uff1e\n[On Play] [When Digivolving] You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your hand without paying the cost.\n[When Attacking] (Once Per Turn) You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your trash without paying the cost.",
+    "effect": "\uff1cAlliance\uff1e \n[On Play] [When Digivolving] You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your hand without paying the cost.\n[When Attacking] (Once Per Turn) You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your trash without paying the cost.",
     "form": "Mega",
     "id": "P-207",
     "illustrator": "Shin Sasaki",
@@ -287634,7 +287668,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cExecute\uff1e\n[When Digivolving] [On Deletion] You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your trash without paying the cost.\n[When Attacking] (Once Per Turn) Return 1 of your opponent's suspended Digimon to the bottom of the deck.",
+    "effect": "\uff1cExecute\uff1e \n[When Digivolving] [On Deletion] You may play 1 level 4 or lower Digimon card with [Avian], [Bird], [Beast], [Animal] or [Sovereign], other than [Sea Animal],\u00a0in any of its traits or the [TS]\u00a0trait from your trash without paying the cost.\n[When Attacking] (Once Per Turn) Return 1 of your opponent's suspended Digimon to the bottom of the deck.",
     "form": "Mega",
     "id": "P-208",
     "illustrator": "Shin Sasaki",
@@ -287716,7 +287750,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cAlliance\uff1e\n[On Play] [When Digivolving] By trashing 1 card in your hand, suspend 1 of your opponent's Digimon or Tamers. Then, 1 of their Digimon or Tamers can't unsuspend until their turn ends.\n[All Turns] (Once Per Turn) When your hand is trashed from, you may play 1 level 4 or lower [Demon] or [Titan] trait card from your trash without paying the cost.",
+    "effect": "\uff1cAlliance\uff1e \n[On Play] [When Digivolving] By trashing 1 card in your hand, suspend 1 of your opponent's Digimon or Tamers. Then, 1 of their Digimon or Tamers can't unsuspend until their turn ends.\n[All Turns] (Once Per Turn) When your hand is trashed from, you may play 1 level 4 or lower [Demon] or [Titan] trait card from your trash without paying the cost.",
     "form": "Mega",
     "id": "P-209",
     "illustrator": "Shin Sasaki",
@@ -287904,8 +287938,22 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
-    "JAAs": [],
+    "AAs": [
+      {
+        "id": "P-213_P1",
+        "illustrator": "Teppei Tadokoro",
+        "note": "PB-25: Digimon Card Game DIGIMON STORY TIME STRANGER SET",
+        "type": "Alternative Art"
+      }
+    ],
+    "JAAs": [
+      {
+        "id": "P-213_P1-J",
+        "illustrator": "Teppei Tadokoro",
+        "note": "PB-25: Digimon Card Game DIGIMON STORY TIME STRANGER SET",
+        "type": "Alternative Art"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Vaccine",
@@ -287930,7 +287978,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cRaid\uff1e \uff1cDecode ([Aegiomon])\uff1e\n[When Digivolving] If you have 3 or fewer security cards, this Digimon gains \uff1cRush\uff1e and +3000 DP until your opponent's turn ends. Then, this Digimon may attack.",
+    "effect": "\uff1cRaid\uff1e \n\uff1cDecode ([Aegiomon])\uff1e \n[When Digivolving] If you have 3 or fewer security cards, this Digimon gains \uff1cRush\uff1e and +3000 DP until your opponent's turn ends. Then, this Digimon may attack.",
     "form": "Ultimate",
     "id": "P-213",
     "illustrator": "Shin Sasaki",
@@ -288008,7 +288056,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "\uff1cDecode ([Betamon]/[ModokiBetamon])\uff1e\n[On Play] [When Digivolving] By placing this Digimon as the bottom digivolution card of any of your other Digimon with [Seadramon]\u00a0in its text, return 1 of your opponent's Digimon with as high or lower a level as 1 of your Digimon with [Seadramon]\u00a0in its text to the bottom of the deck.",
+    "effect": "\uff1cDecode ([Betamon]/[ModokiBetamon])\uff1e \n[On Play] [When Digivolving] By placing this Digimon as the bottom digivolution card of any of your other Digimon with [Seadramon]\u00a0in its text, return 1 of your opponent's Digimon with as high or lower a level as 1 of your Digimon with [Seadramon]\u00a0in its text to the bottom of the deck.",
     "form": "Rookie",
     "id": "P-214",
     "illustrator": "koki",
@@ -288169,7 +288217,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Play] You may play 1 [Dark Masters]\u00a0trait Digimon card from your hand without paying the cost. The Digimon this effect played can't digivolve and is deleted at turn end.\n[On Deletion] You may play 1 face-up [Dark Masters]\u00a0trait Digimon card from your security stack without paying the cost. At the end of your turn, delete the Digimon this effect played.",
+    "effect": "\uff1cBlocker\uff1e \n[On Play] You may play 1 [Dark Masters]\u00a0trait Digimon card from your hand without paying the cost. The Digimon this effect played can't digivolve and is deleted at turn end.\n[On Deletion] You may play 1 face-up [Dark Masters]\u00a0trait Digimon card from your security stack without paying the cost. At the end of your turn, delete the Digimon this effect played.",
     "form": "Ultimate",
     "id": "P-216",
     "illustrator": "Itohiro",
@@ -288448,7 +288496,7 @@
     "dnaDigivolve": "[Digivolve] [Kimeramon]: Cost 6 [DNA Digivolve] [Kimeramon] + [Machinedramon]\u00a0: Cost 0",
     "dp": "14000",
     "dualEffect": "-",
-    "effect": "\uff1cReboot\uff1e \uff1cBlocker\uff1e\n[On Play] [When Digivolving] \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon. Then, you may delete 1 Digimon.\n[On Deletion] By returning 3 [Composite], [Wicked God] or [DM] cards from your trash to the bottom of the deck, you may play 2 level 6 or lower [Composite], [Ver.3] or [Ver.5] Digimon cards from your trash without paying the costs. This effect can't play cards of the same level.",
+    "effect": "\uff1cReboot\uff1e \n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon. Then, you may delete 1 Digimon.\n[On Deletion] By returning 3 [Composite], [Wicked God] or [DM] cards from your trash to the bottom of the deck, you may play 2 level 6 or lower [Composite], [Ver.3] or [Ver.5] Digimon cards from your trash without paying the costs. This effect can't play cards of the same level.",
     "form": "Mega",
     "id": "P-220",
     "illustrator": "Souichirou Gunjima",
@@ -288511,7 +288559,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow Lv.6 + Purple/Black Lv.6: Cost 0 ",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \uff1cPartition (Yellow Lv.6 & Purple/Black Lv.6)\uff1e\n[When Digivolving] If DNA digivolving, until your opponent's turn ends, their effects don't affect this Digimon.\n[When Digivolving] [When Attacking] 1 of your opponent's Digimon gets -10000 DP until their turn ends.",
+    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cPartition (Yellow Lv.6 & Purple/Black Lv.6)\uff1e \n[When Digivolving] If DNA digivolving, until your opponent's turn ends, their effects don't affect this Digimon.\n[When Digivolving] [When Attacking] 1 of your opponent's Digimon gets -10000 DP until their turn ends.",
     "form": "Mega",
     "id": "P-221",
     "illustrator": "koki",
@@ -288606,8 +288654,22 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
-    "JAAs": [],
+    "AAs": [
+      {
+        "id": "P-223_P1",
+        "illustrator": "Sumiaki Kaku",
+        "note": "PB-24: Digimon Card Game TAMER'S EVOLUTION CARD SET -NEXUS OF DIGIMON-",
+        "type": "Alternative Art"
+      }
+    ],
+    "JAAs": [
+      {
+        "id": "P-223_P1-J",
+        "illustrator": "Sumiaki Kaku",
+        "note": "PB-24: Digimon Card Game TAMER'S EVOLUTION CARD SET -NEXUS OF DIGIMON-",
+        "type": "Alternative Art"
+      }
+    ],
     "aceEffect": "-",
     "assembly": "-",
     "attribute": "Data",
@@ -288689,7 +288751,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Start of Your Main Phase] [On Play] By placing 1 [Xros Heart] or [Twilight]\u00a0trait Digimon card from your hand or trash under this Tamer, if you have 7 or fewer cards in your hand, \uff1cDraw 1\uff1e\n[Main] By suspending this Tamer, you may play 1 level 5 or higher [Xros Heart]\u00a0trait Digimon card from under any of your Tamers with the play cost reduced by 1.",
+    "effect": "[Start of Your Main Phase] [On Play] By placing 1 [Xros Heart] or [Twilight]\u00a0trait Digimon card from your hand or trash under this Tamer, if you have 7 or fewer cards in your hand, \uff1cDraw 1\uff1e \n[Main] By suspending this Tamer, you may play 1 level 5 or higher [Xros Heart]\u00a0trait Digimon card from under any of your Tamers with the play cost reduced by 1.",
     "form": "-",
     "id": "P-224",
     "illustrator": "NAKASHIMA YUUKI",
@@ -289349,7 +289411,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([DATA SQUAD] trait)\uff1e\n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [DATA SQUAD]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
+    "effect": "\uff1cUse Req. ([DATA SQUAD] trait)\uff1e \n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [DATA SQUAD]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
     "form": "-",
     "id": "P-235",
     "illustrator": "No Illustrator",
@@ -289421,7 +289483,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([Glowing Dawn] trait)\uff1e\n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [Glowing Dawn]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
+    "effect": "\uff1cUse Req. ([Glowing Dawn] trait)\uff1e \n[Main] Reveal the top 3 cards of your deck. Add 1 card with the [Glowing Dawn]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, place this card in the battle area.\n[Main] \uff1cDelay\uff1e \n\u30fbGain 2 memory.",
     "form": "-",
     "id": "P-236",
     "illustrator": "No Illustrator",
@@ -289493,7 +289555,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([Maquinamon] in text)\uff1e\n[Main] You may play 1 [Maquinamon] or [Unchained] from your hand or trash without paying the cost. Then, place this card in the battle area.\n[All Turns] When any of your [Unchained] are played, \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a level 6 or lower Digimon card with [Maquinamon]\u00a0in its text in the hand without paying the cost.",
+    "effect": "\uff1cUse Req. ([Maquinamon] in text)\uff1e \n[Main] You may play 1 [Maquinamon] or [Unchained] from your hand or trash without paying the cost. Then, place this card in the battle area.\n[All Turns] When any of your [Unchained] are played, \uff1cDelay\uff1e \n\u30fb1 of your Digimon may digivolve into a level 6 or lower Digimon card with [Maquinamon]\u00a0in its text in the hand without paying the cost.",
     "form": "-",
     "id": "P-237",
     "illustrator": "Tonamikanji",
@@ -289565,7 +289627,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([CS] trait)\uff1e\n[Main] Delete 1 of your opponent\u2019s level 6 or lower Digimon. Then, place this card in the battle area.\n[Your Turn] When one of your [CS]\u00a0trait Digimon attacks, \uff1cDelay\uff1e \n\u30fbDelete 1 of your opponent\u2019s level 6 or lower Digimon.",
+    "effect": "\uff1cUse Req. ([CS] trait)\uff1e \n[Main] Delete 1 of your opponent\u2019s level 6 or lower Digimon. Then, place this card in the battle area.\n[Your Turn] When one of your [CS]\u00a0trait Digimon attacks, \uff1cDelay\uff1e \n\u30fbDelete 1 of your opponent\u2019s level 6 or lower Digimon.",
     "form": "-",
     "id": "P-238",
     "illustrator": "poroze",
@@ -289643,7 +289705,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e\n[On Deletion] By placing this Digimon card as the bottom digivolution card of 1 of your Digimon with [Myotismon]\u00a0in its text, that Digimon may digivolve into a Digimon card with [Myotismon]\u00a0in its name in your hand without paying the cost.",
+    "effect": "\uff1cBlocker\uff1e \n[On Deletion] By placing this Digimon card as the bottom digivolution card of 1 of your Digimon with [Myotismon]\u00a0in its text, that Digimon may digivolve into a Digimon card with [Myotismon]\u00a0in its name in your hand without paying the cost.",
     "form": "Rookie",
     "id": "P-239",
     "illustrator": "Kuromori maya",
@@ -289726,7 +289788,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "\uff1cCollision\uff1e \uff1cPiercing\uff1e \uff1cReboot\uff1e \uff1cBlocker\uff1e\n[On Play] [When Digivolving] \uff1cDe-Digivolve 3\uff1e 1 of your opponent's Digimon. Then, by placing 2 cards with [Gammamon]\u00a0in its text or the [VB]\u00a0trait from your trash as this Digimon's bottom digivolution cards, give 1 of your opponent's Digimon \"[Start of Your Main Phase] This Digimon attacks.\" until their turn ends.\n[On Deletion] You may play 1 [Proximamon] from your hand or trash without paying the cost.",
+    "effect": "\uff1cCollision\uff1e \n\uff1cPiercing\uff1e \n\uff1cReboot\uff1e \n\uff1cBlocker\uff1e \n[On Play] [When Digivolving] \uff1cDe-Digivolve 3\uff1e 1 of your opponent's Digimon. Then, by placing 2 cards with [Gammamon]\u00a0in its text or the [VB]\u00a0trait from your trash as this Digimon's bottom digivolution cards, give 1 of your opponent's Digimon \"[Start of Your Main Phase] This Digimon attacks.\" until their turn ends.\n[On Deletion] You may play 1 [Proximamon] from your hand or trash without paying the cost.",
     "form": "Mega",
     "id": "P-240",
     "illustrator": "Moyasi",
@@ -289942,7 +290004,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([DM] trait)\uff1e\n[Main] By trashing 1 card in your hand, \uff1cDraw 2\uff1e Then, place this card in the battle area.\n[Start of Your Turn] If your opponent has a Digimon, \uff1cDelay\uff1e \n\u30fbBy returning 1 [DM]\u00a0trait Digimon card from trash to the top of your deck, you may play 1 play cost of 3 or lower [DM]\u00a0trait card from your trash without paying the cost.",
+    "effect": "\uff1cUse Req. ([DM] trait)\uff1e \n[Main] By trashing 1 card in your hand, \uff1cDraw 2\uff1e Then, place this card in the battle area.\n[Start of Your Turn] If your opponent has a Digimon, \uff1cDelay\uff1e \n\u30fbBy returning 1 [DM]\u00a0trait Digimon card from trash to the top of your deck, you may play 1 play cost of 3 or lower [DM]\u00a0trait card from your trash without paying the cost.",
     "form": "-",
     "id": "P-243",
     "illustrator": "No Illustrator",
@@ -290433,7 +290495,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-251_P1",
+        "illustrator": "tessy",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290464,7 +290533,7 @@
     "dnaDigivolve": "-",
     "dp": "9000",
     "dualEffect": "[Arts Digivolve] ",
-    "effect": "\uff1cRaid\uff1e \uff1cArmor Purge\uff1e\n[When Digivolving] You may play 1 [Xros Heart]\u00a0trait Tamer card from your hand without paying the cost. Then, if [OmniShoutmon] or [X Antibody] is in this Digimon's digivolution cards, by attacking with this Digimon, it gains \uff1cPiercing\uff1e and \uff1cSecurity A. +1\uff1e for the turn. ",
+    "effect": "\uff1cRaid\uff1e \n\uff1cArmor Purge\uff1e \n[When Digivolving] You may play 1 [Xros Heart]\u00a0trait Tamer card from your hand without paying the cost. Then, if [OmniShoutmon] or [X Antibody] is in this Digimon's digivolution cards, by attacking with this Digimon, it gains \uff1cPiercing\uff1e and \uff1cSecurity A. +1\uff1e for the turn. ",
     "form": "Ultimate",
     "id": "P-251",
     "illustrator": "tessy",
@@ -290480,7 +290549,7 @@
     },
     "notes": "Official Store Tournament 2027 Vol.1",
     "optionCardColourRequirement": "Red",
-    "optionCardEffect": "\uff1cUse Req. ([Xros Heart] trait)\uff1e\n[Main] Delete 1 of your opponent's highest DP Digimon.",
+    "optionCardEffect": "\uff1cUse Req. ([Xros Heart] trait)\uff1e \n[Main] Delete 1 of your opponent's highest DP Digimon.",
     "playCost": "4",
     "rarity": "P",
     "restrictions": {
@@ -290491,12 +290560,19 @@
     },
     "rule": "[Rule] Trait: Has [Xros Heart].",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [OmniShoutmon]: Cost 1[Digivolve] Lv.4 w/[Xros Heart]\u00a0trait: Cost 4 ",
+    "specialDigivolve": "[Digivolve] [OmniShoutmon]: Cost 1\n[Digivolve] Lv.4 w/[Xros Heart]\u00a0trait: Cost 4 ",
     "type": "Dragonkin/X Antibody",
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-252_P1",
+        "illustrator": "GOSSAN",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290554,7 +290630,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-253_P1",
+        "illustrator": "tessy",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290585,7 +290668,7 @@
     "dnaDigivolve": "-",
     "dp": "9000",
     "dualEffect": "[Arts Digivolve] ",
-    "effect": "\uff1cBarrier\uff1e \uff1cDecode (Lv.5 or lower w/[Agumon]/[Greymon]\u00a0in name)\uff1e\n[When Digivolving] You may play 1 yellow or red Tamer card from your hand without paying the cost. Then, if [RizeGreymon] or [X Antibody] is in this Digimon's digivolution cards, you may activate 1 [Main] effect on this card's Option side.",
+    "effect": "\uff1cBarrier\uff1e \n\uff1cDecode (Lv.5 or lower w/[Agumon]/[Greymon]\u00a0in name)\uff1e \n[When Digivolving] You may play 1 yellow or red Tamer card from your hand without paying the cost. Then, if [RizeGreymon] or [X Antibody] is in this Digimon's digivolution cards, you may activate 1 [Main] effect on this card's Option side.",
     "form": "Ultimate",
     "id": "P-253",
     "illustrator": "tessy",
@@ -290617,7 +290700,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-254_P1",
+        "illustrator": "Itohiro",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290637,7 +290727,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "\uff1cUse Req. ([Myotismon]/[Diaboromon] in text)\uff1e\n[Main] \uff1cDraw 2\uff1e and trash 2 cards in your hand. Then, place this card in the battle area.\n[End of Your Turn] \uff1cDelay\uff1e \n\u30fb By deleting 1 of your [VenomMyotismon] or [Diaboromon], you may play or use 1 card with the same color as the deleted Digimon and [MaloMyotismon] or [Armageddemon] in its name from your trash without paying the cost.",
+    "effect": "\uff1cUse Req. ([Myotismon]/[Diaboromon] in text)\uff1e \n[Main] \uff1cDraw 2\uff1e and trash 2 cards in your hand. Then, place this card in the battle area.\n[End of Your Turn] \uff1cDelay\uff1e \n\u30fb By deleting 1 of your [VenomMyotismon] or [Diaboromon], you may play or use 1 card with the same color as the deleted Digimon and [MaloMyotismon] or [Armageddemon] in its name from your trash without paying the cost.",
     "form": "-",
     "id": "P-254",
     "illustrator": "Itohiro",
@@ -290669,7 +290759,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-255_P1",
+        "illustrator": "No Illustrator",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -290721,7 +290818,14 @@
     "version": "Normal"
   },
   {
-    "AAs": [],
+    "AAs": [
+      {
+        "id": "P-256_P1",
+        "illustrator": "No Illustrator",
+        "note": "Official Store Tournament 2027 Vol.1",
+        "type": "1st Place Prize (Stamped)\u00a0"
+      }
+    ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
@@ -291314,7 +291418,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cRaid\uff1e\n[When Digivolving] If you don't have [Hiro Amanokawa] in play, you may play 1 [Hiro Amanokawa] from your hand without paying the cost.",
+    "effect": "\uff1cRaid\uff1e \n[When Digivolving] If you don't have [Hiro Amanokawa] in play, you may play 1 [Hiro Amanokawa] from your hand without paying the cost.",
     "form": "Champion",
     "id": "RB1-008",
     "illustrator": "Takase",
