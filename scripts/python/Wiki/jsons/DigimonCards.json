@@ -222773,9 +222773,9 @@
     "AAs": [
       {
         "id": "EX14-004_P1",
-        "illustrator": "To be completed",
+        "illustrator": "banira",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Common (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
@@ -222787,26 +222787,26 @@
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-004.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.2",
     "cardNumber": "EX14-004",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digi-Egg",
+    "color": "Purple",
     "digiXros": "-",
     "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveEffect": "[All Turns] (Once Per Turn) When any of your other Digimon are deleted, \uff1cDraw 1\uff1e and trash 1 card in your hand.",
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
     "effect": "-",
-    "form": "-",
+    "form": "In-Training",
     "id": "EX14-004",
-    "illustrator": "To be completed",
+    "illustrator": "banira",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Tokomon",
+      "japanese": "\u30c8\u30b3\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -222815,7 +222815,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "-",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -222825,7 +222825,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Lesser/Lust",
     "version": "Normal"
   },
   {
@@ -224897,40 +224897,46 @@
     "AAs": [
       {
         "id": "EX14-039_P1",
-        "illustrator": "To be completed",
+        "illustrator": "Takase",
         "note": "EX-14: EXTRA BOOSTER MALEVOLENT VII",
-        "type": " (Coloured Foil Border)\u00a0"
+        "type": "Limited Uncommon (Coloured Foil Border)\u00a0"
       }
     ],
     "JAAs": [],
     "aceEffect": "-",
     "assembly": "-",
-    "attribute": "-",
+    "attribute": "Virus",
     "block": [
       "06"
     ],
     "burstDigivolve": "-",
     "cardImage": "assets/images/cards/EX14-039.webp",
-    "cardLv": "-",
+    "cardLv": "Lv.3",
     "cardNumber": "EX14-039",
-    "cardType": "",
-    "color": "[[]]",
+    "cardType": "Digimon",
+    "color": "Purple",
     "digiXros": "-",
-    "digivolveCondition": [],
-    "digivolveEffect": "-",
+    "digivolveCondition": [
+      {
+        "color": "Purple",
+        "cost": "0",
+        "level": "2"
+      }
+    ],
+    "digivolveEffect": "[All Turns] (Once Per Turn) When this Digimon with [Lilithmon]\u00a0in its name or the [Fallen Angel] or [Lust]\u00a0trait would leave the battle area other than by your effects, by deleting 1 of your other Digimon, it doesn't leave.",
     "dnaDigivolve": "-",
-    "dp": "-",
+    "dp": "2000",
     "dualEffect": "-",
-    "effect": "-",
-    "form": "-",
+    "effect": "[On Play] Reveal the top 3 cards of your deck. Add 1 card with [Lilithmon]\u00a0in its text and 1 card with the [Wizard], [Dark Animal], [Fallen Angel] or [Lust]\u00a0trait among them to the hand. Return the rest to the bottom of the deck. Then, trash 1 card in your hand.",
+    "form": "Rookie",
     "id": "EX14-039",
-    "illustrator": "To be completed",
+    "illustrator": "Takase",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
     "name": {
-      "english": "[[:Category:|]]",
-      "japanese": "",
+      "english": "Tsukaimon",
+      "japanese": "\u30c4\u30ab\u30a4\u30e2\u30f3",
       "korean": "-",
       "simplifiedChinese": "-",
       "traditionalChinese": "-"
@@ -224938,8 +224944,8 @@
     "notes": "\u25b9EXTRA BOOSTER MALEVOLENT VII [EX-14]",
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
-    "playCost": "-",
-    "rarity": "-",
+    "playCost": "3",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -224949,7 +224955,7 @@
     "rule": "-",
     "securityEffect": "-",
     "specialDigivolve": "-",
-    "type": "-",
+    "type": "Mammal/Lust",
     "version": "Normal"
   },
   {
@@ -225247,7 +225253,7 @@
         "level": "3"
       }
     ],
-    "digivolveEffect": "[All Turns] (Once Per Turn) When this Digimon with [Lilithmon]\u00a0in its name or the [Fallen Angel] would leave the battle area other than by your effects, by deleting 1 of your other Digimon, it doesn't leave.",
+    "digivolveEffect": "[All Turns] (Once Per Turn) When this Digimon with [Lilithmon]\u00a0in its name or the [Fallen Angel] or [Lust]\u00a0trait would leave the battle area other than by your effects, by deleting 1 of your other Digimon, it doesn't leave.",
     "dnaDigivolve": "-",
     "dp": "5000",
     "dualEffect": "-",
@@ -225766,7 +225772,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[Opponent's Turn] (Once Per Turn) When other Digimon are deleted, you may play 1 level 4 or lower Digimon card with [Lilithmon] in its text or the [Lust] from your trash without paying the cost.",
+    "digivolveEffect": "[Opponent's Turn] (Once Per Turn) When other Digimon are deleted, you may play 1 level 4 or lower Digimon card with [Lilithmon]\u00a0in its text or the [Lust]\u00a0trait from your trash without paying the cost.",
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
