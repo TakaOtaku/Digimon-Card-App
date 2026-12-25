@@ -2440,7 +2440,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "5",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -2498,7 +2498,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "11",
-    "rarity": "-",
+    "rarity": "C",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -2596,7 +2596,7 @@
     "dnaDigivolve": "-",
     "dp": "1000",
     "dualEffect": "-",
-    "effect": "[On Deletion] Reveal the top 5 cards of your deck. Add 1 [Makuro Kasukabe] and 1 Digimon card with the [Wizard]\u00a0trait among them to the hand. Return the rest to the bottom of the deck.",
+    "effect": "[On Deletion] Reveal the top 5 cards of your deck. Add 1 [Mukuro Kasukabe] and 1 Digimon card with the [Wizard]\u00a0trait among them to the hand. Return the rest to the bottom of the deck.",
     "form": "Rookie",
     "id": "BD05-05",
     "illustrator": "-",
@@ -2614,7 +2614,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "3",
-    "rarity": "-",
+    "rarity": "R",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -2788,7 +2788,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "12",
-    "rarity": "-",
+    "rarity": "SR",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
@@ -2840,7 +2840,7 @@
     "optionCardColourRequirement": "-",
     "optionCardEffect": "-",
     "playCost": "3",
-    "rarity": "-",
+    "rarity": "U",
     "restrictions": {
       "chinese": "Not released",
       "english": "Not released",
