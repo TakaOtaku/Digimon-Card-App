@@ -468,7 +468,7 @@
     "cardNumber": "AD1-006",
     "cardType": "Digimon",
     "color": "Red/Black/Blue",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -534,7 +534,7 @@
     "cardNumber": "AD1-006",
     "cardType": "Digimon",
     "color": "Red/Black/Blue",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -925,7 +925,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-4] [MetalGreymon: Alterous Mode] x [Greymon] ",
+    "assembly": "[Assembly\u00a0-4] [MetalGreymon: Alterous Mode] \u00d7 [Greymon] ",
     "attribute": "Virus",
     "block": [
       "05"
@@ -986,7 +986,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-4] [MetalGreymon: Alterous Mode] x [Greymon] ",
+    "assembly": "[Assembly\u00a0-4] [MetalGreymon: Alterous Mode] \u00d7 [Greymon] ",
     "attribute": "Virus",
     "block": [
       "05"
@@ -1158,7 +1158,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-4] [WereGarurumon: Sagittarius Mode] x [Garurumon] ",
+    "assembly": "[Assembly\u00a0-4] [WereGarurumon: Sagittarius Mode] \u00d7 [Garurumon] ",
     "attribute": "Data",
     "block": [
       "05"
@@ -1219,7 +1219,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-4] [WereGarurumon: Sagittarius Mode] x [Garurumon] ",
+    "assembly": "[Assembly\u00a0-4] [WereGarurumon: Sagittarius Mode] \u00d7 [Garurumon] ",
     "attribute": "Data",
     "block": [
       "05"
@@ -2685,7 +2685,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [WarGreymon] x [MetalGarurumon] ",
+    "assembly": "[Assembly\u00a0-6] [WarGreymon] \u00d7 [MetalGarurumon] ",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -2746,7 +2746,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [WarGreymon] x [MetalGarurumon] ",
+    "assembly": "[Assembly\u00a0-6] [WarGreymon] \u00d7 [MetalGarurumon] ",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -2807,7 +2807,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [WarGreymon] x [MetalGarurumon] ",
+    "assembly": "[Assembly\u00a0-6] [WarGreymon] \u00d7 [MetalGarurumon] ",
     "attribute": "Vaccine",
     "block": [
       "05"
@@ -14030,7 +14030,7 @@
     "cardNumber": "BT10-009",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] x [Starmons] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -14259,7 +14259,7 @@
     "cardNumber": "BT10-012",
     "cardType": "Digimon",
     "color": "Red/Purple",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon X4] x [Beelzemon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon X4] \u00d7 [Beelzemon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -14320,7 +14320,7 @@
     "cardNumber": "BT10-013",
     "cardType": "Digimon",
     "color": "Red/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -14381,7 +14381,7 @@
     "cardNumber": "BT10-013",
     "cardType": "Digimon",
     "color": "Red/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -14498,7 +14498,7 @@
     "cardNumber": "BT10-015",
     "cardType": "Digimon",
     "color": "Red/Purple",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon X5] x [Beelzemon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon X5] \u00d7 [Beelzemon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -15295,7 +15295,7 @@
     "cardNumber": "BT10-024",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [Greymon] x [MailBirdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Greymon] \u00d7 [MailBirdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -15351,7 +15351,7 @@
     "cardNumber": "BT10-024",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [Greymon] x [MailBirdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Greymon] \u00d7 [MailBirdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -15407,7 +15407,7 @@
     "cardNumber": "BT10-024",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [Greymon] x [MailBirdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Greymon] \u00d7 [MailBirdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -15519,7 +15519,7 @@
     "cardNumber": "BT10-026",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] x [Deckerdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] \u00d7 [Deckerdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -15580,7 +15580,7 @@
     "cardNumber": "BT10-026",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] x [Deckerdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] \u00d7 [Deckerdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -18471,7 +18471,7 @@
     "cardNumber": "BT10-061",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -18583,7 +18583,7 @@
     "cardNumber": "BT10-063",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [Monitamon] x [Monitamon] x [Monitamon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Monitamon] \u00d7 [Monitamon] \u00d7 [Monitamon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -18751,7 +18751,7 @@
     "cardNumber": "BT10-066",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -23062,7 +23062,7 @@
     "cardNumber": "BT11-009",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] x [Starmons] ",
+    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] \u00d7 [Starmons] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23235,7 +23235,7 @@
     "cardNumber": "BT11-012",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23693,7 +23693,7 @@
     "cardNumber": "BT11-018",
     "cardType": "Digimon",
     "color": "Red/Blue",
-    "digiXros": "[DigiXros\u00a0-3] [OmniShoutmon] x [ZeigGreymon] ",
+    "digiXros": "[DigiXros\u00a0-3] [OmniShoutmon] \u00d7 [ZeigGreymon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23754,7 +23754,7 @@
     "cardNumber": "BT11-019",
     "cardType": "Digimon",
     "color": "Red/White",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23815,7 +23815,7 @@
     "cardNumber": "BT11-019",
     "cardType": "Digimon",
     "color": "Red/White",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23876,7 +23876,7 @@
     "cardNumber": "BT11-019",
     "cardType": "Digimon",
     "color": "Red/White",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -23937,7 +23937,7 @@
     "cardNumber": "BT11-019",
     "cardType": "Digimon",
     "color": "Red/White",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -24726,7 +24726,7 @@
     "cardNumber": "BT11-030",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] x [Cyberdramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [MetalGreymon] \u00d7 [Cyberdramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -27876,7 +27876,7 @@
     "cardNumber": "BT11-071",
     "cardType": "Digimon",
     "color": "Black/Purple",
-    "digiXros": "[DigiXros\u00a0-2] [DarkKnightmon] x [Tuwarmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [DarkKnightmon] \u00d7 [Tuwarmon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -38080,7 +38080,7 @@
     "cardNumber": "BT12-084",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [Mervamon] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Mervamon] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -40014,7 +40014,7 @@
     "cardNumber": "BT12-111",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] x [Bagramon] ",
+    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] \u00d7 [Bagramon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -40075,7 +40075,7 @@
     "cardNumber": "BT12-111",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] x [Bagramon] ",
+    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] \u00d7 [Bagramon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -40136,7 +40136,7 @@
     "cardNumber": "BT12-111",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] x [Bagramon] ",
+    "digiXros": "[DigiXros\u00a0-3] [DarkKnightmon] \u00d7 [Bagramon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -58011,7 +58011,7 @@
     "cardNumber": "BT15-012",
     "cardType": "Digimon",
     "color": "Red/Green",
-    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] x [Ballistamon] ",
+    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] \u00d7 [Ballistamon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -74486,7 +74486,7 @@
     "cardNumber": "BT17-017",
     "cardType": "Digimon",
     "color": "Red/Purple",
-    "digiXros": "[DigiXros\u00a0-3] [Agunimon] x [BurningGreymon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Agunimon] \u00d7 [BurningGreymon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -74547,7 +74547,7 @@
     "cardNumber": "BT17-017",
     "cardType": "Digimon",
     "color": "Red/Purple",
-    "digiXros": "[DigiXros\u00a0-3] [Agunimon] x [BurningGreymon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Agunimon] \u00d7 [BurningGreymon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -74608,7 +74608,7 @@
     "cardNumber": "BT17-017",
     "cardType": "Digimon",
     "color": "Red/Purple",
-    "digiXros": "[DigiXros\u00a0-3] [Agunimon] x [BurningGreymon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Agunimon] \u00d7 [BurningGreymon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -75609,7 +75609,7 @@
     "cardNumber": "BT17-028",
     "cardType": "Digimon",
     "color": "Blue/Yellow",
-    "digiXros": "[DigiXros\u00a0-3] [Lobomon] x [KendoGarurumon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Lobomon] \u00d7 [KendoGarurumon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -75670,7 +75670,7 @@
     "cardNumber": "BT17-028",
     "cardType": "Digimon",
     "color": "Blue/Yellow",
-    "digiXros": "[DigiXros\u00a0-3] [Lobomon] x [KendoGarurumon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Lobomon] \u00d7 [KendoGarurumon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -75731,7 +75731,7 @@
     "cardNumber": "BT17-028",
     "cardType": "Digimon",
     "color": "Blue/Yellow",
-    "digiXros": "[DigiXros\u00a0-3] [Lobomon] x [KendoGarurumon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Lobomon] \u00d7 [KendoGarurumon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -82840,7 +82840,7 @@
     "cardNumber": "BT18-017",
     "cardType": "Digimon",
     "color": "Red",
-    "digiXros": "[DigiXros\u00a0-2] [Grumblemon] x [Gigasmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Grumblemon] \u00d7 [Gigasmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -82896,7 +82896,7 @@
     "cardNumber": "BT18-017",
     "cardType": "Digimon",
     "color": "Red",
-    "digiXros": "[DigiXros\u00a0-2] [Grumblemon] x [Gigasmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Grumblemon] \u00d7 [Gigasmon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -83084,7 +83084,7 @@
     "cardNumber": "BT18-019",
     "cardType": "Digimon",
     "color": "Red/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Kimeramon] x [Machinedramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kimeramon] \u00d7 [Machinedramon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -83145,7 +83145,7 @@
     "cardNumber": "BT18-019",
     "cardType": "Digimon",
     "color": "Red/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Kimeramon] x [Machinedramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kimeramon] \u00d7 [Machinedramon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -83907,7 +83907,7 @@
     "cardNumber": "BT18-028",
     "cardType": "Digimon",
     "color": "Blue/Red",
-    "digiXros": "[DigiXros\u00a0-2] [Kumamon] x [Korikakumon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kumamon] \u00d7 [Korikakumon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -83968,7 +83968,7 @@
     "cardNumber": "BT18-028",
     "cardType": "Digimon",
     "color": "Blue/Red",
-    "digiXros": "[DigiXros\u00a0-2] [Kumamon] x [Korikakumon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kumamon] \u00d7 [Korikakumon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -84029,7 +84029,7 @@
     "cardNumber": "BT18-029",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [Lanamon] x [Calmaramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Lanamon] \u00d7 [Calmaramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -84085,7 +84085,7 @@
     "cardNumber": "BT18-029",
     "cardType": "Digimon",
     "color": "Blue",
-    "digiXros": "[DigiXros\u00a0-2] [Lanamon] x [Calmaramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Lanamon] \u00d7 [Calmaramon] ",
     "digivolveCondition": [
       {
         "color": "Blue",
@@ -85932,7 +85932,7 @@
     "cardNumber": "BT18-054",
     "cardType": "Digimon",
     "color": "Green/Red",
-    "digiXros": "[DigiXros\u00a0-2] [Kazemon] x [Zephyrmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kazemon] \u00d7 [Zephyrmon] ",
     "digivolveCondition": [
       {
         "color": "Green",
@@ -85993,7 +85993,7 @@
     "cardNumber": "BT18-054",
     "cardType": "Digimon",
     "color": "Green/Red",
-    "digiXros": "[DigiXros\u00a0-2] [Kazemon] x [Zephyrmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Kazemon] \u00d7 [Zephyrmon] ",
     "digivolveCondition": [
       {
         "color": "Green",
@@ -86054,7 +86054,7 @@
     "cardNumber": "BT18-055",
     "cardType": "Digimon",
     "color": "Green",
-    "digiXros": "[DigiXros\u00a0-2] [Arbormon] x [Petaldramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Arbormon] \u00d7 [Petaldramon] ",
     "digivolveCondition": [
       {
         "color": "Green",
@@ -86110,7 +86110,7 @@
     "cardNumber": "BT18-055",
     "cardType": "Digimon",
     "color": "Green",
-    "digiXros": "[DigiXros\u00a0-2] [Arbormon] x [Petaldramon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Arbormon] \u00d7 [Petaldramon] ",
     "digivolveCondition": [
       {
         "color": "Green",
@@ -87546,7 +87546,7 @@
     "cardNumber": "BT18-072",
     "cardType": "Digimon",
     "color": "Black/Yellow",
-    "digiXros": "[DigiXros\u00a0-2] [Beetlemon] x [MetalKabuterimon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Beetlemon] \u00d7 [MetalKabuterimon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -87607,7 +87607,7 @@
     "cardNumber": "BT18-072",
     "cardType": "Digimon",
     "color": "Black/Yellow",
-    "digiXros": "[DigiXros\u00a0-2] [Beetlemon] x [MetalKabuterimon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Beetlemon] \u00d7 [MetalKabuterimon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -87729,7 +87729,7 @@
     "cardNumber": "BT18-074",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [Mercurymon] x [Sephirothmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Mercurymon] \u00d7 [Sephirothmon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -87785,7 +87785,7 @@
     "cardNumber": "BT18-074",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [Mercurymon] x [Sephirothmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Mercurymon] \u00d7 [Sephirothmon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -90810,7 +90810,7 @@
     "cardNumber": "BT19-010",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] x [Starmons] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] ",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
@@ -91089,7 +91089,7 @@
     "cardNumber": "BT19-013",
     "cardType": "Digimon",
     "color": "Red/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] x [Ballistamon] x [Dorulumon] x [Starmons] x [Sparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Shoutmon] \u00d7 [Ballistamon] \u00d7 [Dorulumon] \u00d7 [Starmons] \u00d7 [Sparrowmon] ",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
@@ -91139,7 +91139,7 @@
     "cardNumber": "BT19-014",
     "cardType": "Digimon",
     "color": "Red/Yellow/Black",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [AtlurBallistamon] x [JaegerDorulumon] x [RaptorSparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [AtlurBallistamon] \u00d7 [JaegerDorulumon] \u00d7 [RaptorSparrowmon] ",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
@@ -91189,7 +91189,7 @@
     "cardNumber": "BT19-014",
     "cardType": "Digimon",
     "color": "Red/Yellow/Black",
-    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] x [ZeigGreymon] x [AtlurBallistamon] x [JaegerDorulumon] x [RaptorSparrowmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [OmniShoutmon] \u00d7 [ZeigGreymon] \u00d7 [AtlurBallistamon] \u00d7 [JaegerDorulumon] \u00d7 [RaptorSparrowmon] ",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
@@ -94427,7 +94427,7 @@
     "cardNumber": "BT19-063",
     "cardType": "Digimon",
     "color": "Black/Purple",
-    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -102849,7 +102849,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cDigisorption -3\uff1e \n[Your Turn] For each of your other suspended Digimon, this Digimon gains \uff1cSecurity A. +1\uff1e ",
+    "effect": "\uff1cDigisorption -3\uff1e\n[Your Turn] For each of your other suspended Digimon, this Digimon gains \uff1cSecurity A. +1\uff1e ",
     "form": "Mega",
     "id": "BT2-050",
     "illustrator": "Kenji Watanabe",
@@ -103302,7 +103302,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Attacking] Lose 2 memory.",
+    "effect": "\uff1cBlocker\uff1e\n[When Attacking] Lose 2 memory.",
     "form": "Rookie",
     "id": "BT2-054",
     "illustrator": "koki",
@@ -103758,7 +103758,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[Your Turn] This Digimon can't attack.",
+    "effect": "\uff1cBlocker\uff1e\n[Your Turn] This Digimon can't attack.",
     "form": "Champion",
     "id": "BT2-058",
     "illustrator": "kaz",
@@ -103815,7 +103815,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[Your Turn] This Digimon can't attack.",
+    "effect": "\uff1cBlocker\uff1e\n[Your Turn] This Digimon can't attack.",
     "form": "Champion",
     "id": "BT2-058_P1",
     "illustrator": "Tomotake Kinoshita",
@@ -104377,7 +104377,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n\uff1cReboot\uff1e ",
+    "effect": "\uff1cBlocker\uff1e \uff1cReboot\uff1e ",
     "form": "Mega",
     "id": "BT2-065",
     "illustrator": "Tonamikanji",
@@ -104433,7 +104433,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n\uff1cReboot\uff1e ",
+    "effect": "\uff1cBlocker\uff1e \uff1cReboot\uff1e ",
     "form": "Mega",
     "id": "BT2-065_P1",
     "illustrator": "As'Maria",
@@ -104489,7 +104489,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
+    "effect": "\uff1cBlocker\uff1e\n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
     "form": "Mega",
     "id": "BT2-066",
     "illustrator": "As'Maria",
@@ -104545,7 +104545,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
+    "effect": "\uff1cBlocker\uff1e\n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
     "form": "Mega",
     "id": "BT2-066_P1",
     "illustrator": "As'Maria",
@@ -104601,7 +104601,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
+    "effect": "\uff1cBlocker\uff1e\n[On Play] \uff1cDe-Digivolve 2\uff1e 2 of your opponent's Digimon. ",
     "form": "Mega",
     "id": "BT2-066_P2",
     "illustrator": "toriyufu",
@@ -105290,7 +105290,7 @@
     "dnaDigivolve": "-",
     "dp": "4000",
     "dualEffect": "-",
-    "effect": "[All Turns] If you have a yellow Digimon in play, this Digimon gains \uff1cRetaliation\uff1e \n[On Deletion] \uff1cDraw 1\uff1e ",
+    "effect": "[All Turns] If you have a yellow Digimon in play, this Digimon gains \uff1cRetaliation\uff1e\n[On Deletion] \uff1cDraw 1\uff1e ",
     "form": "Champion",
     "id": "BT2-071",
     "illustrator": "Takase",
@@ -105347,7 +105347,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Attacking] Lose 2 memory.",
+    "effect": "\uff1cBlocker\uff1e\n[When Attacking] Lose 2 memory.",
     "form": "Champion",
     "id": "BT2-072",
     "illustrator": "koki",
@@ -105404,7 +105404,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Attacking] Lose 2 memory.",
+    "effect": "\uff1cBlocker\uff1e\n[When Attacking] Lose 2 memory.",
     "form": "Champion",
     "id": "BT2-072_P2",
     "illustrator": "Hisashi Fujiwara",
@@ -105800,7 +105800,7 @@
         "level": "4"
       }
     ],
-    "digivolveEffect": "[On Deletion] \uff1cDraw 2\uff1e\n Then trash 1 card from your hand.",
+    "digivolveEffect": "[On Deletion] \uff1cDraw 2\uff1e Then trash 1 card from your hand.",
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
@@ -106086,7 +106086,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n[Opponent's Turn] When one of your opponent's Digimon becomes suspended, gain 1 memory.",
+    "effect": "\uff1cSecurity A. +1\uff1e\n[Opponent's Turn] When one of your opponent's Digimon becomes suspended, gain 1 memory.",
     "form": "Mega",
     "id": "BT2-079",
     "illustrator": "Hisashi Fujiwara",
@@ -106142,7 +106142,7 @@
     "dnaDigivolve": "-",
     "dp": "10000",
     "dualEffect": "-",
-    "effect": "\uff1cRetaliation\uff1e \n[On Play] You may play up to 2 level 4 or lower purple Digimon cards from your trash without paying their memory costs. Any [On Play] effects on Digimon played with this effect don't activate.",
+    "effect": "\uff1cRetaliation\uff1e\n[On Play] You may play up to 2 level 4 or lower purple Digimon cards from your trash without paying their memory costs. Any [On Play] effects on Digimon played with this effect don't activate.",
     "form": "Mega",
     "id": "BT2-080",
     "illustrator": "Naochika Morishita",
@@ -106198,7 +106198,7 @@
     "dnaDigivolve": "-",
     "dp": "10000",
     "dualEffect": "-",
-    "effect": "\uff1cRetaliation\uff1e \n[On Play] You may play up to 2 level 4 or lower purple Digimon cards from your trash without paying their memory costs. Any [On Play] effects on Digimon played with this effect don't activate.",
+    "effect": "\uff1cRetaliation\uff1e\n[On Play] You may play up to 2 level 4 or lower purple Digimon cards from your trash without paying their memory costs. Any [On Play] effects on Digimon played with this effect don't activate.",
     "form": "Mega",
     "id": "BT2-080_P1",
     "illustrator": "As'Maria",
@@ -106952,7 +106952,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Your Turn] All of your Digimon with [Tyrannomon]\u00a0in their name gain \uff1cPiercing\uff1e \n[Your Turn] When one of your Digimon would digivolve into a Digimon card in your hand with [Tyrannomon]\u00a0in its name, you may suspend this Tamer to reduce the memory cost of the digivolution by 1.",
+    "effect": "[Your Turn] All of your Digimon with [Tyrannomon]\u00a0in their name gain \uff1cPiercing\uff1e\n[Your Turn] When one of your Digimon would digivolve into a Digimon card in your hand with [Tyrannomon]\u00a0in its name, you may suspend this Tamer to reduce the memory cost of the digivolution by 1.",
     "form": "-",
     "id": "BT2-088",
     "illustrator": "No Illustrator",
@@ -107987,7 +107987,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] Unsuspend 1 of your Digimon with \uff1cBlocker\uff1e\n",
+    "securityEffect": "[Security] Unsuspend 1 of your Digimon with \uff1cBlocker\uff1e",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -108011,7 +108011,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Main] Unsuspend 1 of your Digimon with \uff1cBlocker\uff1e\n",
+    "effect": "[Main] Unsuspend 1 of your Digimon with \uff1cBlocker\uff1e",
     "form": "-",
     "id": "BT2-104",
     "illustrator": "funbolt",
@@ -113191,7 +113191,7 @@
     "cardNumber": "BT20-058",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [Raijinmon] x [Fujinmon] x [Suijinmon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Raijinmon] \u00d7 [Fujinmon] \u00d7 [Suijinmon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -118983,7 +118983,7 @@
     "cardNumber": "BT21-027",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-3] [OmniShoutmon] x [ZeigGreymon] ",
+    "digiXros": "[DigiXros\u00a0-3] [OmniShoutmon] \u00d7 [ZeigGreymon] ",
     "digivolveCondition": [],
     "digivolveEffect": "-",
     "dnaDigivolve": "-",
@@ -145955,7 +145955,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [Titamon] x [SkullBaluchimon] ",
+    "assembly": "[Assembly\u00a0-6] [Titamon] \u00d7 [SkullBaluchimon] ",
     "attribute": "Virus",
     "block": [
       "05"
@@ -146016,7 +146016,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [Titamon] x [SkullBaluchimon] ",
+    "assembly": "[Assembly\u00a0-6] [Titamon] \u00d7 [SkullBaluchimon] ",
     "attribute": "Virus",
     "block": [
       "05"
@@ -164038,7 +164038,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -164099,7 +164099,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -164389,7 +164389,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Red w/[Gemmon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Red w/[Gemmon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -164445,7 +164445,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Red w/[Gemmon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Red w/[Gemmon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -165371,7 +165371,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Ice-Snow]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Ice-Snow]\u00a0trait",
     "attribute": "Virus",
     "block": [
       "06"
@@ -165427,7 +165427,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Ice-Snow]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Ice-Snow]\u00a0trait",
     "attribute": "Virus",
     "block": [
       "06"
@@ -166164,7 +166164,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chessmon]\u00a0in its name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chessmon]\u00a0in its name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -166866,7 +166866,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Glowing Dawn]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Glowing Dawn]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -166927,7 +166927,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Glowing Dawn]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Glowing Dawn]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -166988,7 +166988,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Glowing Dawn]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Glowing Dawn]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -168229,7 +168229,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chessmon]\u00a0in its name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chessmon]\u00a0in its name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -206521,7 +206521,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e \n[On Play] \uff1cDraw 1\uff1e ",
+    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e\n[On Play] \uff1cDraw 1\uff1e ",
     "form": "Rookie",
     "id": "BT6-082",
     "illustrator": "Nakano Haito",
@@ -206571,7 +206571,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e \n[On Play] \uff1cDraw 1\uff1e ",
+    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e\n[On Play] \uff1cDraw 1\uff1e ",
     "form": "Rookie",
     "id": "BT6-082_P1",
     "illustrator": "Tonamikanji",
@@ -206621,7 +206621,7 @@
     "dnaDigivolve": "-",
     "dp": "3000",
     "dualEffect": "-",
-    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e \n[On Play] \uff1cDraw 1\uff1e ",
+    "effect": "[All Turns] While you have a Digimon with [Huckmon]\u00a0in its name or [Royal Knight]\u00a0trait in play, all of your Digimon with [Sistermon]\u00a0in their name gain \uff1cBlocker\uff1e\n[On Play] \uff1cDraw 1\uff1e ",
     "form": "Rookie",
     "id": "BT6-082_P2",
     "illustrator": "Tonamikanji",
@@ -207122,7 +207122,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Your Turn] When one of your Digimon with [Agumon] or [Greymon]\u00a0in its name (other than [DoruGreymon], [BurningGreymon] or [DexDoruGreymon]) moves from the breeding area to the battle area, gain 1 memory and \uff1cDraw 1\uff1e \n[Main] (Once Per Turn) You can digivolve your [Agumon] into 1 [Agumon - Bond of Bravery] in your hand for its digivolution cost, ignoring its level. If you do, trash the top 2 cards of your security stack. Then, if you have 1 or more security cards, delete that Digimon at the end of the turn.",
+    "effect": "[Your Turn] When one of your Digimon with [Agumon] or [Greymon]\u00a0in its name (other than [DoruGreymon], [BurningGreymon] or [DexDoruGreymon]) moves from the breeding area to the battle area, gain 1 memory and \uff1cDraw 1\uff1e\n[Main] (Once Per Turn) You can digivolve your [Agumon] into 1 [Agumon - Bond of Bravery] in your hand for its digivolution cost, ignoring its level. If you do, trash the top 2 cards of your security stack. Then, if you have 1 or more security cards, delete that Digimon at the end of the turn.",
     "form": "-",
     "id": "BT6-087",
     "illustrator": "No Illustrator",
@@ -207173,7 +207173,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "[Your Turn] When one of your Digimon with [Gabumon] or [Garurumon]\u00a0in its name (other than [KendoGarurumon]) moves from the breeding area to the battle area, gain 1 memory and \uff1cDraw 1\uff1e \n[Main] (Once Per Turn) You can digivolve your [Gabumon] into 1 [Gabumon - Bond of Friendship] in your hand for its digivolution cost, ignoring its level. If you do, trash the top 2 cards of your security stack. Then, if you have 1 or more security cards, delete that Digimon at the end of the turn.",
+    "effect": "[Your Turn] When one of your Digimon with [Gabumon] or [Garurumon]\u00a0in its name (other than [KendoGarurumon]) moves from the breeding area to the battle area, gain 1 memory and \uff1cDraw 1\uff1e\n[Main] (Once Per Turn) You can digivolve your [Gabumon] into 1 [Gabumon - Bond of Friendship] in your hand for its digivolution cost, ignoring its level. If you do, trash the top 2 cards of your security stack. Then, if you have 1 or more security cards, delete that Digimon at the end of the turn.",
     "form": "-",
     "id": "BT6-088",
     "illustrator": "No Illustrator",
@@ -208223,7 +208223,7 @@
     "dnaDigivolve": "-",
     "dp": "-",
     "dualEffect": "-",
-    "effect": "When you trash this card in your hand using one of your effects, \uff1cDraw 1\uff1e \n[Main] You may play 1 purple level 4 or lower Digimon card from your trash without paying its memory cost.",
+    "effect": "When you trash this card in your hand using one of your effects, \uff1cDraw 1\uff1e\n[Main] You may play 1 purple level 4 or lower Digimon card from your trash without paying its memory cost.",
     "form": "-",
     "id": "BT6-108",
     "illustrator": "KISUKE",
@@ -209897,7 +209897,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] \uff1cBlitz\uff1e \n[Your Turn] (Once Per Turn) When this Digimon is blocked, unsuspend it, and gain 1 memory for each digivolution card this Digimon has with the [Hybrid]\u00a0trait.",
+    "effect": "[When Digivolving] \uff1cBlitz\uff1e\n[Your Turn] (Once Per Turn) When this Digimon is blocked, unsuspend it, and gain 1 memory for each digivolution card this Digimon has with the [Hybrid]\u00a0trait.",
     "form": "Hybrid",
     "id": "BT7-016",
     "illustrator": "Tonamikanji",
@@ -209953,7 +209953,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] \uff1cBlitz\uff1e \n[Your Turn] (Once Per Turn) When this Digimon is blocked, unsuspend it, and gain 1 memory for each digivolution card this Digimon has with the [Hybrid]\u00a0trait.",
+    "effect": "[When Digivolving] \uff1cBlitz\uff1e\n[Your Turn] (Once Per Turn) When this Digimon is blocked, unsuspend it, and gain 1 memory for each digivolution card this Digimon has with the [Hybrid]\u00a0trait.",
     "form": "Hybrid",
     "id": "BT7-016_P1",
     "illustrator": "sasasi",
@@ -210701,7 +210701,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] For each Digimon your opponent has with no digivolution cards, \uff1cDraw 1\uff1e \n[Opponent's Turn] While a card with the [Hybrid]\u00a0trait is in this Digimon's digivolution cards, none of your opponent's level 3 Digimon can attack.",
+    "effect": "[When Digivolving] For each Digimon your opponent has with no digivolution cards, \uff1cDraw 1\uff1e\n[Opponent's Turn] While a card with the [Hybrid]\u00a0trait is in this Digimon's digivolution cards, none of your opponent's level 3 Digimon can attack.",
     "form": "Hybrid",
     "id": "BT7-024",
     "illustrator": "TANIMESO",
@@ -211149,7 +211149,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] For each card with the [Hybrid]\u00a0trait in this Digimon's digivolution cards, trash 1 digivolution card from the bottom of each of your opponent's Digimon. Then, for each Digimon your opponent has with no digivolution cards, \uff1cDraw 2\uff1e \n[On Deletion] You may play 1 blue level 4 or lower Digimon card with the [Hybrid]\u00a0trait from your hand without paying its memory cost.",
+    "effect": "[When Digivolving] For each card with the [Hybrid]\u00a0trait in this Digimon's digivolution cards, trash 1 digivolution card from the bottom of each of your opponent's Digimon. Then, for each Digimon your opponent has with no digivolution cards, \uff1cDraw 2\uff1e\n[On Deletion] You may play 1 blue level 4 or lower Digimon card with the [Hybrid]\u00a0trait from your hand without paying its memory cost.",
     "form": "Mega",
     "id": "BT7-030",
     "illustrator": "TANIMESO",
@@ -247171,7 +247171,7 @@
     "cardNumber": "EX10-031",
     "cardType": "Digimon",
     "color": "Black/Purple",
-    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -247232,7 +247232,7 @@
     "cardNumber": "EX10-031",
     "cardType": "Digimon",
     "color": "Black/Purple",
-    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -247293,7 +247293,7 @@
     "cardNumber": "EX10-031",
     "cardType": "Digimon",
     "color": "Black/Purple",
-    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-1] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -248665,7 +248665,7 @@
     "cardNumber": "EX10-045",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Damemon] x [ChuuChuumon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Damemon] \u00d7 [ChuuChuumon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -248726,7 +248726,7 @@
     "cardNumber": "EX10-045",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-2] [Damemon] x [ChuuChuumon] ",
+    "digiXros": "[DigiXros\u00a0-2] [Damemon] \u00d7 [ChuuChuumon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -249950,7 +249950,7 @@
     "cardNumber": "EX10-059",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [Bagramon] x [DarkKnightmon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Bagramon] \u00d7 [DarkKnightmon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -250011,7 +250011,7 @@
     "cardNumber": "EX10-059",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [Bagramon] x [DarkKnightmon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Bagramon] \u00d7 [DarkKnightmon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -250072,7 +250072,7 @@
     "cardNumber": "EX10-059",
     "cardType": "Digimon",
     "color": "Purple/Black",
-    "digiXros": "[DigiXros\u00a0-3] [Bagramon] x [DarkKnightmon] ",
+    "digiXros": "[DigiXros\u00a0-3] [Bagramon] \u00d7 [DarkKnightmon] ",
     "digivolveCondition": [
       {
         "color": "Purple",
@@ -261917,7 +261917,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Agumon]/[Greymon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Agumon]/[Greymon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -261978,7 +261978,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Agumon]/[Greymon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Agumon]/[Greymon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -264063,7 +264063,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gabumon]/[Garurumon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Gabumon]/[Garurumon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -264124,7 +264124,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gabumon]/[Garurumon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Gabumon]/[Garurumon]\u00a0in name or w/[ME]/[VB]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -270307,7 +270307,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Huckmon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Huckmon]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -270363,7 +270363,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Huckmon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Huckmon]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -270419,7 +270419,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Huckmon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Huckmon]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -270475,7 +270475,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -270531,7 +270531,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -270587,7 +270587,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -270643,7 +270643,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Guilmon]/[Growlmon]\u00a0in name",
     "attribute": "Virus",
     "block": [
       "06"
@@ -270699,7 +270699,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] \u00d7 [MetalGarurumon] \u00d7 [Agumon] \u00d7 [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -270760,7 +270760,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] \u00d7 [MetalGarurumon] \u00d7 [Agumon] \u00d7 [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -270821,7 +270821,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] \u00d7 [MetalGarurumon] \u00d7 [Agumon] \u00d7 [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -270882,7 +270882,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-7] [WarGreymon] x [MetalGarurumon] x [Agumon] x [Gabumon] ",
+    "assembly": "[Assembly\u00a0-7] [WarGreymon] \u00d7 [MetalGarurumon] \u00d7 [Agumon] \u00d7 [Gabumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -271767,7 +271767,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -271823,7 +271823,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -271879,7 +271879,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Veemon]/[Veedramon]\u00a0in name",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -271935,7 +271935,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Dracomon]/[Examon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Dracomon]/[Examon]\u00a0in text",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -273171,7 +273171,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -273227,7 +273227,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -273283,7 +273283,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Yellow w/[Holy Beast]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -273339,7 +273339,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Witchelny]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Witchelny]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -273400,7 +273400,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Witchelny]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Witchelny]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -273461,7 +273461,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Witchelny]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Witchelny]\u00a0in text",
     "attribute": "Data",
     "block": [
       "06"
@@ -274046,7 +274046,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -274102,7 +274102,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -274158,7 +274158,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Green w/[Mammal]/[Beast]/[Beastkin]\u00a0trait",
     "attribute": "Data",
     "block": [
       "06"
@@ -274214,7 +274214,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Dracomon]/[Examon]\u00a0in text",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Dracomon]/[Examon]\u00a0in text",
     "attribute": "Virus",
     "block": [
       "06"
@@ -275979,7 +275979,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276040,7 +276040,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276101,7 +276101,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276162,7 +276162,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Chronicle]\u00a0trait",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Chronicle]\u00a0trait",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276391,7 +276391,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Black w/\uff1cBlocker\uff1e",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Black w/\uff1cBlocker\uff1e",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276447,7 +276447,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Black w/\uff1cBlocker\uff1e",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Black w/\uff1cBlocker\uff1e",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -276503,7 +276503,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all Black w/\uff1cBlocker\uff1e",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all Black w/\uff1cBlocker\uff1e",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -279469,7 +279469,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-5] Lv.5 x Lv.4 x Lv.3, all w/[Renamon]/[Kyubimon]/[Taomon]\u00a0in name",
+    "assembly": "[Assembly\u00a0-5] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Renamon]/[Kyubimon]/[Taomon]\u00a0in name",
     "attribute": "Data",
     "block": [
       "06"
@@ -282332,7 +282332,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] [ShineGreymon] x [RizeGreymon] x [GeoGreymon] x [Agumon] ",
+    "assembly": "[Assembly\u00a0-6] [ShineGreymon] \u00d7 [RizeGreymon] \u00d7 [GeoGreymon] \u00d7 [Agumon] ",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -298484,7 +298484,7 @@
     "cardNumber": "EX4-047",
     "cardType": "Digimon",
     "color": "Black",
-    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] x [DeadlyAxemon] ",
+    "digiXros": "[DigiXros\u00a0-2] [SkullKnightmon] \u00d7 [DeadlyAxemon] ",
     "digivolveCondition": [
       {
         "color": "Black",
@@ -306893,7 +306893,7 @@
     "dnaDigivolve": "[DNA Digivolve] [Apollomon] + [Dianamon]\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cBlocker\uff1e \n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
+    "effect": "\uff1cSecurity A. +1\uff1e \uff1cBlocker\uff1e\n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
     "form": "Mega",
     "id": "EX5-073",
     "illustrator": "Nakano Haito",
@@ -306954,7 +306954,7 @@
     "dnaDigivolve": "[DNA Digivolve] [Apollomon] + [Dianamon]\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cBlocker\uff1e \n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
+    "effect": "\uff1cSecurity A. +1\uff1e \uff1cBlocker\uff1e\n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
     "form": "Mega",
     "id": "EX5-073_P1",
     "illustrator": "Tonamikanji",
@@ -307015,7 +307015,7 @@
     "dnaDigivolve": "[DNA Digivolve] [Apollomon] + [Dianamon]\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cBlocker\uff1e \n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
+    "effect": "\uff1cSecurity A. +1\uff1e \uff1cBlocker\uff1e\n[When Digivolving] [When Attacking] If DNA digivolving, trash any 8 digivolution cards from your opponent's Digimon. Then, delete 1 of their Digimon with as many or fewer digivolution cards as this Digimon.\n[All Turns] When this Digimon would leave the battle area by an opponent's effect, by trashing 2 same-level cards in this Digimon's digivolution cards, prevent it from leaving.",
     "form": "Mega",
     "id": "EX5-073_P2",
     "illustrator": "Nakano Haito",
@@ -307795,7 +307795,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "{Hand} [Main] By paying 2 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 5 or has the [Legend-Arms]\u00a0trait, that Digimon gains \uff1cSecurity A. +1\uff1e for the turn. \n[Your Turn] (Once Per Turn) When an effect places a digivolution card under this Digimon, this Digimon gains \uff1cRaid\uff1e and \uff1cPiercing\uff1e for the turn. ",
+    "effect": "{Hand} [Main] By paying 2 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 5 or has the [Legend-Arms]\u00a0trait, that Digimon gains \uff1cSecurity A. +1\uff1e for the turn.\n[Your Turn] (Once Per Turn) When an effect places a digivolution card under this Digimon, this Digimon gains \uff1cRaid\uff1e and \uff1cPiercing\uff1e for the turn. ",
     "form": "Ultimate",
     "id": "EX6-009",
     "illustrator": "GOSSAN",
@@ -307847,11 +307847,11 @@
         "level": "5"
       }
     ],
-    "digivolveEffect": "\uff1cPiercing\uff1e \n[Your Turn] While this Digimon is [RagnaLoardmon], the [Security] effects on cards checked by this Digimon don't activate.",
+    "digivolveEffect": "\uff1cPiercing\uff1e\n[Your Turn] While this Digimon is [RagnaLoardmon], the [Security] effects on cards checked by this Digimon don't activate.",
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Main] By paying 3 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 6 or has the [Legend-Arms]\u00a0trait, delete 1 of your opponent's Digimon with as much or less DP as that Digimon.\n\uff1cRaid\uff1e \n\uff1cPiercing\uff1e \n[When Digivolving] 1 of your Digimon may attack.",
+    "effect": "{Hand} [Main] By paying 3 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 6 or has the [Legend-Arms]\u00a0trait, delete 1 of your opponent's Digimon with as much or less DP as that Digimon.\n\uff1cRaid\uff1e \uff1cPiercing\uff1e\n[When Digivolving] 1 of your Digimon may attack.",
     "form": "Mega",
     "id": "EX6-010",
     "illustrator": "toriyufu",
@@ -307912,7 +307912,7 @@
     "dnaDigivolve": "[DNA Digivolve] Red Lv.6 + Black Lv.6\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \n\uff1cRaid\uff1e \n\uff1cReboot\uff1e \n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \uff1cRaid\uff1e \uff1cReboot\uff1e\n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
     "form": "Mega",
     "id": "EX6-011",
     "illustrator": "toriyufu",
@@ -307973,7 +307973,7 @@
     "dnaDigivolve": "[DNA Digivolve] Red Lv.6 + Black Lv.6\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \n\uff1cRaid\uff1e \n\uff1cReboot\uff1e \n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \uff1cRaid\uff1e \uff1cReboot\uff1e\n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
     "form": "Mega",
     "id": "EX6-011_P1",
     "illustrator": "sasasi",
@@ -308034,7 +308034,7 @@
     "dnaDigivolve": "[DNA Digivolve] Red Lv.6 + Black Lv.6\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \n\uff1cRaid\uff1e \n\uff1cReboot\uff1e \n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Durandamon] + [BryweLudramon])\uff1e \uff1cRaid\uff1e \uff1cReboot\uff1e\n[On Play] [When Digivolving] Trash the top card of your opponent's security stack and this Digimon isn't affected by your opponent's effects until the end of their turn. Then, if DNA digivolving, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon and delete 1 of their Digimon.",
     "form": "Mega",
     "id": "EX6-011_P2",
     "illustrator": "Nakano Haito",
@@ -308202,7 +308202,7 @@
     "dnaDigivolve": "-",
     "dp": "4000",
     "dualEffect": "-",
-    "effect": "[On Play] \uff1cDraw 1\uff1e\n If played from digivolution cards, gain 1 memory.",
+    "effect": "[On Play] \uff1cDraw 1\uff1e If played from digivolution cards, gain 1 memory.",
     "form": "Champion",
     "id": "EX6-013",
     "illustrator": "koki",
@@ -308877,7 +308877,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cBarrier\uff1e \n[On Play] [When Digivolving] If you have a [Mirei Mikagura], 1 of your opponent's Digimon gains \uff1cSecurity A. -2\uff1e until their turn ends. If you don't have a [Mirei Mikagura], you may play 1 [Mirei Mikagura] from your hand without paying the cost.",
+    "effect": "\uff1cBarrier\uff1e\n[On Play] [When Digivolving] If you have a [Mirei Mikagura], 1 of your opponent's Digimon gains \uff1cSecurity A. -2\uff1e until their turn ends. If you don't have a [Mirei Mikagura], you may play 1 [Mirei Mikagura] from your hand without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-022",
     "illustrator": "poroze",
@@ -309106,7 +309106,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Attacking] (Once Per Turn) 1 Digimon may gain \uff1cSecurity A. -1\uff1e until your opponent's turn ends. Then, if DigiXrosing, this Digimon gets +3000 DP and \uff1cBlocker\uff1e until your opponent's turn ends. \n[All Turns] When this Digimon would leave the battle area, return 1 yellow Digimon card from this Digimon's digivolution cards to the hand.",
+    "effect": "[On Play] [When Attacking] (Once Per Turn) 1 Digimon may gain \uff1cSecurity A. -1\uff1e until your opponent's turn ends. Then, if DigiXrosing, this Digimon gets +3000 DP and \uff1cBlocker\uff1e until your opponent's turn ends.\n[All Turns] When this Digimon would leave the battle area, return 1 yellow Digimon card from this Digimon's digivolution cards to the hand.",
     "form": "Ultimate",
     "id": "EX6-026",
     "illustrator": "Ishibashi Yosuke",
@@ -309167,7 +309167,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
     "form": "Mega",
     "id": "EX6-027",
     "illustrator": "poroze",
@@ -309228,7 +309228,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
     "form": "Mega",
     "id": "EX6-027_P1",
     "illustrator": "Tonamikanji",
@@ -309289,7 +309289,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] By trashing the top or bottom card of your security stack, 1 of your opponent's Digimon gets -8000 DP until the end of your opponents turn.\n[All Turns] (Once Per Turn) When a card is removed from your security stack, if it's your turn, this Digimon may gain \uff1cSecurity A. +1\uff1e for the turn and attack. If it's your opponent's turn, \uff1cRecovery +1 (Deck)\uff1e ",
     "form": "Mega",
     "id": "EX6-027_P2",
     "illustrator": "Nakano Haito",
@@ -309350,7 +309350,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
     "form": "Mega",
     "id": "EX6-028",
     "illustrator": "Tomotake Kinoshita",
@@ -309411,7 +309411,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
     "form": "Mega",
     "id": "EX6-028_P1",
     "illustrator": "Teppei Tadokoro",
@@ -309472,7 +309472,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e\n[On Play] [When Digivolving] \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] (Once Per Turn) When a card is added to your security stack, return 1 of your opponent's Digimon with a level as high or lower than the number of cards in your security stack to the hand.",
     "form": "Mega",
     "id": "EX6-028_P2",
     "illustrator": "Nakano Haito",
@@ -309533,7 +309533,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow Lv.5 + Purple Lv.5\u00a0: Cost 0",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e \n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e\n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
     "form": "Mega",
     "id": "EX6-029",
     "illustrator": "Takeuchi Moto",
@@ -309594,7 +309594,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow Lv.5 + Purple Lv.5\u00a0: Cost 0",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e \n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e\n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
     "form": "Mega",
     "id": "EX6-029_P1",
     "illustrator": "tyuga",
@@ -309655,7 +309655,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow Lv.5 + Purple Lv.5\u00a0: Cost 0",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e \n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e\n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
     "form": "Mega",
     "id": "EX6-029_P2",
     "illustrator": "Nakano Haito",
@@ -309716,7 +309716,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow Lv.5 + Purple Lv.5\u00a0: Cost 0",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e \n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
+    "effect": "{Hand} [Counter] \uff1cBlast DNA Digivolve ([Angewomon] + [LadyDevimon])\uff1e\n[On Play] [When Digivolving] You may play 1 level 5 or lower Digimon card with the [Angel], [Archangel] or [Fallen Angel]\u00a0trait from your hand or trash without paying the cost. Then, if DNA digivolving, place 1 other Digimon at the bottom of its owner's security stack, and trash cards from the top of your opponent's security stack until it has 4 left.",
     "form": "Mega",
     "id": "EX6-029_P3",
     "illustrator": "Takeuchi Moto",
@@ -310123,7 +310123,7 @@
     "dnaDigivolve": "-",
     "dp": "8000",
     "dualEffect": "-",
-    "effect": "\uff1cAlliance\uff1e \n[When Digivolving] You may play 1 level 3 green or yellow Digimon card from your hand without paying the cost.",
+    "effect": "\uff1cAlliance\uff1e\n[When Digivolving] You may play 1 level 3 green or yellow Digimon card from your hand without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-034",
     "illustrator": "Sanosuke Sakuma",
@@ -310184,7 +310184,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n\uff1cAlliance\uff1e \n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \uff1cAlliance\uff1e\n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
     "form": "Mega",
     "id": "EX6-035",
     "illustrator": "koki",
@@ -310211,7 +310211,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3\n[Digivolve] Purple [Cherubimon]: Cost 1 ",
+    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3[Digivolve] Purple [Cherubimon]: Cost 1 ",
     "type": "Cherub/Three Great Angels",
     "version": "Normal"
   },
@@ -310245,7 +310245,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n\uff1cAlliance\uff1e \n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \uff1cAlliance\uff1e\n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
     "form": "Mega",
     "id": "EX6-035_P1",
     "illustrator": "YAMURETSU",
@@ -310272,7 +310272,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3\n[Digivolve] Purple [Cherubimon]: Cost 1 ",
+    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3[Digivolve] Purple [Cherubimon]: Cost 1 ",
     "type": "Cherub/Three Great Angels",
     "version": "Alternative Art "
   },
@@ -310306,7 +310306,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n\uff1cAlliance\uff1e \n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \uff1cAlliance\uff1e\n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
     "form": "Mega",
     "id": "EX6-035_P2",
     "illustrator": "Nakano Haito",
@@ -310333,7 +310333,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3\n[Digivolve] Purple [Cherubimon]: Cost 1 ",
+    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3[Digivolve] Purple [Cherubimon]: Cost 1 ",
     "type": "Cherub/Three Great Angels",
     "version": "Special Rare (Textured)\u00a0"
   },
@@ -310367,7 +310367,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \n\uff1cAlliance\uff1e \n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
+    "effect": "{Hand} [Counter] \uff1cBlast Digivolve\uff1e \uff1cAlliance\uff1e\n[On Play] [When Digivolving] You may play 1 level 4 or lower green or yellow Digimon card from your hand without paying the cost. Then, 1 of your opponent's Digimon gets -4000 DP for each of your other Digimon until the end of their turn.",
     "form": "Mega",
     "id": "EX6-035_P3",
     "illustrator": "Nakano Haito",
@@ -310394,7 +310394,7 @@
     },
     "rule": "-",
     "securityEffect": "-",
-    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3\n[Digivolve] Purple [Cherubimon]: Cost 1 ",
+    "specialDigivolve": "[Digivolve] [Antylamon]: Cost 3[Digivolve] Purple [Cherubimon]: Cost 1 ",
     "type": "Cherub/Three Great Angels",
     "version": "Alternative Art (Textured)\u00a0"
   },
@@ -310484,7 +310484,7 @@
     "dnaDigivolve": "-",
     "dp": "1000",
     "dualEffect": "-",
-    "effect": "{Hand} [Main] By paying 1 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 3 or has the [Legend-Arms]\u00a0trait, \uff1cDraw 1\uff1e \n[On Play] By trashing 1 card with the [Legend-Arms]\u00a0trait in your hand, \uff1cDraw 2\uff1e ",
+    "effect": "{Hand} [Main] By paying 1 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 3 or has the [Legend-Arms]\u00a0trait, \uff1cDraw 1\uff1e\n[On Play] By trashing 1 card with the [Legend-Arms]\u00a0trait in your hand, \uff1cDraw 2\uff1e ",
     "form": "Rookie",
     "id": "EX6-037",
     "illustrator": "YAMURETSU",
@@ -310984,11 +310984,11 @@
         "level": "5"
       }
     ],
-    "digivolveEffect": "\uff1cBlocker\uff1e \n[Opponent's Turn] While this Digimon is [RagnaLoardmon], this Digimon can't leave the battle area other than by your effects or by deletion.",
+    "digivolveEffect": "\uff1cBlocker\uff1e\n[Opponent's Turn] While this Digimon is [RagnaLoardmon], this Digimon can't leave the battle area other than by your effects or by deletion.",
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "{Hand} [Main] By paying 3 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 6 or has the [Legend-Arms]\u00a0trait, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon with as much or less DP than that Digimon.\n\uff1cBlocker\uff1e \n\uff1cReboot\uff1e \n[When Digivolving] 1 of your Digimon isn't affected by the effects of your opponent's Digimon, until the end of your opponent's turn.",
+    "effect": "{Hand} [Main] By paying 3 cost and placing this card as the bottom digivolution card of 1 of your Digimon that's level 6 or has the [Legend-Arms]\u00a0trait, \uff1cDe-Digivolve 1\uff1e all of your opponent's Digimon with as much or less DP than that Digimon.\n\uff1cBlocker\uff1e \uff1cReboot\uff1e\n[When Digivolving] 1 of your Digimon isn't affected by the effects of your opponent's Digimon, until the end of your opponent's turn.",
     "form": "Mega",
     "id": "EX6-044",
     "illustrator": "toriyufu",
@@ -311324,7 +311324,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[When Digivolving] [On Deletion] If your opponent has 5 or fewer cards in their hand, gain 1 memory. If they have 7 or more cards in their hand, they trash 1 card in their hand.",
+    "effect": "\uff1cBlocker\uff1e\n[When Digivolving] [On Deletion] If your opponent has 5 or fewer cards in their hand, gain 1 memory. If they have 7 or more cards in their hand, they trash 1 card in their hand.",
     "form": "Ultimate",
     "id": "EX6-050",
     "illustrator": "tessy",
@@ -311436,7 +311436,7 @@
     "dnaDigivolve": "-",
     "dp": "7000",
     "dualEffect": "-",
-    "effect": "\uff1cScapegoat\uff1e \n[When Digivolving] You may play 1 purple level 3 Digimon card from your trash without paying the cost.",
+    "effect": "\uff1cScapegoat\uff1e\n[When Digivolving] You may play 1 purple level 3 Digimon card from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-052",
     "illustrator": "banira",
@@ -311497,7 +311497,7 @@
     "dnaDigivolve": "-",
     "dp": "6000",
     "dualEffect": "-",
-    "effect": "\uff1cRetaliation\uff1e \n[On Play] [When Digivolving] If you have a [Mirei Mikagura], delete 1 of your opponent's level 4 or lower Digimon. If you don't have a [Mirei Mikagura], you may play 1 [Mirei Mikagura] from your trash without paying the cost.",
+    "effect": "\uff1cRetaliation\uff1e\n[On Play] [When Digivolving] If you have a [Mirei Mikagura], delete 1 of your opponent's level 4 or lower Digimon. If you don't have a [Mirei Mikagura], you may play 1 [Mirei Mikagura] from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-053",
     "illustrator": "Kirita",
@@ -311559,7 +311559,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
+    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-054",
     "illustrator": "Minato Sashima",
@@ -311621,7 +311621,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
+    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-054_P1",
     "illustrator": "sasasi",
@@ -311683,7 +311683,7 @@
     "dnaDigivolve": "-",
     "dp": "13000",
     "dualEffect": "-",
-    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e \n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
+    "effect": "[On Play] [When Digivolving] Your opponent may delete 1 of their Digimon or Tamers. If this effect didn't delete, trash the top card of your opponent's security stack and \uff1cRecovery +1 (Deck)\uff1e\n[All Turns] When this Digimon would leave the battle area, by returning 1 [Lucemon] from this Digimon's digivolution cards or from your trash to the bottom of the deck, you may play 1 [Lucemon: Satan Mode] or level 6 Digimon card with the [Seven Great Demon Lords]\u00a0trait from your trash without paying the cost.",
     "form": "Ultimate",
     "id": "EX6-054_P2",
     "illustrator": "Minato Sashima",
@@ -311800,7 +311800,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cRush\uff1e \n[On Play] [When Digivolving] Trash the top 4 cards of your deck. Then, if you have 10 or more cards in your trash, \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon. \n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
+    "effect": "\uff1cRush\uff1e\n[On Play] [When Digivolving] Trash the top 4 cards of your deck. Then, if you have 10 or more cards in your trash, \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
     "form": "Mega",
     "id": "EX6-056",
     "illustrator": "Souichirou Gunjima",
@@ -311861,7 +311861,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cRush\uff1e \n[On Play] [When Digivolving] Trash the top 4 cards of your deck. Then, if you have 10 or more cards in your trash, \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon. \n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
+    "effect": "\uff1cRush\uff1e\n[On Play] [When Digivolving] Trash the top 4 cards of your deck. Then, if you have 10 or more cards in your trash, \uff1cDe-Digivolve 2\uff1e 1 of your opponent's Digimon.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
     "form": "Mega",
     "id": "EX6-056_P1",
     "illustrator": "sasasi",
@@ -312090,7 +312090,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[On Play] [When Digivolving] Delete 1 of your opponent's Digimon with the lowest DP. For each level of the Digimon deleted by this effect, trash the top card of your deck.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
+    "effect": "\uff1cBlocker\uff1e\n[On Play] [When Digivolving] Delete 1 of your opponent's Digimon with the lowest DP. For each level of the Digimon deleted by this effect, trash the top card of your deck.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
     "form": "Mega",
     "id": "EX6-058",
     "illustrator": "hokuyuu",
@@ -312151,7 +312151,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cBlocker\uff1e \n[On Play] [When Digivolving] Delete 1 of your opponent's Digimon with the lowest DP. For each level of the Digimon deleted by this effect, trash the top card of your deck.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
+    "effect": "\uff1cBlocker\uff1e\n[On Play] [When Digivolving] Delete 1 of your opponent's Digimon with the lowest DP. For each level of the Digimon deleted by this effect, trash the top card of your deck.\n[All Turns] When this Digimon would leave the battle area other than in battle, place 1 card with the [Seven Great Demon Lords]\u00a0trait from your trash as the bottom digivolution card of one of your [Gate of Deadly Sins] in your breeding area.",
     "form": "Mega",
     "id": "EX6-058_P1",
     "illustrator": "sasasi",
@@ -312207,7 +312207,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cScapegoat\uff1e \n[On Play] [When Digivolving] Trash 1 card in your opponent's hand without looking.\n[All Turns] (Once Per Turn) When your opponent's hand is trashed from, you may play 1 play cost 10 or lower purple card from your trash without paying the cost. For each card in your opponent's hand, reduce this effect's play cost maximum by 1.",
+    "effect": "\uff1cScapegoat\uff1e\n[On Play] [When Digivolving] Trash 1 card in your opponent's hand without looking.\n[All Turns] (Once Per Turn) When your opponent's hand is trashed from, you may play 1 play cost 10 or lower purple card from your trash without paying the cost. For each card in your opponent's hand, reduce this effect's play cost maximum by 1.",
     "form": "Mega",
     "id": "EX6-059",
     "illustrator": "Hisashi Fujiwara",
@@ -312263,7 +312263,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cScapegoat\uff1e \n[On Play] [When Digivolving] Trash 1 card in your opponent's hand without looking.\n[All Turns] (Once Per Turn) When your opponent's hand is trashed from, you may play 1 play cost 10 or lower purple card from your trash without paying the cost. For each card in your opponent's hand, reduce this effect's play cost maximum by 1.",
+    "effect": "\uff1cScapegoat\uff1e\n[On Play] [When Digivolving] Trash 1 card in your opponent's hand without looking.\n[All Turns] (Once Per Turn) When your opponent's hand is trashed from, you may play 1 play cost 10 or lower purple card from your trash without paying the cost. For each card in your opponent's hand, reduce this effect's play cost maximum by 1.",
     "form": "Mega",
     "id": "EX6-059_P1",
     "illustrator": "sasasi",
@@ -312578,7 +312578,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow/Black Lv.6 + Green/Purple Lv.6\u00a0: Cost 0",
     "dp": "16000",
     "dualEffect": "-",
-    "effect": "\uff1cPartition (Yellow/Black Lv.6 & Green/Purple Lv.6)\uff1e \n[When Digivolving] If DNA digivolving, you may place up to 2 level 6 cards from your trash as this Digimon's bottom digivolution cards. Then, for each level 6 card in this Digimon's digivolution cards, return 1 of your opponent's Digimon to the bottom of the deck.\n[Your Turn] While this Digimon has 4 or more level 6 cards in its digivolution cards, it gains \uff1cSecurity A. +3\uff1e and \uff1cPiercing\uff1e ",
+    "effect": "\uff1cPartition (Yellow/Black Lv.6 & Green/Purple Lv.6)\uff1e\n[When Digivolving] If DNA digivolving, you may place up to 2 level 6 cards from your trash as this Digimon's bottom digivolution cards. Then, for each level 6 card in this Digimon's digivolution cards, return 1 of your opponent's Digimon to the bottom of the deck.\n[Your Turn] While this Digimon has 4 or more level 6 cards in its digivolution cards, it gains \uff1cSecurity A. +3\uff1e and \uff1cPiercing\uff1e ",
     "form": "Mega",
     "id": "EX6-062",
     "illustrator": "Spareribs",
@@ -312649,7 +312649,7 @@
     "dnaDigivolve": "[DNA Digivolve] Yellow/Black Lv.6 + Green/Purple Lv.6\u00a0: Cost 0",
     "dp": "16000",
     "dualEffect": "-",
-    "effect": "\uff1cPartition (Yellow/Black Lv.6 & Green/Purple Lv.6)\uff1e \n[When Digivolving] If DNA digivolving, you may place up to 2 level 6 cards from your trash as this Digimon's bottom digivolution cards. Then, for each level 6 card in this Digimon's digivolution cards, return 1 of your opponent's Digimon to the bottom of the deck.\n[Your Turn] While this Digimon has 4 or more level 6 cards in its digivolution cards, it gains \uff1cSecurity A. +3\uff1e and \uff1cPiercing\uff1e ",
+    "effect": "\uff1cPartition (Yellow/Black Lv.6 & Green/Purple Lv.6)\uff1e\n[When Digivolving] If DNA digivolving, you may place up to 2 level 6 cards from your trash as this Digimon's bottom digivolution cards. Then, for each level 6 card in this Digimon's digivolution cards, return 1 of your opponent's Digimon to the bottom of the deck.\n[Your Turn] While this Digimon has 4 or more level 6 cards in its digivolution cards, it gains \uff1cSecurity A. +3\uff1e and \uff1cPiercing\uff1e ",
     "form": "Mega",
     "id": "EX6-062_P1",
     "illustrator": "Naochika Morishita",
@@ -313025,7 +313025,7 @@
       "korean": "Unrestricted"
     },
     "rule": "-",
-    "securityEffect": "[Security] \uff1cRecovery +1 (Deck)\uff1e\n Then, add this card to the hand.",
+    "securityEffect": "[Security] \uff1cRecovery +1 (Deck)\uff1e Then, add this card to the hand.",
     "specialDigivolve": "-",
     "type": "-",
     "version": "Normal"
@@ -359246,7 +359246,7 @@
     "cardNumber": "P-152",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] x [Dorulumon] ",
+    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] \u00d7 [Dorulumon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -359307,7 +359307,7 @@
     "cardNumber": "P-152",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] x [Dorulumon] ",
+    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] \u00d7 [Dorulumon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -359368,7 +359368,7 @@
     "cardNumber": "P-152",
     "cardType": "Digimon",
     "color": "Red/Yellow",
-    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] x [Dorulumon] ",
+    "digiXros": "[DigiXros\u00a0-1] [Shoutmon] \u00d7 [Dorulumon] ",
     "digivolveCondition": [
       {
         "color": "Red",
@@ -368115,7 +368115,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
     "attribute": "Virus",
     "block": [
       "06"
@@ -368176,7 +368176,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "[Assembly\u00a0-6] Lv.5 x Lv.4 x Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
+    "assembly": "[Assembly\u00a0-6] Lv.5 \u00d7 Lv.4 \u00d7 Lv.3, all w/[Gammamon]\u00a0in text or w/[VB]\u00a0trait",
     "attribute": "Virus",
     "block": [
       "06"
@@ -398405,7 +398405,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n[When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less. If no Digimon was deleted by this effect, this Digimon gets +3000 DP for the turn.",
+    "effect": "\uff1cSecurity A. +1\uff1e\n[When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less. If no Digimon was deleted by this effect, this Digimon gets +3000 DP for the turn.",
     "form": "Mega",
     "id": "ST7-09",
     "illustrator": "sasasi",
@@ -398461,7 +398461,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n[When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less. If no Digimon was deleted by this effect, this Digimon gets +3000 DP for the turn.",
+    "effect": "\uff1cSecurity A. +1\uff1e\n[When Attacking] Delete 1 of your opponent's Digimon with 4000 DP or less. If no Digimon was deleted by this effect, this Digimon gets +3000 DP for the turn.",
     "form": "Mega",
     "id": "ST7-09_P1",
     "illustrator": "Ishibashi Yosuke",
@@ -398517,7 +398517,7 @@
     "dnaDigivolve": "-",
     "dp": "12000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n\uff1cPiercing\uff1e ",
+    "effect": "\uff1cSecurity A. +1\uff1e \uff1cPiercing\uff1e ",
     "form": "Mega",
     "id": "ST7-10",
     "illustrator": "TANIMESO",
@@ -399391,7 +399391,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "[When Digivolving] This Digimon gains \uff1cSecurity A. +1\uff1e for the turn. \n[Your Turn] This Digimon is unblockable.",
+    "effect": "[When Digivolving] This Digimon gains \uff1cSecurity A. +1\uff1e for the turn.\n[Your Turn] This Digimon is unblockable.",
     "form": "Mega",
     "id": "ST8-09",
     "illustrator": "itohiro",
@@ -400809,7 +400809,7 @@
     "dnaDigivolve": "-",
     "dp": "11000",
     "dualEffect": "-",
-    "effect": "\uff1cSecurity A. +1\uff1e \n[When Digivolving] This Digimon gets +4000 DP for the turn.",
+    "effect": "\uff1cSecurity A. +1\uff1e\n[When Digivolving] This Digimon gets +4000 DP for the turn.",
     "form": "Mega",
     "id": "ST9-13",
     "illustrator": "GOSSAN",
