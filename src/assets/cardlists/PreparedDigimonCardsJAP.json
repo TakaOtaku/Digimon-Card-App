@@ -279530,7 +279530,7 @@
   },
   {
     "aceEffect": "-",
-    "assembly": "-",
+    "assembly": "[Assembly\u00a0-6] 5 [Gokuumon]\u00a0text or [SW]\u00a0trait cards w/different names",
     "attribute": "Vaccine",
     "block": [
       "06"
@@ -279540,23 +279540,33 @@
     "cardLv": "Lv.7",
     "cardNumber": "EX14-025",
     "cardType": "Digimon",
-    "color": "Yellow",
+    "color": "Yellow/Green/Black",
     "digiXros": "-",
     "digivolveCondition": [
       {
         "color": "Yellow",
         "cost": "5",
         "level": "6"
+      },
+      {
+        "color": "Green",
+        "cost": "5",
+        "level": "6"
+      },
+      {
+        "color": "Black",
+        "cost": "5",
+        "level": "6"
       }
     ],
     "digivolveEffect": "-",
-    "dnaDigivolve": "-",
+    "dnaDigivolve": "[Digivolve] Lv.6 w/[Shambala]\u00a0trait: Cost 4\n[DNA Digivolve] Yellow/Red Lv.6 + Black/Blue Lv.6\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
-    "effect": "-",
+    "effect": "{Security} [All Turns] When any of your [Gokuumon]\u00a0text or [SW]\u00a0trait Digimon leave the battle area other than by your effects, by trashing this card, you may play 1 level 5 or lower Digimon card with [Gokuumon]\u00a0in its text or the [SW]\u00a0trait from your hand without paying the cost.\n\uff1cDecode (Lv.6 or lower w/[Gokuumon]\u00a0in text or w/[SW]\u00a0trait)\uff1e \n[On Play] [When Digivolving] You may return 1 Digimon to the bottom of the deck. Then, you may place this Digimon face up as the bottom security card.",
     "form": "Mega",
     "id": "EX14-025",
-    "illustrator": "To be completed",
+    "illustrator": "Takeuchi Moto",
     "linkDP": "-",
     "linkEffect": "-",
     "linkRequirement": "-",
@@ -281629,7 +281639,7 @@
       }
     ],
     "digivolveEffect": "-",
-    "dnaDigivolve": "[Digivolve] Lv.6 w/[Shambala]\u00a0trait: Cost 4 [DNA Digivolve] Purple/Yellow Lv.6 + Red/Blue Lv.6\u00a0: Cost 0",
+    "dnaDigivolve": "[Digivolve] Lv.6 w/[Shambala]\u00a0trait: Cost 4\n[DNA Digivolve] Purple/Yellow Lv.6 + Red/Blue Lv.6\u00a0: Cost 0",
     "dp": "15000",
     "dualEffect": "-",
     "effect": "{Trash} [All Turns] When effects play or digivolve any of your opponent's Digimon, if you don't have [Enmamon], 1 of your [TB]\u00a0trait Digimon may digivolve into this card without paying the cost.\n\uff1cRush\uff1e \n\uff1cProgress\uff1e \n\uff1cDecode (Lv.6 or lower w/[TB]\u00a0trait)\uff1e \n[On Play] [When Digivolving] [On Deletion] Return 1 of your opponent's Digimon to the bottom of the deck. If this effect didn't return, delete all of their lowest DP Digimon.",
