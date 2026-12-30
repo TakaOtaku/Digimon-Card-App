@@ -98,6 +98,8 @@ def replaceStrings():
   replace_string_in_json('."[', '."\n[')
   replace_string_in_json('.{', '.\n{')
   replace_string_in_json('.Wh', '.\nWh')
+  replace_string_in_json('4 [DNA Digivolve]', '4\n[DNA Digivolve]')
+
 
 def removeSamples():
   # Remove all AAs and JAAs from every Card that include Sample in the id
